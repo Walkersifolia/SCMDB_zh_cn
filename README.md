@@ -28,14 +28,15 @@ https://scmdb.net?lang=https://raw.githubusercontent.com/Walkersifolia/SCMDB_zh_
 
 | 版本 | 总 key | 已翻译 | 缺失 | 无 loc key | 占位符回退 |
 |---|---|---|---|---|---|
-| 4.10.3-live.13165946（LIVE） | 6552 | 6333 | 0 | 1755 | 69 |
+| 5.0.0-live.13468618（LIVE） | 7117 | 6876 | 2 | 1844 | 74 |
 | 4.10.3-ptu.13093654（PTU） | 6515 | 6295 | 0 | 1753 | 69 |
 
 说明：
 - 覆盖任务、地点、船只、物品、阵营等游戏数据，以及网站已接入 `scmdb_ui_*` 的 60 条界面词条。
-- 两个版本均按 `tr != en` 统计已翻译条目；保留英文的条目为 LIVE 219 条、PTU 220 条。
+- 两个版本均按 `tr != en` 统计已翻译条目；保留英文的条目为 LIVE 241 条、PTU 220 条。
+- LIVE 缺失的 2 条（`CriminalGuild_RepUI_Name`、`UDM_LocalDelivery_desc`）为 5.0.0 新增 key，官方中文 `global.ini` 暂未提供对应文本。
 
-4.10.3 LIVE 新增了互安防务任务标题与简报、掠夺者迷彩装备和舰船名称。
+5.0.0 LIVE 新增尼克斯（Nyx）星系本地快递/货运、打捞与打捞权收购等合约，以及 Hellion 手枪、Model-K2/Skarnov 步枪、Verdict 轻机枪等新武器与配件、Venture“锈红协会”护甲和维科洛特别版舰船；任务标题同步加入声望奖励（REP）标签，旧版部分护航/地点保卫合约随内容轮换移除。
 
 ## 更新维护
 

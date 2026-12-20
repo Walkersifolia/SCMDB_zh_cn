@@ -28,14 +28,15 @@ To remove the translation: visit `https://scmdb.net?lang=clear`, or remove the U
 
 | Version | Total keys | Translated | Missing | No loc key | Placeholder fallback |
 |---|---|---|---|---|---|
-| 4.10.3-live.13165946 (LIVE) | 6552 | 6333 | 0 | 1755 | 69 |
+| 5.0.0-live.13468618 (LIVE) | 7117 | 6876 | 2 | 1844 | 74 |
 | 4.10.3-ptu.13093654 (PTU) | 6515 | 6295 | 0 | 1753 | 69 |
 
 Notes:
 - Covers missions, locations, ships, items, factions and other game data, plus 60 interface entries supported by the site's `scmdb_ui_*` mechanism.
-- Both versions count translated entries using `tr != en`. Entries retaining English: 219 in LIVE and 220 in PTU.
+- Both versions count translated entries using `tr != en`. Entries retaining English: 241 in LIVE and 220 in PTU.
+- Two LIVE entries are missing (`CriminalGuild_RepUI_Name`, `UDM_LocalDelivery_desc`): they are new 5.0.0 keys whose text is not yet present in the official Chinese `global.ini`.
 
-The 4.10.3 LIVE update adds Intersec mission titles and briefings, Raider Camo equipment names and ship names.
+The 5.0.0 LIVE update adds Nyx-system local courier/hauling, salvage and salvage-rights contracts, plus new weapons and attachments (Hellion pistol, Model-K2 and Skarnov rifles, Verdict LMG), Venture "Rust Society" armour and Wikelo Special ship names; mission titles now include reputation (REP) reward tags, and some older escort and site-defence contracts were removed in the 5.0.0 content rotation.
 
 ## Maintenance
 
