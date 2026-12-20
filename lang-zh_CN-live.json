@@ -17,7 +17,7 @@
   "keys": {
     "Headhunters_Delivery_Outpost_title_001": {
       "en": "[DESTINATION] Errand",
-      "tr": "[DESTINATION] 跑腿<EM3>50 REP</EM3>"
+      "tr": "[DESTINATION] 跑腿"
     },
     "roughready_delivery_station_title_001": {
       "en": "[DESTINATION] Stroll",
@@ -25,35 +25,35 @@
     },
     "headhunters_eliminateall_cfp_M_title_001": {
       "en": "[LOCATION] has been greenlit",
-      "tr": "袭击 [LOCATION] 已被批准<EM3>150 REP</EM3>"
+      "tr": "袭击 [LOCATION] 已被批准"
     },
     "headhunters_maintenance_M_title_001": {
       "en": "[LOCATION] needs a bunch of repairs",
-      "tr": "[LOCATION] 需要一堆维修<EM3>100 REP</EM3>"
+      "tr": "[LOCATION] 需要一堆维修"
     },
     "cfp_defend_headhunters_M_title_001": {
       "en": "[LOCATION] needs assistance",
-      "tr": "[LOCATION] 需要协助<EM3>100 REP</EM3>"
+      "tr": "[LOCATION] 需要协助"
     },
     "cfp_defend_boss_Generic_title_001": {
       "en": "[LOCATION] needs help",
-      "tr": "[LOCATION] 需要帮助<EM3>800 REP</EM3>"
+      "tr": "[LOCATION] 需要帮助"
     },
     "headhunters_maintenance_H_title_001": {
       "en": "[LOCATION] needs massive repairs",
-      "tr": "[LOCATION] 需要大维特修<EM3>400 REP</EM3>"
+      "tr": "[LOCATION] 需要大维特修"
     },
     "headhunters_maintenance_local_E_title_001": {
       "en": "Last Landings needs some repairs",
-      "tr": "[LOCATION] 需要一些维修<EM3>25 REP</EM3>"
+      "tr": "[LOCATION] 需要一些维修"
     },
     "EckhartSecurity_KillSingle_Locked_E_Title_001": {
       "en": "[TARGET] Can't Escape",
-      "tr": "[TARGET] 无处可逃\\n[埃克哈特 - 消灭人员 LRT]<EM3>400 REP</EM3>"
+      "tr": "[TARGET] 无处可逃\\n[埃克哈特 - 消灭人员 LRT]"
     },
     "headhunters_killship_gen_vlrt_title_001": {
       "en": "[TARGET] needs stomping",
-      "tr": "[TARGET] 需要被狠狠踩扁<EM3>50 REP</EM3>"
+      "tr": "[TARGET] 需要被狠狠踩扁"
     },
     "vaughn_assassination_title_E": {
       "en": "A Basic Task",
@@ -61,7 +61,7 @@
     },
     "vaughn_assassination_E_title_003": {
       "en": "A Basic Task",
-      "tr": "一份基础平常的任务<EM3>100 REP</EM3>"
+      "tr": "一份基础平常的任务"
     },
     "openbounty_title": {
       "en": "A Call to Arms",
@@ -73,7 +73,7 @@
     },
     "vaughn_assassination_VE_title_intro": {
       "en": "A Chance to Impress",
-      "tr": "展现身手的机会<EM3>100 REP</EM3>"
+      "tr": "展现身手的机会"
     },
     "vaughn_assassination_title_M": {
       "en": "A Complicated Task",
@@ -81,7 +81,7 @@
     },
     "vaughn_assassination_M_title_001": {
       "en": "A Complicated Task",
-      "tr": "一个复杂的任务<EM3>150 REP</EM3>"
+      "tr": "一个复杂的任务"
     },
     "vaughn_assassination_title_H": {
       "en": "A Difficult Task",
@@ -89,11 +89,11 @@
     },
     "vaughn_assassination_H_title_001": {
       "en": "A Difficult Task",
-      "tr": "一个困难的任务<EM3>200 REP</EM3>"
+      "tr": "一个困难的任务"
     },
     "CB_URWG_G_Cornerstone_PowerOn-Extractor_Multi_M_Title_001": {
       "en": "A Few Mining Extractors Need Some Batteries",
-      "tr": "几台采矿提取器要换电池\\n[基石开发 - 换电池]<EM3>175 REP</EM3>"
+      "tr": "几台采矿提取器要换电池\\n[基石开发 - 换电池]"
     },
     "searchbodyspace_title_VH": {
       "en": "Locate Missing Pilot: [TARGET]",
@@ -101,11 +101,11 @@
     },
     "vaughn_searchbody_space_VH_Title_001": {
       "en": "A Fond Farewell",
-      "tr": "深情告别\\n[沃恩 - 寻找尸体 VHRT]<EM3>250 REP</EM3>"
+      "tr": "深情告别\\n[沃恩 - 寻找尸体 VHRT]"
     },
     "headhunters_ChainElimAll_1C_AttackCFP_E_title_001": {
       "en": "A little retaliation",
-      "tr": "一点小报复<EM3>300 REP</EM3>"
+      "tr": "一点小报复"
     },
     "vaughn_assassination_title_VE": {
       "en": "A Simple Task",
@@ -113,11 +113,11 @@
     },
     "vaughn_assassination_VE_title_001": {
       "en": "A Simple Task",
-      "tr": "简单的测试<EM3>100 REP</EM3>"
+      "tr": "简单的测试"
     },
     "Headhunters_eliminateall_caves_title_01": {
       "en": "A Swift Reprisal",
-      "tr": "迅速的报复<EM3>50 REP</EM3>"
+      "tr": "迅速的报复"
     },
     "vaughn_assassination_title_S": {
       "en": "A Troublesome Task",
@@ -125,7 +125,7 @@
     },
     "vaughn_assassination_S_title_001": {
       "en": "A Troublesome Task",
-      "tr": "一个麻烦的任务<EM3>300 REP</EM3>"
+      "tr": "一个麻烦的任务"
     },
     "vaughn_assassination_title_VH": {
       "en": "A Very Difficult Task",
@@ -133,31 +133,31 @@
     },
     "vaughn_assassination_VH_title_001": {
       "en": "A Very Difficult Task",
-      "tr": "一个非常艰难的任务<EM3>250 REP</EM3>"
+      "tr": "一个非常艰难的任务"
     },
     "Vaughn_EliminateSpecific_FPS_Rockcracker_title_001": {
       "en": "A Well Deserved Break",
-      "tr": "一次应得的休息<EM3>150 REP</EM3>"
+      "tr": "一次应得的休息"
     },
     "Adagio_Industrial_Salvage_Universal_Intro_Title_001": {
       "en": "Adagio Holdings in Need of Salvagers",
-      "tr": "阿德吉奥集团需要打捞人员\\n[阿德吉奥打捞 - 入门]<EM3>100 REP</EM3>"
+      "tr": "阿德吉奥集团需要打捞人员\\n[阿德吉奥打捞 - 入门]"
     },
     "RAIN_collectresources_multiple_GEN_name_01": {
       "en": "Additional Resources For Research",
-      "tr": "研究需要额外资源<EM3>50 REP</EM3>"
+      "tr": "研究需要额外资源"
     },
     "BHG_Certification_VeryHard_Title": {
       "en": "Advanced Tracker License Certification",
-      "tr": "精英赏金猎人执照<EM3>50 REP</EM3>"
+      "tr": "精英赏金猎人执照"
     },
     "cfp_ChainElimAll_1C_ElimSpec_GenAttack_E_title_001": {
       "en": "Alert: [LOCATION] under attack",
-      "tr": "警报：[LOCATION] 遭到攻击<EM3>300 REP</EM3>"
+      "tr": "警报：[LOCATION] 遭到攻击"
     },
     "vaughn_assassination_FPS_UGF_illegal_title_001": {
       "en": "All Things Come To An End",
-      "tr": "物皆有终<EM3>300 REP</EM3>"
+      "tr": "物皆有终"
     },
     "CleanAir_RecoverCargo_Easy_title": {
       "en": "Alliance Aid: Attempted Cargo Theft",
@@ -321,7 +321,7 @@
     },
     "HeadHunters_ShipAmbush_M_title_001": {
       "en": "Ambush Op",
-      "tr": "伏击行动\\n[猎头帮 - 伏击 MRT]<EM3>150 REP</EM3>"
+      "tr": "伏击行动\\n[猎头帮 - 伏击 MRT]"
     },
     "Foxwell_X2_ShipAmbush_Title": {
       "en": "Ambush XenoThreat Strike Wing",
@@ -329,55 +329,55 @@
     },
     "vaughn_assassination_PA_S_title": {
       "en": "Annihilating the Alliance",
-      "tr": "歼灭联盟\\n[沃恩 - 刺杀 人民联盟 ERT]<EM3>300 REP</EM3>"
+      "tr": "歼灭联盟\\n[沃恩 - 刺杀 人民联盟 ERT]"
     },
     "CB_URWG_G_Cornerstone_PowerOn-Antenna_3Locations_H_Title_001": {
       "en": "Antenna Power Up Needed",
-      "tr": "天线等着通电\\n[基石开发 - 换保险]<EM3>400 REP</EM3>"
+      "tr": "天线等着通电\\n[基石开发 - 换保险]"
     },
     "TheCollector_Recipes_Title_SandArmour": {
       "en": "Armor with horn and string",
-      "tr": "有角和绳子的护甲\\n[兑换 - 阿纳护甲 大地]<EM3>25 REP</EM3>"
+      "tr": "有角和绳子的护甲\\n[兑换 - 阿纳护甲 大地]"
     },
     "TheCollector_Recipes_Title_SpikeyArmor": {
       "en": "Armor with Vanduul",
-      "tr": "剜度护甲\\n[兑换 - 龟甲护甲 氏卫]<EM3>25 REP</EM3>"
+      "tr": "剜度护甲\\n[兑换 - 龟甲护甲 氏卫]"
     },
     "TheCollector_Ships_Anvil_Asgard_Title": {
       "en": "Asgard Fight Mod",
-      "tr": "阿斯加德战斗改款\\n[兑换 - 阿斯加德 维科洛战争版]<EM3>250 REP</EM3>"
+      "tr": "阿斯加德战斗改款\\n[兑换 - 阿斯加德 维科洛战争版]"
     },
     "cfp_defendship_MRT_bombingrun_title_001": {
       "en": "Assist Retreating Ship",
-      "tr": "协助撤退飞船\\n[繁荣公民 - 保卫飞船 & 轰炸 MRT]<EM3>200 REP</EM3>"
+      "tr": "协助撤退飞船\\n[繁荣公民 - 保卫飞船 & 轰炸 MRT]"
     },
     "cfp_defend_cave_Generic_title_001": {
       "en": "Assistance needed at [LOCATION]",
-      "tr": "[LOCATION] 需要协助<EM3>25 REP</EM3>"
+      "tr": "[LOCATION] 需要协助"
     },
     "TheCollector_Mod_ATLS_Geo_Grad3_Name": {
       "en": "ATLS Cool Metal Color",
-      "tr": "ATLS 冷铁<EM3>20 REP</EM3>"
+      "tr": "ATLS 冷铁"
     },
     "TheCollector_Mod_ATLS_Geo_Grad2_Name": {
       "en": "ATLS Orange Line",
-      "tr": "ATLS 警示线<EM3>20 REP</EM3>"
+      "tr": "ATLS 警示线"
     },
     "TheCollector_Mod_ATLS_Geo_Grad1_Name": {
       "en": "ATLS Snowland Color",
-      "tr": "ATLS 雪地<EM3>20 REP</EM3>"
+      "tr": "ATLS 雪地"
     },
     "cfp_eliminateall_fromCFP_Gen_E_title_001": {
       "en": "Attack on CFP outpost",
-      "tr": "繁荣公民前哨站遭到攻击<EM3>25 REP</EM3>"
+      "tr": "繁荣公民前哨站遭到攻击"
     },
     "headhunters_defend_xt_title_001": {
       "en": "Back up needed at outpost",
-      "tr": "前哨站需要支援<EM3>200 REP</EM3>"
+      "tr": "前哨站需要支援"
     },
     "headhunters_defendship_MRT_PA_title_001": {
       "en": "Backup Needed Now",
-      "tr": "现在需要增援\\n[猎头帮 - 保卫飞船 人民联盟 MRT]<EM3>150 REP</EM3>"
+      "tr": "现在需要增援\\n[猎头帮 - 保卫飞船 人民联盟 MRT]"
     },
     "blackbox_recover_title_S_001": {
       "en": "Blackbox Recovery Request: Special Investigator Level",
@@ -385,11 +385,11 @@
     },
     "BitZeros_blackbox_S_Title_001": {
       "en": "Bad at Goodbyes",
-      "tr": "不善告别\\n[零比特 - 回收黑匣子 ERT]<EM3>300 REP</EM3>"
+      "tr": "不善告别\\n[零比特 - 回收黑匣子 ERT]"
     },
     "Hockrow_BlackBox_space_S_Title_001": {
       "en": "Blackbox Recovery Request: Special Investigator Level",
-      "tr": "黑匣子回收请求：特别调查员级别\\n[霍克罗 - 回收黑匣子 ERT]<EM3>300 REP</EM3>"
+      "tr": "黑匣子回收请求：特别调查员级别\\n[霍克罗 - 回收黑匣子 ERT]"
     },
     "Local_title": {
       "en": "Vital Data Pickup at [LOCATION]",
@@ -401,7 +401,7 @@
     },
     "TheCollector_Recipes_Title_GMNI_LMG": {
       "en": "Big Style LMG",
-      "tr": "大派头轻机枪\\n[兑换 - F55 “影流” 轻机枪]<EM3>10 REP</EM3>"
+      "tr": "大派头轻机枪\\n[兑换 - F55 “影流” 轻机枪]"
     },
     "blackbox_recover_title_M_001": {
       "en": "Too Smart For Our Own Good",
@@ -409,11 +409,11 @@
     },
     "Hockrow_BlackBox_space_M_Title_001": {
       "en": "Blackbox Recovery Request: Investigator Level",
-      "tr": "黑匣子回收请求：调查员级别\\n[霍克罗 - 回收黑匣子 MRT]<EM3>150 REP</EM3>"
+      "tr": "黑匣子回收请求：调查员级别\\n[霍克罗 - 回收黑匣子 MRT]"
     },
     "BitZeros_blackbox_M_Title_001": {
       "en": "Too Smart For Our Own Good",
-      "tr": "聪明反被聪明误\\n[零比特 - 回收黑匣子 MRT]<EM3>150 REP</EM3>"
+      "tr": "聪明反被聪明误\\n[零比特 - 回收黑匣子 MRT]"
     },
     "blackbox_recover_title_E_001": {
       "en": "Getting To the Bottom of It",
@@ -421,11 +421,11 @@
     },
     "Hockrow_BlackBox_space_E_Title_001": {
       "en": "Blackbox Recovery Request: Junior Level",
-      "tr": "黑匣子回收请求：初级\\n[霍克罗 - 回收黑匣子 LRT]<EM3>100 REP</EM3>"
+      "tr": "黑匣子回收请求：初级\\n[霍克罗 - 回收黑匣子 LRT]"
     },
     "BitZeros_blackbox_E_Title_001": {
       "en": "Getting To the Bottom of It",
-      "tr": "弄清真相\\n[零比特 - 回收黑匣子 LRT]<EM3>100 REP</EM3>"
+      "tr": "弄清真相\\n[零比特 - 回收黑匣子 LRT]"
     },
     "blackbox_recover_title_VH_001": {
       "en": "Our Version of The Truth",
@@ -433,11 +433,11 @@
     },
     "Hockrow_BlackBox_space_VH_Title_001": {
       "en": "Blackbox Recovery Request: Lead Investigator Level",
-      "tr": "黑匣子回收请求：首席调查员级别\\n[霍克罗 - 回收黑匣子 VHRT]<EM3>250 REP</EM3>"
+      "tr": "黑匣子回收请求：首席调查员级别\\n[霍克罗 - 回收黑匣子 VHRT]"
     },
     "BitZeros_blackbox_VH_Title_001": {
       "en": "Our Version of The Truth",
-      "tr": "咱们版本的真相\\n[零比特 - 回收黑匣子 VHRT]<EM3>250 REP</EM3>"
+      "tr": "咱们版本的真相\\n[零比特 - 回收黑匣子 VHRT]"
     },
     "blackbox_recover_title_VE_001": {
       "en": "Pick Up, Put Down",
@@ -445,11 +445,11 @@
     },
     "Hockrow_BlackBox_space_VE_Title_001": {
       "en": "Blackbox Recovery Request: Probationary Level",
-      "tr": "黑匣子回收请求：实习级别\\n[霍克罗 - 回收黑匣子 VLRT]<EM3>100 REP</EM3>"
+      "tr": "黑匣子回收请求：实习级别\\n[霍克罗 - 回收黑匣子 VLRT]"
     },
     "BitZeros_blackbox_VE_Title_001": {
       "en": "Pick Up, Put Down",
-      "tr": "拿起来，放下去\\n[零比特 - 回收黑匣子 VLRT]<EM3>100 REP</EM3>"
+      "tr": "拿起来，放下去\\n[零比特 - 回收黑匣子 VLRT]"
     },
     "blackbox_recover_title_H_001": {
       "en": "Legendary Info?",
@@ -457,23 +457,23 @@
     },
     "Hockrow_BlackBox_space_H_Title_001": {
       "en": "Blackbox Recovery Request: Senior Investigator Level",
-      "tr": "黑匣子回收请求：高级调查员级别\\n[霍克罗 - 回收黑匣子 HRT]<EM3>200 REP</EM3>"
+      "tr": "黑匣子回收请求：高级调查员级别\\n[霍克罗 - 回收黑匣子 HRT]"
     },
     "BitZeros_blackbox_H_Title_001": {
       "en": "Legendary Info?",
-      "tr": "传奇信息？\\n[零比特 - 回收黑匣子 HRT]<EM3>200 REP</EM3>"
+      "tr": "传奇信息？\\n[零比特 - 回收黑匣子 HRT]"
     },
     "Battaglia_RPT_RecoverItem_VE_01_title": {
       "en": "Blackbox Retrieval",
-      "tr": "取回黑匣子\\n[巴塔利亚 - 物品取回 VLRT]<EM3>240 REP</EM3>"
+      "tr": "取回黑匣子\\n[巴塔利亚 - 物品取回 VLRT]"
     },
     "Battaglia_RPT_RecoverItem_VH_01_title": {
       "en": "Blackbox Retrieval Very Dangerous",
-      "tr": "取回黑匣子 非常危险\\n[巴塔利亚 - 物品取回 VHRT]<EM3>360 REP</EM3>"
+      "tr": "取回黑匣子 非常危险\\n[巴塔利亚 - 物品取回 VHRT]"
     },
     "Battaglia_RPT_RecoverItem_M_01_title": {
       "en": "Blackbox Retrieval w/Danger",
-      "tr": "取回黑匣子 危险\\n[巴塔利亚 - 物品取回 MRT]<EM3>260 REP</EM3>"
+      "tr": "取回黑匣子 危险\\n[巴塔利亚 - 物品取回 MRT]"
     },
     "recovery_title": {
       "en": "Getting Our Gear Back",
@@ -481,7 +481,7 @@
     },
     "BitZeros_RecoverItem_Generic_Title_001": {
       "en": "Bleeding Edge Tech",
-      "tr": "前沿科技\\n[零比特 - 物品取回]<EM3>100 REP</EM3>"
+      "tr": "前沿科技\\n[零比特 - 物品取回]"
     },
     "BitZeros_RecoverItem_Generic_Title_002": {
       "en": "Turning the Tables",
@@ -493,7 +493,7 @@
     },
     "DeadSaints_RecoverItem_Generic_Title_001": {
       "en": "Getting Our Gear Back",
-      "tr": "把咱们的装备拿回来\\n[死亡圣徒 - 物品取回]<EM3>100 REP</EM3>"
+      "tr": "把咱们的装备拿回来\\n[死亡圣徒 - 物品取回]"
     },
     "DeadSaints_RecoverItem_Generic_Title_002": {
       "en": "Stash Retrieval",
@@ -505,39 +505,39 @@
     },
     "Headhunters_defend_XT_VH_title_001": {
       "en": "Block XenoThreat Expansion",
-      "tr": "封锁异种威胁的扩张（极高风险 VHRT）<EM3>200 REP</EM3>"
+      "tr": "封锁异种威胁的扩张（极高风险 VHRT）"
     },
     "headhunters_bombingrun_M_CFP_title_001": {
       "en": "Blow Up Citizens for Prosperity Fuel Reserves",
-      "tr": "炸掉繁荣公民的燃料储备\\n[猎头帮 - 轰炸 繁荣公民 MRT]<EM3>200 REP</EM3>"
+      "tr": "炸掉繁荣公民的燃料储备\\n[猎头帮 - 轰炸 繁荣公民 MRT]"
     },
     "headhunters_bombingrun_H_XT_title_001": {
       "en": "Blow Up XenoThreat Fuel Reserves",
-      "tr": "炸掉异种威胁的燃料储备\\n[猎头帮 - 轰炸 异种威胁 HRT]<EM3>100 REP</EM3>"
+      "tr": "炸掉异种威胁的燃料储备\\n[猎头帮 - 轰炸 异种威胁 HRT]"
     },
     "northrock_bounty_fps_title_001": {
       "en": "Bounty Assignment: [TARGET] (HRT)",
-      "tr": "赏金任务：[TARGET]（高风险目标 HRT）<EM3>8000 REP</EM3>"
+      "tr": "赏金任务：[TARGET]（高风险目标 HRT）"
     },
     "Northrock_DestroyItems_Supplies_M_Title_001": {
       "en": "Break Outlaw Supply Chain",
-      "tr": "切断不法分子供应链\\n[北境之岩 - 破坏]<EM3>175 REP</EM3>"
+      "tr": "切断不法分子供应链\\n[北境之岩 - 破坏]"
     },
     "headhunters_defendship_multi_HRT_PA_title_001": {
       "en": "Bring Down the Hammer",
-      "tr": "击败强敌\\n[猎头帮 - 保卫飞船 人民联盟 HRT]<EM3>200 REP</EM3>"
+      "tr": "击败强敌\\n[猎头帮 - 保卫飞船 人民联盟 HRT]"
     },
     "TheCollector_Ships_Scorpius_TItle": {
       "en": "Build a Mod Scorpius",
-      "tr": "造一个改款天蝎座\\n[兑换 - 天蝎座 维科洛鬼祟版]<EM3>100 REP</EM3>"
+      "tr": "造一个改款天蝎座\\n[兑换 - 天蝎座 维科洛鬼祟版]"
     },
     "Covalex_RecoverCargo_VeryHard_Title": {
       "en": "Bulk Covalex Shipment Needs Recovering",
-      "tr": "大宗科瓦莱什货物需要追回\\n[科瓦莱什 - 取回货物 非常困难 无战斗]<EM3>250 REP</EM3>"
+      "tr": "大宗科瓦莱什货物需要追回\\n[科瓦莱什 - 取回货物 非常困难 无战斗]"
     },
     "cfp_defend_regionshift_title_001": {
       "en": "Call for Help: [LOCATION]",
-      "tr": "请求帮助：[LOCATION]<EM3>100 REP</EM3>"
+      "tr": "请求帮助：[LOCATION]"
     },
     "Local_ResourceGathering_Plants_LowQuantity_Title_001": {
       "en": "Calm My Nerves",
@@ -545,7 +545,7 @@
     },
     "cfp_ChainElimAll_3C_ElimSpec_XTAttack_VH_title_001": {
       "en": "Campaign to reclaim XenoThreat outposts",
-      "tr": "夺回异种威胁前哨站战役<EM3>400 REP</EM3>"
+      "tr": "夺回异种威胁前哨站战役"
     },
     "Local_DeliverySingle_Title_002": {
       "en": "can't collect my delivery rn",
@@ -553,31 +553,31 @@
     },
     "mg_miles_capturegang_title_006": {
       "en": "Capture Arlington Gang Leader Maltrox Arlington",
-      "tr": "逮捕阿灵顿帮领袖马尔特克斯·阿灵顿<EM3>500 REP</EM3>"
+      "tr": "逮捕阿灵顿帮领袖马尔特克斯·阿灵顿"
     },
     "mg_miles_capturegang_title_005": {
       "en": "Capture Arlington Gang Member Kass Dent",
-      "tr": "逮捕阿灵顿帮成员卡斯·登特<EM3>500 REP</EM3>"
+      "tr": "逮捕阿灵顿帮成员卡斯·登特"
     },
     "mg_miles_capturegang_title_001": {
       "en": "Capture Arlington Gang Member Les Arlington",
-      "tr": "逮捕阿灵顿帮成员莱斯·阿灵顿<EM3>500 REP</EM3>"
+      "tr": "逮捕阿灵顿帮成员莱斯·阿灵顿"
     },
     "mg_miles_capturegang_title_002": {
       "en": "Capture Arlington Gang Member Nicks Cantwell",
-      "tr": "逮捕阿灵顿帮成员尼克斯·坎特威尔<EM3>500 REP</EM3>"
+      "tr": "逮捕阿灵顿帮成员尼克斯·坎特威尔"
     },
     "mg_miles_capturegang_title_004": {
       "en": "Capture Arlington Gang Member Oslo Arlington",
-      "tr": "逮捕阿灵顿帮成员奥斯陆·阿灵顿<EM3>500 REP</EM3>"
+      "tr": "逮捕阿灵顿帮成员奥斯陆·阿灵顿"
     },
     "mg_miles_capturegang_title_003": {
       "en": "Capture Arlington Gang Member Sam ‘Weepy’ Arlington",
-      "tr": "逮捕阿灵顿帮成员萨姆'爱哭鬼'阿灵顿<EM3>500 REP</EM3>"
+      "tr": "逮捕阿灵顿帮成员萨姆'爱哭鬼'阿灵顿"
     },
     "Foxwell_EliminateAll_NonHostiles_title_001": {
       "en": "Carefully Clear Site",
-      "tr": "谨慎清理站点<EM3>200 REP</EM3>"
+      "tr": "谨慎清理站点"
     },
     "Local_DeliverySingle_Title_004": {
       "en": "Cargo Container Delivery",
@@ -585,27 +585,27 @@
     },
     "LingFamily_HaulCargo_AToB_Intro_title": {
       "en": "Cargo Hauling Opportunity with Ling Hauling",
-      "tr": "与玲家快递的货运机遇\\n[玲家快递 - 货运 入门]<EM3>100 REP</EM3>"
+      "tr": "与玲家快递的货运机遇\\n[玲家快递 - 货运 入门]"
     },
     "Headhunters_HaulCargo_AToB_OLP_title_01": {
       "en": "Cargo Retrieval",
-      "tr": "货物回收<EM3>200 REP</EM3>"
+      "tr": "货物回收"
     },
     "CFP_RecoverCargo_VeryHard_Title": {
       "en": "Cargo Shipment Must Be Completed",
-      "tr": "货物运输必须完成\\n[繁荣公民 - 取回货物 VHRT]<EM3>250 REP</EM3>"
+      "tr": "货物运输必须完成\\n[繁荣公民 - 取回货物 VHRT]"
     },
     "RedWind_HaulCargo_AToB_ASD_title": {
       "en": "Cargo Transfer from Shuttered Facility",
-      "tr": "从关闭的设施转移货物<EM3>50 REP</EM3>"
+      "tr": "从关闭的设施转移货物"
     },
     "EckhartSecurity_KillSingle_VE_Title_001": {
       "en": "Cease and Desist - ([TARGET])",
-      "tr": "阻止并终结 - ([TARGET])\\n[埃克哈特 - 消灭人员 VLRT]<EM3>50 REP</EM3>"
+      "tr": "阻止并终结 - ([TARGET])\\n[埃克哈特 - 消灭人员 VLRT]"
     },
     "EckhartSecurity_Locate_KillSingle_H_Title_001": {
       "en": "Chase Down [TARGET]",
-      "tr": "追捕 [TARGET]\\n[埃克哈特 - 找到/消灭人员 HRT]<EM3>400 REP</EM3>"
+      "tr": "追捕 [TARGET]\\n[埃克哈特 - 找到/消灭人员 HRT]"
     },
     "searchbodyspace_title_E": {
       "en": "Potential Assassin Victim: [TARGET]",
@@ -613,7 +613,7 @@
     },
     "vaughn_searchbody_space_E_Title_001": {
       "en": "Checking For a Pulse",
-      "tr": "检查脉搏\\n[沃恩 - 寻找尸体 LRT]<EM3>100 REP</EM3>"
+      "tr": "检查脉搏\\n[沃恩 - 寻找尸体 LRT]"
     },
     "SalvageContractor_Title": {
       "en": "Claim #[CLAIM]: [SHIP] Salvage Rights",
@@ -621,7 +621,7 @@
     },
     "Adagio_BasicSalvage_Title_01": {
       "en": "Claim #[CLAIM]: [SHIP] Salvage Rights",
-      "tr": "打捞许可 #[CLAIM]：[SHIP] 打捞权<EM3>100 REP</EM3>"
+      "tr": "打捞许可 #[CLAIM]：[SHIP] 打捞权"
     },
     "Adagio_LocateSalvage_Title_01,P": {
       "en": "Claim #[CLAIM]: [SHIP] Salvage Rights",
@@ -637,27 +637,27 @@
     },
     "DeadSaints_RecoverCargo_Easy_Title": {
       "en": "Cleaning Up Someone Else’s Mess",
-      "tr": "帮人收拾烂摊子\\n[死亡圣徒 - 取回货物 LRT]<EM3>100 REP</EM3>"
+      "tr": "帮人收拾烂摊子\\n[死亡圣徒 - 取回货物 LRT]"
     },
     "CFP_ShipWaveAttack_ClearHostiles_Title_E_001": {
       "en": "Clear CFP Route of Hostiles",
-      "tr": "清除繁荣公民航线上的敌对目标\\n[繁荣公民 - 击杀飞船 LRT 多波次]<EM3>100 REP</EM3>"
+      "tr": "清除繁荣公民航线上的敌对目标\\n[繁荣公民 - 击杀飞船 LRT 多波次]"
     },
     "headhunters_sabotage_servers_E_CFP_title_001": {
       "en": "Clear Citizens for Prosperity Servers",
-      "tr": "清理繁荣公民的服务器<EM3>75 REP</EM3>"
+      "tr": "清理繁荣公民的服务器"
     },
     "EckhartSecurity_MultiLocate_KillMultiple_S_Title_001": {
       "en": "Clear the Board",
-      "tr": "肃清全场\\n[埃克哈特 - 找到/消灭人员 ERT]<EM3>175 REP</EM3>"
+      "tr": "肃清全场\\n[埃克哈特 - 找到/消灭人员 ERT]"
     },
     "eckhart_defendship_multi_VHRT_SB_title_001": {
       "en": "Client Needs Combat Support",
-      "tr": "客户需要战斗支援\\n[埃克哈特 - 保卫飞船 碎刃帮 VHRT]<EM3>250 REP</EM3>"
+      "tr": "客户需要战斗支援\\n[埃克哈特 - 保卫飞船 碎刃帮 VHRT]"
     },
     "EckhartSecurity_RecoverCargo_Easy_Title": {
       "en": "Client's Cargo Needs Recovering",
-      "tr": "客户的货物需要被取回\\n[埃克哈特 - 取回货物 LRT]<EM3>100 REP</EM3>"
+      "tr": "客户的货物需要被取回\\n[埃克哈特 - 取回货物 LRT]"
     },
     "Local_DeliverySingleToMulti_2Items_Title_001": {
       "en": "Clinic Supplies",
@@ -669,11 +669,11 @@
     },
     "RAIN_CollectResources_storm_title_001": {
       "en": "Collect Irradiated Kopion Horns",
-      "tr": "采集受辐射的寇骈犬角<EM3>150 REP</EM3>"
+      "tr": "采集受辐射的寇骈犬角"
     },
     "RAIN_CollectResources_storm_title_004": {
       "en": "Collect Irradiated Valakkar Eggs",
-      "tr": "采集受辐射的瓦拉卡蛋<EM3>150 REP</EM3>"
+      "tr": "采集受辐射的瓦拉卡蛋"
     },
     "GFS_ShipWaveAttack_Mission01_Title": {
       "en": "Combat Gauntlet - Scenario #1",
@@ -709,15 +709,15 @@
     },
     "EckhartSecurity_EliminateAll_storm_data_H_title_001": {
       "en": "Combat Support: [LOCATION]",
-      "tr": "战斗协助：[LOCATION]\\n[埃克哈特 - 消灭人员 HRT]<EM3>2000 REP</EM3>"
+      "tr": "战斗协助：[LOCATION]\\n[埃克哈特 - 消灭人员 HRT]"
     },
     "cfp_defendship_multi_SRT_title_001": {
       "en": "Come to Aid of Convoy",
-      "tr": "来支援运输舰队\\n[繁荣公民 - 保卫飞船 ERT]<EM3>300 REP</EM3>"
+      "tr": "来支援运输舰队\\n[繁荣公民 - 保卫飞船 ERT]"
     },
     "LingFamily_RecoverCargo_Hard_Title": {
       "en": "Complete Stranded Ling Shipment",
-      "tr": "完成玲家快递的滞留货运\\n[玲家快递 - 取回货物 困难 无战斗]<EM3>200 REP</EM3>"
+      "tr": "完成玲家快递的滞留货运\\n[玲家快递 - 取回货物 困难 无战斗]"
     },
     "Local_ResourceGathering_Plants_LowQuantity_Title_003": {
       "en": "Constant Craving",
@@ -725,19 +725,19 @@
     },
     "headhunters_bombingrun_killship_M_title_001": {
       "en": "Convince Upstarts to Abandon Sector",
-      "tr": "说服新兴势力放弃该区域\\n[猎头帮 - 轰炸/击杀飞船 MRT]<EM3>200 REP</EM3>"
+      "tr": "说服新兴势力放弃该区域\\n[猎头帮 - 轰炸/击杀飞船 MRT]"
     },
     "cfp_defendship_multi_HRT_title_001": {
       "en": "Convoy Caught in Brutal Attack",
-      "tr": "船队遭遇残酷袭击\\n[繁荣公民 - 保卫飞船 HRT]<EM3>200 REP</EM3>"
+      "tr": "船队遭遇残酷袭击\\n[繁荣公民 - 保卫飞船 HRT]"
     },
     "cfp_defendship_multi_VHRT_SB_title_001": {
       "en": "Convoy Under Attack",
-      "tr": "运输舰对遭遇袭击\\n[繁荣公民 - 保卫飞船 碎刃帮 VHRT]<EM3>250 REP</EM3>"
+      "tr": "运输舰对遭遇袭击\\n[繁荣公民 - 保卫飞船 碎刃帮 VHRT]"
     },
     "Adagio_RecoverComponent_Cooler_E_Title_001": {
       "en": "Cooler Collection",
-      "tr": "冷却器回收<EM3>50 REP</EM3>"
+      "tr": "冷却器回收"
     },
     "Local_ResourceGathering_FPSMining_LowQuantity_Title_003": {
       "en": "Correct Delivery Needed",
@@ -745,19 +745,19 @@
     },
     "Intersec_ShipWaveAttack_VH_Van_Title_001": {
       "en": "Counterstrike Against Vanduul Raiders",
-      "tr": "反击剜度劫掠者\\n[互安防务 - 飞船战斗 多波次 VHRT]<EM3>300 REP</EM3>"
+      "tr": "反击剜度劫掠者\\n[互安防务 - 飞船战斗 多波次 VHRT]"
     },
     "FTL_Courier_Nyx_MultiDeliveryReverse_Rank2_Title_001": {
       "en": "COURIER NEEDED (MULTI-TO-1) – EXP: E",
-      "tr": "需要快递员（多对一）- 经验水平：初级\\n[超光速快递 - 投递]<EM3>400 REP</EM3>"
+      "tr": "需要快递员（多对一）- 经验水平：初级\\n[超光速快递 - 投递]"
     },
     "FTL_Courier_Nyx_MultiDelivery_Rank1_Title_001": {
       "en": "COURIER NEEDED (MULTI-TO-3) – EXP: E",
-      "tr": "需要快递员（多对一）- 经验水平：初级\\n[超光速快递 - 投递]<EM3>400 REP</EM3>"
+      "tr": "需要快递员（多对一）- 经验水平：初级\\n[超光速快递 - 投递]"
     },
     "FTL_Courier_Nyx_MultiPickupDelivery_Rank2_Title_001": {
       "en": "COURIER NEEDED (MULTI-TO-MULTI) - EXP: E",
-      "tr": "需要快递员（多对一）- 经验水平：初级\\n[超光速快递 - 投递]<EM3>400 REP</EM3>"
+      "tr": "需要快递员（多对一）- 经验水平：初级\\n[超光速快递 - 投递]"
     },
     "Local_DeliveryMultiToSingle_3Items_Title_003": {
       "en": "Courier Needed for Construction Job",
@@ -769,15 +769,15 @@
     },
     "FTL_RecoverItem_VE_Title_001": {
       "en": "COURIER NEEDED FOR RETRIEVAL - EXP: U",
-      "tr": "急需快递员取件 - 经验水平：通用\\n[超光速快递 - 物品取回 VLRT]<EM3>100 REP</EM3>"
+      "tr": "急需快递员取件 - 经验水平：通用\\n[超光速快递 - 物品取回 VLRT]"
     },
     "deadsaints_recoveritem_VE_Title_001": {
       "en": "Pick Up and Drop Off",
-      "tr": "取货送货\\n[死亡圣徒 - 物品取回 VLRT]<EM3>100 REP</EM3>"
+      "tr": "取货送货\\n[死亡圣徒 - 物品取回 VLRT]"
     },
     "RedWind_RecoverItem_VE_Title_001": {
       "en": "Red Wind Package Recovery",
-      "tr": "红风物流包裹找回\\n[红风物流 - 物品取回 VLRT]<EM3>100 REP</EM3>"
+      "tr": "红风物流包裹找回\\n[红风物流 - 物品取回 VLRT]"
     },
     "spacecollect_cargo_title_E_01": {
       "en": "Write Off",
@@ -785,15 +785,15 @@
     },
     "FTL_RecoverItem_E_Title_001": {
       "en": "COURIER NEEDED FOR RETRIEVAL. EXP: E",
-      "tr": "急需快递员取件 - 经验水平：初级\\n[超光速快递 - 物品取回 LRT]<EM3>100 REP</EM3>"
+      "tr": "急需快递员取件 - 经验水平：初级\\n[超光速快递 - 物品取回 LRT]"
     },
     "deadsaints_recoveritem_E_Title_001": {
       "en": "Write Off",
-      "tr": "注销\\n[死亡圣徒 - 物品取回 LRT]<EM3>100 REP</EM3>"
+      "tr": "注销\\n[死亡圣徒 - 物品取回 LRT]"
     },
     "RedWind_RecoverItem_E_Title_001": {
       "en": "Red Wind Easy Package Recovery",
-      "tr": "红风物流简单包裹找回\\n[红风物流 - 物品取回 LRT]<EM3>100 REP</EM3>"
+      "tr": "红风物流简单包裹找回\\n[红风物流 - 物品取回 LRT]"
     },
     "spacecollect_cargo_title_S_01": {
       "en": "COURIER NEEDED FOR RETRIEVAL. EXP: EL",
@@ -801,7 +801,7 @@
     },
     "FTL_RecoverItem_S_Title_001": {
       "en": "COURIER NEEDED FOR RETRIEVAL. EXP: EL",
-      "tr": "急需快递员取件 - 经验水平：精英\\n[超光速快递 - 物品取回 ERT]<EM3>300 REP</EM3>"
+      "tr": "急需快递员取件 - 经验水平：精英\\n[超光速快递 - 物品取回 ERT]"
     },
     "spacecollect_cargo_title_VH_01": {
       "en": "Red Wind Dangerous Package Recovery",
@@ -809,15 +809,15 @@
     },
     "FTL_RecoverItem_VH_Title_001": {
       "en": "COURIER NEEDED FOR RETRIEVAL. EXP: EX",
-      "tr": "急需快递员取件 - 经验水平：经验丰富\\n[超光速快递 - 物品取回 VHRT]<EM3>250 REP</EM3>"
+      "tr": "急需快递员取件 - 经验水平：经验丰富\\n[超光速快递 - 物品取回 VHRT]"
     },
     "deadsaints_recoveritem_VH_Title_001": {
       "en": "Getting What They Deserve",
-      "tr": "让他们得到报应\\n[死亡圣徒 - 物品取回 VHRT]<EM3>250 REP</EM3>"
+      "tr": "让他们得到报应\\n[死亡圣徒 - 物品取回 VHRT]"
     },
     "RedWind_RecoverItem_VH_Title_001": {
       "en": "Red Wind Dangerous Package Recovery",
-      "tr": "红风物流危险包裹找回\\n[红风物流 - 物品取回 VHRT]<EM3>250 REP</EM3>"
+      "tr": "红风物流危险包裹找回\\n[红风物流 - 物品取回 VHRT]"
     },
     "spacecollect_cargo_title_M_01": {
       "en": "Red Wind Straightforward Package Recovery",
@@ -825,15 +825,15 @@
     },
     "FTL_RecoverItem_M_Title_001": {
       "en": "COURIER NEEDED FOR RETRIEVAL. EXP: JR",
-      "tr": "急需快递员取件 - 经验水平：中级\\n[超光速快递 - 物品取回 MRT]<EM3>150 REP</EM3>"
+      "tr": "急需快递员取件 - 经验水平：中级\\n[超光速快递 - 物品取回 MRT]"
     },
     "deadsaints_recoveritem_M_Title_001": {
       "en": "Get My Gear Back",
-      "tr": "把我的东西拿回来\\n[死亡圣徒 - 物品取回 MRT]<EM3>150 REP</EM3>"
+      "tr": "把我的东西拿回来\\n[死亡圣徒 - 物品取回 MRT]"
     },
     "RedWind_RecoverItem_M_Title_001": {
       "en": "Red Wind Straightforward Package Recovery",
-      "tr": "红风物流简便包裹找回\\n[红风物流 - 物品取回 MRT]<EM3>150 REP</EM3>"
+      "tr": "红风物流简便包裹找回\\n[红风物流 - 物品取回 MRT]"
     },
     "spacecollect_cargo_title_H_01": {
       "en": "Red Wind Challenging Package Recovery",
@@ -841,75 +841,75 @@
     },
     "FTL_RecoverItem_H_Title_001": {
       "en": "COURIER NEEDED FOR RETRIEVAL. EXP: S",
-      "tr": "急需快递员取件 - 经验水平：资深\\n[超光速快递 - 物品取回 HRT]<EM3>200 REP</EM3>"
+      "tr": "急需快递员取件 - 经验水平：资深\\n[超光速快递 - 物品取回 HRT]"
     },
     "deadsaints_recoveritem_H_Title_001": {
       "en": "Making the Most of a Bad Situation",
-      "tr": "充分利用糟糕处境\\n[死亡圣徒 - 物品取回 HRT]<EM3>200 REP</EM3>"
+      "tr": "充分利用糟糕处境\\n[死亡圣徒 - 物品取回 HRT]"
     },
     "RedWind_RecoverItem_H_Title_001": {
       "en": "Red Wind Challenging Package Recovery",
-      "tr": "红风物流高难度包裹找回\\n[红风物流 - 物品取回 HRT]<EM3>200 REP</EM3>"
+      "tr": "红风物流高难度包裹找回\\n[红风物流 - 物品取回 HRT]"
     },
     "FTL_Courier_Nyx_MiningSupplies_Rank1_Title_001": {
       "en": "COURIER NEEDED: MINING – EXP: U",
-      "tr": "需要快递员：矿业 – 经验水平：普通\\n[超光速快递 - 投递]<EM3>50 REP</EM3>"
+      "tr": "需要快递员：矿业 – 经验水平：普通\\n[超光速快递 - 投递]"
     },
     "FTL_Courier_Nyx_MiningSupplies_Rank1_Title_002": {
       "en": "COURIER NEEDED: MINING – EXP: U",
-      "tr": "需要快递员：矿业 – 经验水平：普通\\n[超光速快递 - 投递]<EM3>100 REP</EM3>"
+      "tr": "需要快递员：矿业 – 经验水平：普通\\n[超光速快递 - 投递]"
     },
     "FTL_Courier_Nyx_LocalSupplies_Rank1_Title_001": {
       "en": "COURIER NEEDED: SUPPLY – EXP: U",
-      "tr": "需要快递员：物资 – 经验水平：普通\\n[超光速快递 - 投递]<EM3>50 REP</EM3>"
+      "tr": "需要快递员：物资 – 经验水平：普通\\n[超光速快递 - 投递]"
     },
     "FTL_Courier_Nyx_LocalSupplies_Rank1_Title_002": {
       "en": "COURIER NEEDED: SUPPLY – EXP: U",
-      "tr": "需要快递员：物资 – 经验水平：普通\\n[超光速快递 - 投递]<EM3>100 REP</EM3>"
+      "tr": "需要快递员：物资 – 经验水平：普通\\n[超光速快递 - 投递]"
     },
     "FTL_Courier_Nyx_RoundTheWorld_Rank2_Title_001": {
       "en": "COURIER ROUND-TRIP – EXP. E",
-      "tr": "快递员环线 – 经验水平：初级\\n[超光速快递 - 投递]<EM3>425 REP</EM3>"
+      "tr": "快递员环线 – 经验水平：初级\\n[超光速快递 - 投递]"
     },
     "vaughn_assassination_PA_H_title": {
       "en": "Cracking the Alliance",
-      "tr": "重击联盟\\n[沃恩 - 刺杀 人民联盟 HRT]<EM3>200 REP</EM3>"
+      "tr": "重击联盟\\n[沃恩 - 刺杀 人民联盟 HRT]"
     },
     "headhunters_multikillship_base_Generic_M_title_001": {
       "en": "Crash some ships",
-      "tr": "摧毁一些飞船<EM3>300 REP</EM3>"
+      "tr": "摧毁一些飞船"
     },
     "EckhartSecurity_KillMultiple_M_Title_001": {
       "en": "Crash the Party",
-      "tr": "砸场子\\n[埃克哈特 - 消灭人员 MRT]<EM3>400 REP</EM3>"
+      "tr": "砸场子\\n[埃克哈特 - 消灭人员 MRT]"
     },
     "Battaglia_RPT_MissCrew_01_title": {
       "en": "Crew Hasn’t Checked In",
-      "tr": "船员还没报平安\\n[巴塔利亚 - 失踪船员]<EM3>160 REP</EM3>"
+      "tr": "船员还没报平安\\n[巴塔利亚 - 失踪船员]"
     },
     "Hockrow_DestroyItems_Generators_M_Title_001": {
       "en": "Criminal Blackout",
-      "tr": "罪犯断电\\n[霍克罗 - 破坏 MRT]<EM3>175 REP</EM3>"
+      "tr": "罪犯断电\\n[霍克罗 - 破坏 MRT]"
     },
     "EckhartSecurity_KillMultiple_E_Title_001": {
       "en": "Criminal Clear Out",
-      "tr": "清除罪犯\\n[埃克哈特 - 消灭人员 LRT]<EM3>50 REP</EM3>"
+      "tr": "清除罪犯\\n[埃克哈特 - 消灭人员 LRT]"
     },
     "EckhartSecurity_RecoverCargo_VeryHard_Title": {
       "en": "Critical Cargo Extraction",
-      "tr": "紧急货物提取\\n[埃克哈特 - 取回货物 VHRT]<EM3>250 REP</EM3>"
+      "tr": "紧急货物提取\\n[埃克哈特 - 取回货物 VHRT]"
     },
     "UWC_Refueling_multiple_hard_title_001": {
       "en": "CRITICAL FLEET REFUEL",
-      "tr": "特别紧急舰队补油\\n[旅者联合 - 燃料补给 多飞船 HRT]<EM3>200 REP</EM3>"
+      "tr": "特别紧急舰队补油\\n[旅者联合 - 燃料补给 多飞船 HRT]"
     },
     "UWC_Refueling_high_title_001": {
       "en": "CRITICAL REFUEL REQUEST: [SHIP]",
-      "tr": "特别紧急加油请求：[SHIP]\\n[旅者联合 - 燃料补给 HRT]<EM3>200 REP</EM3>"
+      "tr": "特别紧急加油请求：[SHIP]\\n[旅者联合 - 燃料补给 HRT]"
     },
     "CFP_RecoverCargo_Hard_Title": {
       "en": "Crucial Supplies Need Retrieving",
-      "tr": "关键物资亟待回收\\n[繁荣公民 - 取回货物 HRT]<EM3>200 REP</EM3>"
+      "tr": "关键物资亟待回收\\n[繁荣公民 - 取回货物 HRT]"
     },
     "Highpoint_KillAnimals_MultiType_M_title": {
       "en": "Cull Invasive Creatures",
@@ -921,23 +921,23 @@
     },
     "TheCollector_Recipes_Title_BigBooma": {
       "en": "Curious Weapon",
-      "tr": "稀奇武器\\n[兑换 - 爆破筒 “氏卫” 发射器]<EM3>10 REP</EM3>"
+      "tr": "稀奇武器\\n[兑换 - 爆破筒 “氏卫” 发射器]"
     },
     "headhunters_sabotage_generators_E_CFP_title_001": {
       "en": "Cut Citizens For Prosperity Power",
-      "tr": "给繁荣公民断电<EM3>75 REP</EM3>"
+      "tr": "给繁荣公民断电"
     },
     "cfp_bounty_title_HeadHunters_001": {
       "en": "Danger: Contraband Weapons Inbound",
-      "tr": "危险：走私武器流入<EM3>200 REP</EM3>"
+      "tr": "危险：走私武器流入"
     },
     "Eckhart_ShipAmbush_VH_title": {
       "en": "Dangerous Ambush",
-      "tr": "危险的伏击\\n[埃克哈特 - 伏击 VHRT]<EM3>250 REP</EM3>"
+      "tr": "危险的伏击\\n[埃克哈特 - 伏击 VHRT]"
     },
     "Hockrow_DownloadSingle_M_Title_001": {
       "en": "Data Breach Retrieval",
-      "tr": "数据泄露取回\\n[霍克罗 - 下载 MRT]<EM3>175 REP</EM3>"
+      "tr": "数据泄露取回\\n[霍克罗 - 下载 MRT]"
     },
     "blackbox_recover_title_intro_001": {
       "en": "Data Transfer",
@@ -945,7 +945,7 @@
     },
     "BitZeros_blackbox_Intro_Title_001": {
       "en": "Data Transfer",
-      "tr": "数据转移\\n[零比特 - 回收黑匣子 入门]<EM3>100 REP</EM3>"
+      "tr": "数据转移\\n[零比特 - 回收黑匣子 入门]"
     },
     "DataHeist_SvR_DataTransfer": {
       "en": "Data Transfer",
@@ -965,47 +965,47 @@
     },
     "DeadSaints_HaulCargo_SingleToMulti_title": {
       "en": "DEAD SAINTS - Rookie Rank - Small Cargo Haul",
-      "tr": "死亡圣徒 - [RANK] 级别 - [CARGO_GRADE] 货物运输\\n[死亡圣徒 - 一对多货运]<EM3>100 REP</EM3>"
+      "tr": "死亡圣徒 - [RANK] 级别 - [CARGO_GRADE] 货物运输\\n[死亡圣徒 - 一对多货运]"
     },
     "DeadSaints_HaulCargo_MultiToSingle_title": {
       "en": "DEAD SAINTS - Rookie Rank - Medium Cargo Haul",
-      "tr": "死亡圣徒 - [RANK] 级别 - [CARGO_GRADE] 货物运输\\n[死亡圣徒 - 多对一货运]<EM3>100 REP</EM3>"
+      "tr": "死亡圣徒 - [RANK] 级别 - [CARGO_GRADE] 货物运输\\n[死亡圣徒 - 多对一货运]"
     },
     "DeadSaints_HaulCargo_AToB_intro_title": {
       "en": "DEAD SAINTS - Trial Cargo Haul",
-      "tr": "死亡圣徒 - 运货试用\\n[死亡圣徒 - 货运 入门]<EM3>100 REP</EM3>"
+      "tr": "死亡圣徒 - 运货试用\\n[死亡圣徒 - 货运 入门]"
     },
     "DeadSaints_HaulCargo_AToB_title": {
       "en": "DEAD SAINTS -- Rookie Rank, Small Scale Cargo Run",
-      "tr": "死亡圣徒 - [RANK] 级别 - [CARGO_GRADE] 货物运输\\n[死亡圣徒 - 一对一货运]<EM3>100 REP</EM3>"
+      "tr": "死亡圣徒 - [RANK] 级别 - [CARGO_GRADE] 货物运输\\n[死亡圣徒 - 一对一货运]"
     },
     "headhunters_eliminateall_retrievestolen_base_Generic_M_title_001": {
       "en": "Death and cargo",
-      "tr": "死亡与货物<EM3>150 REP</EM3>"
+      "tr": "死亡与货物"
     },
     "headhunters_EliminateSpecific_Asteroid_Generic_VE_title_001": {
       "en": "Deep space hit",
-      "tr": "深空打击<EM3>50 REP</EM3>"
+      "tr": "深空打击"
     },
     "HeadHunters_DefendEntitesAndEscort_VH_Title": {
       "en": "Defend [LOCATION] From Mercs",
-      "tr": "从佣兵手里保卫 [LOCATION]\\n[猎头帮 - 保护实体并护航 VHRT]<EM3>250 REP</EM3>"
+      "tr": "从佣兵手里保卫 [LOCATION]\\n[猎头帮 - 保护实体并护航 VHRT]"
     },
     "cfp_defend-criminals_title_001": {
       "en": "Defend [LOCATION] from Outlaws",
-      "tr": "从不法分子手中防守 [LOCATION]<EM3>75 REP</EM3>"
+      "tr": "从不法分子手中防守 [LOCATION]"
     },
     "Headhunters_DefendDestructibleEntites_VH_Title_001": {
       "en": "Defend Fuel Tanks From Mercs",
-      "tr": "从佣兵手里保卫 [OBJECTS]\\n[猎头帮 - 保护可摧毁实体 VHRT]<EM3>250 REP</EM3>"
+      "tr": "从佣兵手里保卫 [OBJECTS]\\n[猎头帮 - 保护可摧毁实体 VHRT]"
     },
     "Intersec_DefendShip_Title_Easy_001": {
       "en": "Defend InterSec Operative",
-      "tr": "保卫互安特工\\n[互安防务 - 保卫飞船 LRT]<EM3>100 REP</EM3>"
+      "tr": "保卫互安特工\\n[互安防务 - 保卫飞船 LRT]"
     },
     "cfp_eliminateall_fromCFP_hh_M_title_001": {
       "en": "Defenders needed against Headhunters",
-      "tr": "需要抵抗者以对抗猎头帮<EM3>100 REP</EM3>"
+      "tr": "需要抵抗者以对抗猎头帮"
     },
     "Local_RecoverSingle_Title_002": {
       "en": "Deliquent Delivery",
@@ -1021,19 +1021,19 @@
     },
     "LingFamily_RecoverCargo_VeryHard_Title": {
       "en": "Delivery of Abandoned Ling Cargo",
-      "tr": "运送玲家快递被抛弃的货物\\n[玲家快递 - 取回货物 非常困难 无战斗]<EM3>250 REP</EM3>"
+      "tr": "运送玲家快递被抛弃的货物\\n[玲家快递 - 取回货物 非常困难 无战斗]"
     },
     "cfp_sabotage_servers_M_HH_title_001": {
       "en": "Destroy Headhunter Stolen Data",
-      "tr": "摧毁猎头帮盗取的数据<EM3>125 REP</EM3>"
+      "tr": "摧毁猎头帮盗取的数据"
     },
     "Hockrow_DestroyItems_Servers_Locked_EliminateAll_M_Title_001": {
       "en": "Destroy Illegal Data Hub",
-      "tr": "摧毁非法数据枢纽\\n[霍克罗 - 破坏/消灭人员 MRT]<EM3>175 REP</EM3>"
+      "tr": "摧毁非法数据枢纽\\n[霍克罗 - 破坏/消灭人员 MRT]"
     },
     "cfp_sabotage_VH_title_001": {
       "en": "Destroy Outlaw Data Servers",
-      "tr": "摧毁不法分子的数据服务器<EM3>150 REP</EM3>"
+      "tr": "摧毁不法分子的数据服务器"
     },
     "Northrock_DestroyItems_Gas_Hostiles_Title_001": {
       "en": "Destroy Outlaw Fuel Tanks",
@@ -1045,31 +1045,31 @@
     },
     "cfp_sabotage_servers_VH_XT_title_001": {
       "en": "Destroy XenoThreat Data Servers",
-      "tr": "摧毁异种威胁数据服务器<EM3>300 REP</EM3>"
+      "tr": "摧毁异种威胁数据服务器"
     },
     "headhunters_bombingrun_VH_XT_title_001": {
       "en": "Destroy XenoThreat Fuel Reserves",
-      "tr": "炸掉异种威胁的燃料储备\\n[猎头帮 - 轰炸 异种威胁 VHRT]<EM3>3200 REP</EM3>"
+      "tr": "炸掉异种威胁的燃料储备\\n[猎头帮 - 轰炸 异种威胁 VHRT]"
     },
     "cfp_sabotage_servers_H_XT_title_001": {
       "en": "Destroy XenoThreat Logistic Data",
-      "tr": "摧毁异种威胁的物流数据<EM3>75 REP</EM3>"
+      "tr": "摧毁异种威胁的物流数据"
     },
     "vaughn_assassination_PA_VH_title": {
       "en": "Destroying the Alliance",
-      "tr": "摧毁联盟\\n[沃恩 - 刺杀 人民联盟 VHRT]<EM3>100 REP</EM3>"
+      "tr": "摧毁联盟\\n[沃恩 - 刺杀 人民联盟 VHRT]"
     },
     "CB_URWG_R_Cornerstone_Diagnostics_Download_Single_M_Title_001": {
       "en": "Diagnostic Data Needed",
-      "tr": "需要诊断数据\\n[基石开发 - 下载数据]<EM3>175 REP</EM3>"
+      "tr": "需要诊断数据\\n[基石开发 - 下载数据]"
     },
     "CFP_SabotageRelays_HH_001_Title": {
       "en": "Disable Headhunter Comm Towers",
-      "tr": "瘫痪猎头帮的通讯塔\\n[繁荣公民 - 关闭通讯塔]<EM3>75 REP</EM3>"
+      "tr": "瘫痪猎头帮的通讯塔\\n[繁荣公民 - 关闭通讯塔]"
     },
     "TheCollector_Recipes_Title_Molten": {
       "en": "Do Lava Suit",
-      "tr": "做熔岩套装\\n[兑换 - 岩层护甲 热浪]<EM3>25 REP</EM3>"
+      "tr": "做熔岩套装\\n[兑换 - 岩层护甲 热浪]"
     },
     "searchbodyspace_title_H": {
       "en": "Locate Missing Agent: [TARGET]",
@@ -1077,19 +1077,19 @@
     },
     "vaughn_searchbody_space_H_Title_001": {
       "en": "Down For the Count",
-      "tr": "被击倒\\n[沃恩 - 寻找尸体 HRT]<EM3>200 REP</EM3>"
+      "tr": "被击倒\\n[沃恩 - 寻找尸体 HRT]"
     },
     "Intersec_ShipWaveAttack_DrawOutBoss_S_Van_Title_001": {
       "en": "Draw Out Maulers",
-      "tr": "引出重拳\\n[互安防务 - 飞船战斗 多波次 ERT]<EM3>300 REP</EM3>"
+      "tr": "引出重拳\\n[互安防务 - 飞船战斗 多波次 ERT]"
     },
     "headhunters_ChainElimAll_1C_ElimSpec_AttackCFP_M_title_001": {
       "en": "Driving CFP out",
-      "tr": "驱逐繁荣公民<EM3>150 REP</EM3>"
+      "tr": "驱逐繁荣公民"
     },
     "headhunters_EliminateSpecific_XenoThreat_title_001": {
       "en": "Drop a XenoThreat",
-      "tr": "放倒一名异种威胁<EM3>400 REP</EM3>"
+      "tr": "放倒一名异种威胁"
     },
     "Local_DeliverySingleToMulti_2Items_Title_003": {
       "en": "Drop My Rocks Off",
@@ -1101,15 +1101,15 @@
     },
     "deadsaints_recoveritem_Intro_Title_001": {
       "en": "Easy Creds for Easy Work",
-      "tr": "轻轻松松赚小钱\\n[死亡圣徒 - 物品取回 入门]<EM3>100 REP</EM3>"
+      "tr": "轻轻松松赚小钱\\n[死亡圣徒 - 物品取回 入门]"
     },
     "FTL_RecoverItem_Intro_Title_001": {
       "en": "NEW RETRIEVAL RUN AVAILABLE",
-      "tr": "新取回任务可接取\\n[超光速快递 - 物品取回 入门]<EM3>100 REP</EM3>"
+      "tr": "新取回任务可接取\\n[超光速快递 - 物品取回 入门]"
     },
     "RedWind_RecoverItem_Intro_Title_001": {
       "en": "Red Wind Seeking New Couriers",
-      "tr": "红风物流寻找新的快递员\\n[红风物流 - 物品取回 入门]<EM3>100 REP</EM3>"
+      "tr": "红风物流寻找新的快递员\\n[红风物流 - 物品取回 入门]"
     },
     "bitzeros_shipheist_E_title_001": {
       "en": "Easy Pickings",
@@ -1117,19 +1117,19 @@
     },
     "Battaglia_RPT_ScanMine_05_title": {
       "en": "Efficient Miners Wanted",
-      "tr": "诚招高效矿工\\n[巴塔利亚 - 扫描与采矿]<EM3>400 REP</EM3>"
+      "tr": "诚招高效矿工\\n[巴塔利亚 - 扫描与采矿]"
     },
     "cfp_bombingrun_E_title_001": {
       "en": "Eliminate Fuel Stores",
-      "tr": "摧毁燃料储备<EM3>200 REP</EM3>"
+      "tr": "摧毁燃料储备"
     },
     "Northrock_DestroyItems_Gas_Hostiles_M_Title_001": {
       "en": "Eliminate Pirate Fuel Cache",
-      "tr": "清除海盗燃料库\\n[北境之岩 - 破坏 MRT]<EM3>175 REP</EM3>"
+      "tr": "清除海盗燃料库\\n[北境之岩 - 破坏 MRT]"
     },
     "InterSec_KillShip_Vanduul_Title_Super_001": {
       "en": "Eliminate Vanduul Ship",
-      "tr": "消灭剜度飞船\\n[互安防务 - 击杀飞船 ERT]<EM3>300 REP</EM3>"
+      "tr": "消灭剜度飞船\\n[互安防务 - 击杀飞船 ERT]"
     },
     "Foxwell_X2_DrawOutBoss_Title": {
       "en": "Eliminate XenoThreat Enforcer",
@@ -1137,39 +1137,39 @@
     },
     "HeadHunters_ShipAmbush_S_title_001": {
       "en": "Elite Op",
-      "tr": "精英行动\\n[猎头帮 - 伏击 ERT]<EM3>300 REP</EM3>"
+      "tr": "精英行动\\n[猎头帮 - 伏击 ERT]"
     },
     "Battaglia_Story02_title": {
       "en": "Emergency: Blinding Hope in Trouble",
-      "tr": "紧急：炫目希望号有麻烦<EM3>800 REP</EM3>"
+      "tr": "紧急：炫目希望号有麻烦"
     },
     "EckhartSecurity_KillSingle_H_Title_001": {
       "en": "End [TARGET]'s Reign of Terror",
-      "tr": "终结 [TARGET] 的恐怖统治\\n[埃克哈特 - 消灭人员 HRT]<EM3>400 REP</EM3>"
+      "tr": "终结 [TARGET] 的恐怖统治\\n[埃克哈特 - 消灭人员 HRT]"
     },
     "EckhartSecurity_MultiEliminateAll_S_Title_001": {
       "en": "End Hostile Takeover",
-      "tr": "终结恶意收购\\n[埃克哈特 - 消灭人员 ERT]<EM3>100 REP</EM3>"
+      "tr": "终结恶意收购\\n[埃克哈特 - 消灭人员 ERT]"
     },
     "Intersec_3Way_Title_Hard_001": {
       "en": "Engage Shattered Blade and Vanduul",
-      "tr": "与碎刃帮和剜度交战\\n[互安防务 - 击杀飞船 HRT]<EM3>300 REP</EM3>"
+      "tr": "与碎刃帮和剜度交战\\n[互安防务 - 击杀飞船 HRT]"
     },
     "FTL_Courier_Nyx_Easy_Title_001": {
       "en": "ENTRY LVL. COURIER NEEDED IN NYX",
-      "tr": "尼克斯星系需要入门级快递员\\n[超光速快递 - 投递 简单]<EM3>100 REP</EM3>"
+      "tr": "尼克斯星系需要入门级快递员\\n[超光速快递 - 投递 简单]"
     },
     "FTL_Courier_Stanton_Easy_Title_001": {
       "en": "ENTRY LVL. COURIER NEEDED IN STANTON",
-      "tr": "斯坦顿星系需要入门级快递员\\n[超光速快递 - 投递 简单]<EM3>100 REP</EM3>"
+      "tr": "斯坦顿星系需要入门级快递员\\n[超光速快递 - 投递 简单]"
     },
     "cfp_sabotage_server_elimiatespecific_HH_title_001": {
       "en": "Eradicate All Traces of Headhunter Data",
-      "tr": "消灭猎头帮数据的所有痕迹<EM3>1500 REP</EM3>"
+      "tr": "消灭猎头帮数据的所有痕迹"
     },
     "Intersec_ShipWaveAttack_DrawOutBoss_S_Title_001": {
       "en": "Eradicate UEE Threat: [TARGET]",
-      "tr": "根除 UEE 的威胁：[TARGET]\\n[互安防务 - 击杀飞船 ERT 多波次]<EM3>300 REP</EM3>"
+      "tr": "根除 UEE 的威胁：[TARGET]\\n[互安防务 - 击杀飞船 ERT 多波次]"
     },
     "northrock_bounty_prisoner_title_001": {
       "en": "Escapee Bounty Assignment: [TARGET]",
@@ -1177,39 +1177,39 @@
     },
     "cfp_eliminateall_intro_title_001": {
       "en": "Establishing Security",
-      "tr": "建立安全保障<EM3>25 REP</EM3>"
+      "tr": "建立安全保障"
     },
     "Foxwell_Mercenary_Intro_title_001": {
       "en": "Exciting New Opportunities with Foxwell Enforcement",
-      "tr": "与福克斯韦尔安保合作，激动人心的新机会<EM3>100 REP</EM3>"
+      "tr": "与福克斯韦尔安保合作，激动人心的新机会"
     },
     "EckhartSecurity_EliminateAll_DC_Title_001": {
       "en": "Expel Outlaws",
-      "tr": "驱逐不法分子\\n[埃克哈特 - 消灭人员]<EM3>500 REP</EM3>"
+      "tr": "驱逐不法分子\\n[埃克哈特 - 消灭人员]"
     },
     "RedWind_HaulCargo_AToB_title_01": {
       "en": "Trainee Hauler Needed for Direct Small Shipment",
-      "tr": "需要 [RANK] 级别运输工承接\\n[CARGO_GRADE] 直达 货物运输\\n[红风物流 - 一对一货运]<EM3>1000 REP</EM3>"
+      "tr": "需要 [RANK] 级别运输工承接\\n[CARGO_GRADE] 直达 货物运输\\n[红风物流 - 一对一货运]"
     },
     "RedWind_HaulCargo_SingleToMulti_title_01": {
       "en": "Senior Hauler Needed for Large Shipment",
-      "tr": "需要 [RANK] 级别运输工承接\\n[CARGO_GRADE] 货物运输\\n[红风物流 - 一对多货运]<EM3>1000 REP</EM3>"
+      "tr": "需要 [RANK] 级别运输工承接\\n[CARGO_GRADE] 货物运输\\n[红风物流 - 一对多货运]"
     },
     "RedWind_HaulCargo_MultiToSingle_title_01": {
       "en": "Senior Hauler Needed for Large Shipment",
-      "tr": "需要 [RANK] 级别运输工承接\\n[CARGO_GRADE] 货物运输\\n[红风物流 - 多对一货运]<EM3>1000 REP</EM3>"
+      "tr": "需要 [RANK] 级别运输工承接\\n[CARGO_GRADE] 货物运输\\n[红风物流 - 多对一货运]"
     },
     "cfp_maintenance_H_title_001": {
       "en": "Extensive Repairs Needed: Yang's Place",
-      "tr": "需要大规模维修: [LOCATION]<EM3>400 REP</EM3>"
+      "tr": "需要大规模维修: [LOCATION]"
     },
     "Covalex_RecoverCargo_VeryEasy_Title": {
       "en": "Extra Small Covalex Shipment Needs Recovering",
-      "tr": "超小批量科瓦莱什货物需要追回\\n[科瓦莱什 - 取回货物 非常简单 无战斗]<EM3>50 REP</EM3>"
+      "tr": "超小批量科瓦莱什货物需要追回\\n[科瓦莱什 - 取回货物 非常简单 无战斗]"
     },
     "Battaglia_RPT_Scan_Golem_title": {
       "en": "Extra Special Job",
-      "tr": "额外特别任务\\n[巴塔利亚 - 扫描 奖励魔像]<EM3>800 REP</EM3>"
+      "tr": "额外特别任务\\n[巴塔利亚 - 扫描 奖励魔像]"
     },
     "TheCollector_Recipes_Title_L22Wolf": {
       "en": "Extra Special Wolf",
@@ -1217,15 +1217,15 @@
     },
     "EckhartSecurity_RecoverCargo_Super_Title": {
       "en": "Extreme Risk Cargo Retrieval",
-      "tr": "极高风险货物找回\\n[埃克哈特 - 取回货物 ERT]<EM3>300 REP</EM3>"
+      "tr": "极高风险货物找回\\n[埃克哈特 - 取回货物 ERT]"
     },
     "eckhart_defendship_multi_SRT_title_001": {
       "en": "Extremely Dangerous Defense",
-      "tr": "极其危险的保卫\\n[埃克哈特 - 保卫飞船 ERT]<EM3>300 REP</EM3>"
+      "tr": "极其危险的保卫\\n[埃克哈特 - 保卫飞船 ERT]"
     },
     "TheCollector_Ships_F8C_Milt_TItle": {
       "en": "F8 War Mod",
-      "tr": "F8 战争改款\\n[兑换 - F8C 闪电 维科洛战争版]<EM3>250 REP</EM3>"
+      "tr": "F8 战争改款\\n[兑换 - F8C 闪电 维科洛战争版]"
     },
     "Local_ResourceGathering_Fauna_MediumQuantity_Title_001": {
       "en": "Fast Turnaround Marok Gems",
@@ -1237,67 +1237,67 @@
     },
     "EckhartSecurity_Locate_KillSingle_Locked_H_Title_001": {
       "en": "Ferret Out [TARGET]",
-      "tr": "搜出 [TARGET]\\n[埃克哈特 - 找到/消灭人员 HRT]<EM3>400 REP</EM3>"
+      "tr": "搜出 [TARGET]\\n[埃克哈特 - 找到/消灭人员 HRT]"
     },
     "EckhartSecurity_DestroyServers_FacilityDelving_Title_003": {
       "en": "FIND SERVERS AT ASD SITE AND DESTROY",
-      "tr": "找到 ASD 站点的服务器并摧毁\\n[工程翼楼 - 管理区]<EM3>50 REP</EM3>"
+      "tr": "找到 ASD 站点的服务器并摧毁\\n[工程翼楼 - 管理区]"
     },
     "LingFamily_RecoverCargo_VeryEasy_Title": {
       "en": "Finish Interrupted Ling Delivery",
-      "tr": "完成玲家快递被中断的运输\\n[玲家快递 - 取回货物 非常简单 无战斗]<EM3>50 REP</EM3>"
+      "tr": "完成玲家快递被中断的运输\\n[玲家快递 - 取回货物 非常简单 无战斗]"
     },
     "HeadHunters_RecoverCargo_Medium_Title": {
       "en": "Finish the job",
-      "tr": "完成任务\\n[猎头帮 - 取回货物 MRT]<EM3>150 REP</EM3>"
+      "tr": "完成任务\\n[猎头帮 - 取回货物 MRT]"
     },
     "DeadSaints_RecoverCargo_VeryEasy_Title": {
       "en": "Finishing The Job",
-      "tr": "了结工作\\n[死亡圣徒 - 取回货物 VLRT]<EM3>50 REP</EM3>"
+      "tr": "了结工作\\n[死亡圣徒 - 取回货物 VLRT]"
     },
     "TheCollector_Ships_Firebird_TItle": {
       "en": "Firebird Mod",
-      "tr": "火鸟改款\\n[兑换 - 军刀 火鸟 维科洛战争版]<EM3>100 REP</EM3>"
+      "tr": "火鸟改款\\n[兑换 - 军刀 火鸟 维科洛战争版]"
     },
     "cfp_hauling_intro_title_001": {
       "en": "First Haul in System",
-      "tr": "星系中的第一次运输<EM3>25 REP</EM3>"
+      "tr": "星系中的第一次运输"
     },
     "TheCollector_Ships_Fortune_Indus_TItle": {
       "en": "Fortune ship for you",
-      "tr": "给你财运飞船\\n[兑换 - 财运 维科洛版]<EM3>30 REP</EM3>"
+      "tr": "给你财运飞船\\n[兑换 - 财运 维科洛版]"
     },
     "vaughn_assassination_PA_M_title": {
       "en": "Fracturing the Alliance",
-      "tr": "粉碎联盟\\n[沃恩 - 刺杀 人民联盟 MRT]<EM3>150 REP</EM3>"
+      "tr": "粉碎联盟\\n[沃恩 - 刺杀 人民联盟 MRT]"
     },
     "TheCollector_Recipes_Title_KopSkull": {
       "en": "Fun Kopion Skull Gun",
-      "tr": "趣味寇骈犬头骨枪\\n[兑换 - 视差 “趣味寇骈犬头骨” 能量突击步枪]<EM3>10 REP</EM3>"
+      "tr": "趣味寇骈犬头骨枪\\n[兑换 - 视差 “趣味寇骈犬头骨” 能量突击步枪]"
     },
     "TheCollector_Recipes_Title_MiltSkull": {
       "en": "Fun Military Skull Gun",
-      "tr": "趣味军用头骨枪\\n[兑换 - 视差 “趣味军用头骨” 能量突击步枪]<EM3>10 REP</EM3>"
+      "tr": "趣味军用头骨枪\\n[兑换 - 视差 “趣味军用头骨” 能量突击步枪]"
     },
     "RAIN_CollectResources_storm_title_003": {
       "en": "Gather Irradiated Valakkar Fangs",
-      "tr": "收集受辐射的瓦拉卡獠牙<EM3>150 REP</EM3>"
+      "tr": "收集受辐射的瓦拉卡獠牙"
     },
     "Hockrow_DestroyItems_Generators_Title_001": {
       "en": "Generator Demolition Contract",
-      "tr": "发电机拆除合约\\n[霍克罗 - 破坏]<EM3>50 REP</EM3>"
+      "tr": "发电机拆除合约\\n[霍克罗 - 破坏]"
     },
     "Hockrow_DestroyItems_Generators_H_Title_001": {
       "en": "Generator Strike",
-      "tr": "发电机突袭\\n[霍克罗 - 破坏 HRT]<EM3>400 REP</EM3>"
+      "tr": "发电机突袭\\n[霍克罗 - 破坏 HRT]"
     },
     "Headhunters_HaulCargo_MultiToSingle_title_01": {
       "en": "Getting Our Goods Back",
-      "tr": "取回我们的货物<EM3>200 REP</EM3>"
+      "tr": "取回我们的货物"
     },
     "HeadHunters_RecoverCargo_VeryHard_Title": {
       "en": "Getting what we deserve",
-      "tr": "拿我们应得的\\n[猎头帮 - 取回货物 VHRT]<EM3>250 REP</EM3>"
+      "tr": "拿我们应得的\\n[猎头帮 - 取回货物 VHRT]"
     },
     "Headhunters_EliminateSpecific_PAF_title_001": {
       "en": "Ghost [TARGET]",
@@ -1305,7 +1305,7 @@
     },
     "headhunters_killship_xenothreat_ert_title_001": {
       "en": "Ghost some XenoTrash",
-      "tr": "悄悄干掉一些异种垃圾<EM3>3200 REP</EM3>"
+      "tr": "悄悄干掉一些异种垃圾"
     },
     "Local_CourierSingleToMulti_2Items_Title_001": {
       "en": "Gift for Me and My Sister",
@@ -1313,11 +1313,11 @@
     },
     "headhunters_ChainElimAll_AttackGen_E_title_001": {
       "en": "Go on the warpath",
-      "tr": "踏上征途<EM3>400 REP</EM3>"
+      "tr": "踏上征途"
     },
     "TheCollector_Ships_Drake_Golem_Title": {
       "en": "Golem Rocks",
-      "tr": "魔像石头\\n[兑换 - 魔像 维科洛工作版]<EM3>30 REP</EM3>"
+      "tr": "魔像石头\\n[兑换 - 魔像 维科洛工作版]"
     },
     "bitzeros_shipheist_M_title_001": {
       "en": "Goods for the Getting",
@@ -1325,75 +1325,75 @@
     },
     "CB_URWG_R_Cornerstone_PowerOn-Antenna_Multi_M_Title_001": {
       "en": "Got a Few Antennas That Need Powering",
-      "tr": "有几根天线等着通电\\n[基石开发 - 换保险]<EM3>175 REP</EM3>"
+      "tr": "有几根天线等着通电\\n[基石开发 - 换保险]"
     },
     "HeadHunters_RecoverCargo_VeryEasy_Title": {
       "en": "Grab ‘n’ go",
-      "tr": "拿上就走\\n[猎头帮 - 取回货物 VLRT]<EM3>50 REP</EM3>"
+      "tr": "拿上就走\\n[猎头帮 - 取回货物 VLRT]"
     },
     "headhunters_eliminateall_xt_title_001": {
       "en": "Green light on [LOCATION]",
-      "tr": "攻击 [LOCATION] 已被批准<EM3>100 REP</EM3>"
+      "tr": "攻击 [LOCATION] 已被批准"
     },
     "headhunters_EliminateSpecific_Generic_VH_title_001": {
       "en": "Green light on [TARGET]",
-      "tr": "给 [TARGET] 开绿灯<EM3>1200 REP</EM3>"
+      "tr": "给 [TARGET] 开绿灯"
     },
     "headhunters_bombingrun_VE_title_001": {
       "en": "Ground The Upstarts",
-      "tr": "碾压愣头青\\n[猎头帮 - 轰炸 VLRT]<EM3>100 REP</EM3>"
+      "tr": "碾压愣头青\\n[猎头帮 - 轰炸 VLRT]"
     },
     "HeadHunters_DefendEntitesAndEscort_S_Title": {
       "en": "Guard [LOCATION] From Rivals",
-      "tr": "从死对头手里守住 [LOCATION]\\n[猎头帮 - 保护实体并护航 ERT]<EM3>300 REP</EM3>"
+      "tr": "从死对头手里守住 [LOCATION]\\n[猎头帮 - 保护实体并护航 ERT]"
     },
     "Headhunters_DefendDestructibleEntites_S_Title_001": {
       "en": "Guard Fuel Tanks At All Costs",
-      "tr": "不计代价守卫 [OBJECTS]\\n[猎头帮 - 保护可摧毁实体 ERT]<EM3>300 REP</EM3>"
+      "tr": "不计代价守卫 [OBJECTS]\\n[猎头帮 - 保护可摧毁实体 ERT]"
     },
     "TheCollector_Ships_Guardian_TItle": {
       "en": "Guardian Fight Mod",
-      "tr": "守护者战斗改款\\n[兑换 - 守护者 维科洛战争版]<EM3>100 REP</EM3>"
+      "tr": "守护者战斗改款\\n[兑换 - 守护者 维科洛战争版]"
     },
     "TheCollector_Ships_GuardianQI_TItle": {
       "en": "Guardian take down ship",
-      "tr": "守护者击落飞船\\n[兑换 - 守护者 QI 维科洛版]<EM3>100 REP</EM3>"
+      "tr": "守护者击落飞船\\n[兑换 - 守护者 QI 维科洛版]"
     },
     "TheCollector_Ships_GuardianMX_Title": {
       "en": "Guardian WiK-X",
-      "tr": "守护者 Wik-X\\n[兑换 - 守护者 MX 维科洛战争版]<EM3>100 REP</EM3>"
+      "tr": "守护者 Wik-X\\n[兑换 - 守护者 MX 维科洛战争版]"
     },
     "Intersec_DefendShip_Vanduul_Title_Super_001": {
       "en": "Handle Vanduul Attack on Ship",
-      "tr": "应对剜度对飞船的攻击\\n[互安防务 - 保卫飞船 ERT]<EM3>300 REP</EM3>"
+      "tr": "应对剜度对飞船的攻击\\n[互安防务 - 保卫飞船 ERT]"
     },
     "headhunters_HaulCargo_RegionLink_title_001": {
       "en": "Hauling ask.",
-      "tr": "运输请求<EM3>200 REP</EM3>"
+      "tr": "运输请求"
     },
     "cfp_defend_headhunters_H_title_001": {
       "en": "Headhunter attack on [LOCATION]",
-      "tr": "猎头帮袭击 [LOCATION]<EM3>200 REP</EM3>"
+      "tr": "猎头帮袭击 [LOCATION]"
     },
     "headhunters_defendship_LRT_PA_title_001": {
       "en": "Headhunter Needs Help",
-      "tr": "猎头帮需要帮助\\n[猎头帮 - 保卫飞船 人民联盟 LRT]<EM3>100 REP</EM3>"
+      "tr": "猎头帮需要帮助\\n[猎头帮 - 保卫飞船 人民联盟 LRT]"
     },
     "headhunters_defendship_LRT_title_001": {
       "en": "Headhunter Pilot in Trouble",
-      "tr": "猎头帮飞行员有麻烦<EM3>150 REP</EM3>"
+      "tr": "猎头帮飞行员有麻烦"
     },
     "headhunters_defendship_VLRT_title_001": {
       "en": "Headhunter Pilot Needs a Hand",
-      "tr": "猎头帮飞行员需要帮一把<EM3>100 REP</EM3>"
+      "tr": "猎头帮飞行员需要帮一把"
     },
     "headhunters_defendship_MRT_title_001": {
       "en": "Headhunter Ship Needs Backup",
-      "tr": "猎头帮飞船需要支援<EM3>200 REP</EM3>"
+      "tr": "猎头帮飞船需要支援"
     },
     "TheCollector_Recipes_Title_SuperHeavyCombat": {
       "en": "Heavy and Bright",
-      "tr": "沉重又明亮\\n[兑换 - BUL-H4 护甲 雪地迷彩]<EM3>10 REP</EM3>"
+      "tr": "沉重又明亮\\n[兑换 - BUL-H4 护甲 雪地迷彩]"
     },
     "Local_ResourceGathering_Fauna_LowQuantity_Title_002": {
       "en": "Help A Veteran Out",
@@ -1401,7 +1401,7 @@
     },
     "cfp_defendship_multi_HRT_SB_title_001": {
       "en": "Help Ambushed Convoy",
-      "tr": "帮助被伏击的舰队\\n[繁荣公民 - 保卫飞船 碎刃帮 HRT]<EM3>200 REP</EM3>"
+      "tr": "帮助被伏击的舰队\\n[繁荣公民 - 保卫飞船 碎刃帮 HRT]"
     },
     "Local_ResourceGathering_FPSMining_LowQuantity_Title_001": {
       "en": "Help An Artist Out",
@@ -1409,23 +1409,23 @@
     },
     "CFP_ShipWaveAttack_ClearHostiles_Title_VE_001": {
       "en": "Help Deal with Outlaw Hunting Party",
-      "tr": "协助应对不法分子狩猎队\\n[繁荣公民 - 击杀飞船 VLRT 多波次]<EM3>100 REP</EM3>"
+      "tr": "协助应对不法分子狩猎队\\n[繁荣公民 - 击杀飞船 VLRT 多波次]"
     },
     "cfp_ChainElimAll_1C_HHAttack_M_title_001": {
       "en": "Help defend [LOCATION] from Headhunters",
-      "tr": "帮助防御 [LOCATION] 免受猎头帮的攻击<EM3>300 REP</EM3>"
+      "tr": "帮助防御 [LOCATION] 免受猎头帮的攻击"
     },
     "headhunters_defendship_VLRT_PA_title_001": {
       "en": "Help Headhunters Prospect",
-      "tr": "帮助猎头帮新人\\n[猎头帮 - 保卫飞船 人民联盟 VLRT]<EM3>100 REP</EM3>"
+      "tr": "帮助猎头帮新人\\n[猎头帮 - 保卫飞船 人民联盟 VLRT]"
     },
     "Foxwell_EliminateAll_Allies_title_001": {
       "en": "Help Protect Site",
-      "tr": "协助保护站点<EM3>100 REP</EM3>"
+      "tr": "协助保护站点"
     },
     "CB_URWG_L_Cornerstone_PowerOn-Extractor_Single_E_Title_001": {
       "en": "Help with a Mining Extractor",
-      "tr": "帮忙处理一台采矿提取器\\n[基石开发 - 换电池]<EM3>50 REP</EM3>"
+      "tr": "帮忙处理一台采矿提取器\\n[基石开发 - 换电池]"
     },
     "Local_CourierSingle_Title_006": {
       "en": "Help with a Sale",
@@ -1433,47 +1433,47 @@
     },
     "TheCollector_Recipes_Title_Hush": {
       "en": "Hide Snow Suit",
-      "tr": "躲藏雪地套装\\n[兑换 - 幽影护甲 雪地迷彩]<EM3>25 REP</EM3>"
+      "tr": "躲藏雪地套装\\n[兑换 - 幽影护甲 雪地迷彩]"
     },
     "EckhartSecurity_RecoverCargo_Hard_Title": {
       "en": "High Risk Shipment Recovery",
-      "tr": "高风险货物取回\\n[埃克哈特 - 取回货物 HRT]<EM3>200 REP</EM3>"
+      "tr": "高风险货物取回\\n[埃克哈特 - 取回货物 HRT]"
     },
     "Hockrow_DownloadSingle_H_Title_001": {
       "en": "High Value Data Acquisition",
-      "tr": "高价值数据获取\\n[霍克罗 - 下载 HRT]<EM3>400 REP</EM3>"
+      "tr": "高价值数据获取\\n[霍克罗 - 下载 HRT]"
     },
     "EckhartSecurity_EliminateBoss_DC_Title_001": {
       "en": "High-Risk Bounty: [TARGET]",
-      "tr": "高风险赏金：[TARGET]\\n[埃克哈特 - 消灭人员]<EM3>500 REP</EM3>"
+      "tr": "高风险赏金：[TARGET]\\n[埃克哈特 - 消灭人员]"
     },
     "eckhart_defendship_multi_HRT_title_001": {
       "en": "High-Risk Ship Encounter",
-      "tr": "高风险飞船冲突\\n[埃克哈特 - 保卫飞船 HRT]<EM3>200 REP</EM3>"
+      "tr": "高风险飞船冲突\\n[埃克哈特 - 保卫飞船 HRT]"
     },
     "Eckhart_ShipAmbush_S_title": {
       "en": "Highly Dangerous Ambush",
-      "tr": "高危险的伏击\\n[埃克哈特 - 伏击 ERT]<EM3>300 REP</EM3>"
+      "tr": "高危险的伏击\\n[埃克哈特 - 伏击 ERT]"
     },
     "headhunters_ChainElimAll_3C_ElimSpec_AttackCFP_VH_title_001": {
       "en": "Hit a CFP Complex",
-      "tr": "攻击一个繁荣公民建筑群<EM3>300 REP</EM3>"
+      "tr": "攻击一个繁荣公民建筑群"
     },
     "headhunters_killship_cfp_mrt_title_001": {
       "en": "Hit a CFP Ship",
-      "tr": "攻击一艘繁荣公民的飞船<EM3>300 REP</EM3>"
+      "tr": "攻击一艘繁荣公民的飞船"
     },
     "headhunters_ChainElimAll_Boss_XenoThreat_VH_title_001": {
       "en": "Hit on XenoThreat command",
-      "tr": "攻击异种威胁指挥部<EM3>400 REP</EM3>"
+      "tr": "攻击异种威胁指挥部"
     },
     "headhunters_EliminateAll_XenoThreat_H_title_001": {
       "en": "Hit XenoThreat at [LOCATION]",
-      "tr": "攻击 [LOCATION] 的异种威胁<EM3>300 REP</EM3>"
+      "tr": "攻击 [LOCATION] 的异种威胁"
     },
     "headhunters_eliminateall_cfp_E_title_001": {
       "en": "Hitting a CFP site",
-      "tr": "攻击繁荣公民的站点<EM3>50 REP</EM3>"
+      "tr": "攻击繁荣公民的站点"
     },
     "Local_ResourceGathering_GroundVehicleMining_LowQuantity_Title_001": {
       "en": "Homestead Emergency",
@@ -1485,7 +1485,7 @@
     },
     "TheCollector_Recipes_Title_NonePistol": {
       "en": "Hot Shot",
-      "tr": "热辣射击手枪\\n[兑换 - 三重击 “热浪” 手枪]<EM3>10 REP</EM3>"
+      "tr": "热辣射击手枪\\n[兑换 - 三重击 “热浪” 手枪]"
     },
     "Local_DeliverySingle_Title_001": {
       "en": "Housewarming Fiasco",
@@ -1493,19 +1493,19 @@
     },
     "EckhartSecurity_EliminateSpecific_DC_Title_001": {
       "en": "Hunt Bounty: [TARGET]",
-      "tr": "追猎赏金：[TARGET]\\n[埃克哈特 - 消灭人员]<EM3>500 REP</EM3>"
+      "tr": "追猎赏金：[TARGET]\\n[埃克哈特 - 消灭人员]"
     },
     "EckhartSecurity_Locate_KillSingle_M_Title_001": {
       "en": "Hunt Down [TARGET]",
-      "tr": "追猎 [TARGET]\\n[埃克哈特 - 找到/消灭人员 VLRT]<EM3>175 REP</EM3>"
+      "tr": "追猎 [TARGET]\\n[埃克哈特 - 找到/消灭人员 VLRT]"
     },
     "EckhartSecurity_MultiLocate_KillSingle_E_Title_001": {
       "en": "Hunt Down [TARGET]",
-      "tr": "追捕 [TARGET]\\n[埃克哈特 - 找到/消灭人员 LRT]<EM3>175 REP</EM3>"
+      "tr": "追捕 [TARGET]\\n[埃克哈特 - 找到/消灭人员 LRT]"
     },
     "Headhunters_SecurityPatrol_S_Title_001": {
       "en": "Hunt Some Heads",
-      "tr": "猎一些头\\n[猎头帮 - 巡逻 ERT]<EM3>300 REP</EM3>"
+      "tr": "猎一些头\\n[猎头帮 - 巡逻 ERT]"
     },
     "LingFamily_delivery_name_ICC_Special_Cryo": {
       "en": "ICC Special Delivery",
@@ -1513,7 +1513,7 @@
     },
     "Battaglia_Story03_title": {
       "en": "Idea for Isaac",
-      "tr": "关于艾萨克的想法<EM3>800 REP</EM3>"
+      "tr": "关于艾萨克的想法"
     },
     "Local_ResourceGathering_Plants_MediumQuantity_Title_003": {
       "en": "Idiot In Trouble",
@@ -1521,15 +1521,15 @@
     },
     "EckhartSecurity_DestroyServers_FacilityDelving_Title_001": {
       "en": "INFILITRATE ASD SITE AND DESTROY SERVERS",
-      "tr": "潜入 ASD 并摧毁服务器\\n[研究翼楼 - 能源实验室]<EM3>50 REP</EM3>"
+      "tr": "潜入 ASD 并摧毁服务器\\n[研究翼楼 - 能源实验室]"
     },
     "RepairOxygenKiosk_Title": {
       "en": "Inmate Maintenance Opportunity",
-      "tr": "囚犯维修工作机会<EM3>100 REP</EM3>"
+      "tr": "囚犯维修工作机会"
     },
     "Hockrow_UploadSingle_H_Title_001": {
       "en": "Install Server Killer",
-      "tr": "安装服务器杀手\\n[霍克罗 - 上传]<EM3>400 REP</EM3>"
+      "tr": "安装服务器杀手\\n[霍克罗 - 上传]"
     },
     "Highpoint_KillAnimals_MultiType_H_title": {
       "en": "Intensive Eradication Effort",
@@ -1537,23 +1537,23 @@
     },
     "CFP_Delivery_Outpost_title_001": {
       "en": "Inter-Outpost Delivery at [DESTINATION]",
-      "tr": "在 [DESTINATION] 的前哨站之间配送\\n[繁荣公民 - 一对一投递]<EM3>50 REP</EM3>"
+      "tr": "在 [DESTINATION] 的前哨站之间配送\\n[繁荣公民 - 一对一投递]"
     },
     "CFP_Delivery_Outpost_Multi_title_001": {
       "en": "Inter-Outpost Delivery at [DESTINATION] - Multiple Boxes",
-      "tr": "在 [DESTINATION] 的前哨站之间配送 - 多个箱子\\n[繁荣公民 - 一对一投递]<EM3>200 REP</EM3>"
+      "tr": "在 [DESTINATION] 的前哨站之间配送 - 多个箱子\\n[繁荣公民 - 一对一投递]"
     },
     "Intersec_ShipWaveAttack_S_Van_Title_001": {
       "en": "Intercept Vanduul Fleet",
-      "tr": "拦截剜度舰队\\n[互安防务 - 飞船战斗 多波次 ERT]<EM3>300 REP</EM3>"
+      "tr": "拦截剜度舰队\\n[互安防务 - 飞船战斗 多波次 ERT]"
     },
     "CFP_RecoverCargo_Easy_Title": {
       "en": "Intercepted Supply Run",
-      "tr": "供应被中断\\n[繁荣公民 - 取回货物 LRT]<EM3>100 REP</EM3>"
+      "tr": "供应被中断\\n[繁荣公民 - 取回货物 LRT]"
     },
     "Intersec_ShipWaveAttack_DrawOutBoss_VH_Van_Title_001": {
       "en": "Interdict Vanduul Maulers",
-      "tr": "拦截剜度重拳\\n[互安防务 - 飞船战斗 多波次 VHRT]<EM3>300 REP</EM3>"
+      "tr": "拦截剜度重拳\\n[互安防务 - 飞船战斗 多波次 VHRT]"
     },
     "Foxwell_X2_ShipWaves_Title": {
       "en": "Interdict XenoThreat Attack Force",
@@ -1561,7 +1561,7 @@
     },
     "RAIN_intro_name_01": {
       "en": "Interested in Building a Better Future?",
-      "tr": "有兴趣共建更美好的未来吗？<EM3>50 REP</EM3>"
+      "tr": "有兴趣共建更美好的未来吗？"
     },
     "TheCollector_Recipes_Title_IroncladAssault": {
       "en": "Ironclad Fight Better",
@@ -1573,7 +1573,7 @@
     },
     "HeadHunters_RecoverCargo_Hard_Title": {
       "en": "Jackpot",
-      "tr": "头奖\\n[猎头帮 - 取回货物 HRT]<EM3>200 REP</EM3>"
+      "tr": "头奖\\n[猎头帮 - 取回货物 HRT]"
     },
     "Hockrow_FacilityDelve_P1M2_title": {
       "en": "Jorrit Dossier: Access Engineering Files",
@@ -1629,51 +1629,51 @@
     },
     "BHG_Certification_Hard_Title": {
       "en": "Journeyman Tracker License Certification",
-      "tr": "职业赏金猎人执照<EM3>50 REP</EM3>"
+      "tr": "职业赏金猎人执照"
     },
     "FTL_Courier_Stanton_Medium_Title_001": {
       "en": "JR. LVL. COURIER NEEDED IN STANTON",
-      "tr": "斯坦顿星系需要初级快递员\\n[超光速快递 - 投递 中等难度]<EM3>100 REP</EM3>"
+      "tr": "斯坦顿星系需要初级快递员\\n[超光速快递 - 投递 中等难度]"
     },
     "HeadHunters_DefendEntitesAndEscort_VE_Title": {
       "en": "Keep [LOCATION] Safe",
-      "tr": "保证 [LOCATION] 安全\\n[猎头帮 - 保护实体并护航 VLRT]<EM3>100 REP</EM3>"
+      "tr": "保证 [LOCATION] 安全\\n[猎头帮 - 保护实体并护航 VLRT]"
     },
     "Headhunters_DefendDestructibleEntites_VE_Title_001": {
       "en": "Keep Fuel Tanks Safe From Upstarts",
-      "tr": "从愣头青手里保证 [OBJECTS] 的安全\\n[猎头帮 - 保护可摧毁实体 VLRT]<EM3>100 REP</EM3>"
+      "tr": "从愣头青手里保证 [OBJECTS] 的安全\\n[猎头帮 - 保护可摧毁实体 VLRT]"
     },
     "headhunters_killship_cfp_hrt_title_001": {
       "en": "Kill Order",
-      "tr": "杀戮订单<EM3>600 REP</EM3>"
+      "tr": "杀戮订单"
     },
     "headhunters_EliminateSpecific_Generic_E_title_001": {
       "en": "Kill the king",
-      "tr": "刺王杀驾<EM3>100 REP</EM3>"
+      "tr": "刺王杀驾"
     },
     "Covalex_RecoverCargo_Hard_Title": {
       "en": "Large Covalex Shipment Needs Recovering",
-      "tr": "大批量科瓦莱什货物需要追回\\n[科瓦莱什 - 取回货物 困难 无战斗]<EM3>200 REP</EM3>"
+      "tr": "大批量科瓦莱什货物需要追回\\n[科瓦莱什 - 取回货物 困难 无战斗]"
     },
     "Covalex_HaulCargo_AToB_Nyx_MassResource_Reverse_L_Title_001": {
       "en": "Large Mining Supplies Delivery Off-World",
-      "tr": "大规模 矿业物资 运往星球外\\n[科瓦莱什 - 一对一货运]<EM3>400 REP</EM3>"
+      "tr": "大规模 矿业物资 运往星球外\\n[科瓦莱什 - 一对一货运]"
     },
     "Covalex_HaulCargo_1to3_AidConstruction_Reverse_L_Title_001": {
       "en": "Large Multi-Delivery Construction Run",
-      "tr": "大规模 多地点送货 建材运输\\n[科瓦莱什 - 一对三货运]<EM3>425 REP</EM3>"
+      "tr": "大规模 多地点送货 建材运输\\n[科瓦莱什 - 一对三货运]"
     },
     "Covalex_HaulCargo_1to3_ResourceRequired_L_Title_001": {
       "en": "Large Multi-Delivery Supply Run",
-      "tr": "大规模 多地点送货 补给运输\\n[科瓦莱什 - 一对三货运]<EM3>400 REP</EM3>"
+      "tr": "大规模 多地点送货 补给运输\\n[科瓦莱什 - 一对三货运]"
     },
     "Covalex_HaulCargo_3to1_AidConstruction_L_Title_001": {
       "en": "Large Multi-Pickup Construction Run",
-      "tr": "大规模 多地点取货 建材运输\\n[科瓦莱什 - 三对一货运]<EM3>425 REP</EM3>"
+      "tr": "大规模 多地点取货 建材运输\\n[科瓦莱什 - 三对一货运]"
     },
     "Covalex_HaulCargo_1to3_ResourceRequired_Reverse_L_Title_001": {
       "en": "Large Multi-Pickup Supply Run",
-      "tr": "大规模 多地点取货 补给运输\\n[科瓦莱什 - 三对一货运]<EM3>400 REP</EM3>"
+      "tr": "大规模 多地点取货 补给运输\\n[科瓦莱什 - 三对一货运]"
     },
     "Local_DeliveryMultiToSingle_3Items_Title_004": {
       "en": "Large Multi-Stop Cargo Delivery",
@@ -1681,11 +1681,11 @@
     },
     "Northrock_DestroyItems_Supplies_L_Title_001": {
       "en": "Large Scale Demolition Run",
-      "tr": "大规模爆破行动\\n[北境之岩 - 破坏]<EM3>175 REP</EM3>"
+      "tr": "大规模爆破行动\\n[北境之岩 - 破坏]"
     },
     "Covalex_HaulCargo_AToB_Nyx_MassResource_L_Title_001": {
       "en": "Large Supply Delivery to Planet",
-      "tr": "大规模 物资 运送至星球\\n[科瓦莱什 - 一对一货运]<EM3>400 REP</EM3>"
+      "tr": "大规模 物资 运送至星球\\n[科瓦莱什 - 一对一货运]"
     },
     "headhunters_maintenance_local_M_title_001": {
       "en": "Last Landings needs a bunch of repairs",
@@ -1697,79 +1697,79 @@
     },
     "Eckhart_ShipAmbush_M_title": {
       "en": "Launch Surprise Attack",
-      "tr": "发动奇袭\\n[埃克哈特 - 伏击 MRT]<EM3>150 REP</EM3>"
+      "tr": "发动奇袭\\n[埃克哈特 - 伏击 MRT]"
     },
     "LingFamilyHauling_Delivery_Nyx_RelocatePersonalEffects_Title": {
       "en": "Ling Cargo Relocation",
-      "tr": "玲家货物转运\\n[玲家快递 - 货运]<EM3>50 REP</EM3>"
+      "tr": "玲家货物转运\\n[玲家快递 - 货运]"
     },
     "LingFamily_Delivery_Nyx_RelocatePersonalEffects_L_Title_001": {
       "en": "Ling Cargo Relocation (Large)",
-      "tr": "玲家货物搬迁（大型）\\n[玲家快递 - 货运]<EM3>175 REP</EM3>"
+      "tr": "玲家货物搬迁（大型）\\n[玲家快递 - 货运]"
     },
     "LingFamily_Delivery_Nyx_RelocatePersonalEffects_M_Title_001": {
       "en": "Ling Cargo Relocation (Medium)",
-      "tr": "玲家货物搬迁（中型）\\n[玲家快递 - 货运]<EM3>100 REP</EM3>"
+      "tr": "玲家货物搬迁（中型）\\n[玲家快递 - 货运]"
     },
     "LingFamily_HaulCargo_AToB_title": {
       "en": "Ling Family Rookie Cargo Haul - Small Scale",
-      "tr": "玲家 [RANK] 货物运输 - [CARGO_GRADE] 级别\\n[玲家快递 - 一对一货运]<EM3>100 REP</EM3>"
+      "tr": "玲家 [RANK] 货物运输 - [CARGO_GRADE] 级别\\n[玲家快递 - 一对一货运]"
     },
     "LingFamily_HaulCargo_MultiToSingle_title": {
       "en": "Ling Family Rookie Cargo Haul - Small Scale",
-      "tr": "玲家 [RANK] 货物运输 - [CARGO_GRADE] 级别\\n[玲家快递 - 多对一货运]<EM3>100 REP</EM3>"
+      "tr": "玲家 [RANK] 货物运输 - [CARGO_GRADE] 级别\\n[玲家快递 - 多对一货运]"
     },
     "LingFamilyHauling_Delivery_Nyx_MiningGoodsNeeded_Title": {
       "en": "Ling Mining Goods Delivery",
-      "tr": "玲家采矿物资配送\\n[玲家快递 - 货运]<EM3>100 REP</EM3>"
+      "tr": "玲家采矿物资配送\\n[玲家快递 - 货运]"
     },
     "LingFamily_Delivery_Nyx_MiningGoodsNeeded_L_Title_001": {
       "en": "Ling Mining Goods Delivery (Large)",
-      "tr": "玲家采矿物资配送（大型）\\n[玲家快递 - 货运]<EM3>400 REP</EM3>"
+      "tr": "玲家采矿物资配送（大型）\\n[玲家快递 - 货运]"
     },
     "LingFamily_Delivery_Nyx_MiningGoodsNeeded_M_Title_001": {
       "en": "Ling Mining Goods Delivery (Medium)",
-      "tr": "玲家采矿物资配送（中型）\\n[玲家快递 - 货运]<EM3>175 REP</EM3>"
+      "tr": "玲家采矿物资配送（中型）\\n[玲家快递 - 货运]"
     },
     "LingFamilyHauling_HaulCargo_1to5_SmallBits_Title": {
       "en": "Ling Multi-Point Delivery",
-      "tr": "玲家多站点配送\\n[玲家快递 - 一对五货运]<EM3>100 REP</EM3>"
+      "tr": "玲家多站点配送\\n[玲家快递 - 一对五货运]"
     },
     "LingFamily_HaulCargo_1to5_SmallBits_L_Title_001": {
       "en": "Ling Multi-Point Delivery (Large)",
-      "tr": "玲家多站点配送（大型）\\n[玲家快递 - 一对五货运]<EM3>400 REP</EM3>"
+      "tr": "玲家多站点配送（大型）\\n[玲家快递 - 一对五货运]"
     },
     "LingFamily_HaulCargo_1to5_SmallBits_M_Title_001": {
       "en": "Ling Multi-Point Delivery (Medium)",
-      "tr": "玲家多站点配送（中型）\\n[玲家快递 - 一对五货运]<EM3>175 REP</EM3>"
+      "tr": "玲家多站点配送（中型）\\n[玲家快递 - 一对五货运]"
     },
     "LingFamilyHauling_HaulCargo_1to5_SmallBitsReverse_Title": {
       "en": "Ling Multi-Point Pickup",
-      "tr": "玲家多站点取货\\n[玲家快递 - 五对一货运]<EM3>100 REP</EM3>"
+      "tr": "玲家多站点取货\\n[玲家快递 - 五对一货运]"
     },
     "LingFamily_HaulCargo_1to5_SmallBitsReverse_L_Title_001": {
       "en": "Ling Multi-Point Pickup (Large)",
-      "tr": "玲家多站点取货（大型）\\n[玲家快递 - 五对一货运]<EM3>400 REP</EM3>"
+      "tr": "玲家多站点取货（大型）\\n[玲家快递 - 五对一货运]"
     },
     "LingFamily_HaulCargo_1to5_SmallBitsReverse_M_Title_001": {
       "en": "Ling Multi-Point Pickup (Medium)",
-      "tr": "玲家多站点取货（中型）\\n[玲家快递 - 五对一货运]<EM3>175 REP</EM3>"
+      "tr": "玲家多站点取货（中型）\\n[玲家快递 - 五对一货运]"
     },
     "LingFamilyHauling_Delivery_Nyx_SmallOreDelivery_Title": {
       "en": "Ling Ore Shipment",
-      "tr": "玲家矿石运输\\n[玲家快递 - 货运]<EM3>100 REP</EM3>"
+      "tr": "玲家矿石运输\\n[玲家快递 - 货运]"
     },
     "LingFamily_Delivery_Nyx_SmallOreDelivery_L_Title_001": {
       "en": "Ling Ore Shipment (Large)",
-      "tr": "玲家矿石运输（大型）\\n[玲家快递 - 货运]<EM3>400 REP</EM3>"
+      "tr": "玲家矿石运输（大型）\\n[玲家快递 - 货运]"
     },
     "LingFamily_Delivery_Nyx_SmallOreDelivery_M_Title_001": {
       "en": "Ling Ore Shipment (Medium)",
-      "tr": "玲家矿石运输（中型）\\n[玲家快递 - 货运]<EM3>175 REP</EM3>"
+      "tr": "玲家矿石运输（中型）\\n[玲家快递 - 货运]"
     },
     "LingFamily_RecoverCargo_Easy_Title": {
       "en": "Ling Shipment Recovery",
-      "tr": "取回玲家货物\\n[玲家快递 - 取回货物 简单 无战斗]<EM3>100 REP</EM3>"
+      "tr": "取回玲家货物\\n[玲家快递 - 取回货物 简单 无战斗]"
     },
     "LingFamilyHauling_RecoverVehicle_Safe_Title": {
       "en": "Ling Vehicle Relocation",
@@ -1777,7 +1777,7 @@
     },
     "Headhunters_Delivery_Outpost_Multi_title_001": {
       "en": "Little Heavy Lifting at [DESTINATION]",
-      "tr": "在 [DESTINATION] 搬点小重货<EM3>200 REP</EM3>"
+      "tr": "在 [DESTINATION] 搬点小重货"
     },
     "Local_CourierSingle_Title_002": {
       "en": "Little Surprise for My Daughter",
@@ -1789,27 +1789,27 @@
     },
     "Hockrow_searchbody_space_H_Title_001": {
       "en": "Locate Missing Agent: [TARGET]",
-      "tr": "找到失踪特工：[TARGET]\\n[霍克罗 - 寻找尸体 HRT]<EM3>200 REP</EM3>"
+      "tr": "找到失踪特工：[TARGET]\\n[霍克罗 - 寻找尸体 HRT]"
     },
     "Hockcrow_SearchBody_VeryEasy_Title_001": {
       "en": "Locate Missing Clients",
-      "tr": "寻找失踪的客户\\n[霍克罗 - 寻找尸体 VLRT]<EM3>100 REP</EM3>"
+      "tr": "寻找失踪的客户\\n[霍克罗 - 寻找尸体 VLRT]"
     },
     "Hockcrow_SearchBody_VeryHard_Title_001": {
       "en": "Locate Missing Contractors",
-      "tr": "寻找失踪的承包商\\n[霍克罗 - 寻找尸体 VHRT]<EM3>250 REP</EM3>"
+      "tr": "寻找失踪的承包商\\n[霍克罗 - 寻找尸体 VHRT]"
     },
     "Hockcrow_SearchBody_Super_Title_001": {
       "en": "Locate Missing Crew",
-      "tr": "寻找失踪的船员\\n[霍克罗 - 寻找尸体 ERT]<EM3>300 REP</EM3>"
+      "tr": "寻找失踪的船员\\n[霍克罗 - 寻找尸体 ERT]"
     },
     "Hockcrow_SearchBody_Easy_Title_001": {
       "en": "Locate Missing Employee",
-      "tr": "寻找失踪的员工\\n[霍克罗 - 寻找尸体 LRT]<EM3>100 REP</EM3>"
+      "tr": "寻找失踪的员工\\n[霍克罗 - 寻找尸体 LRT]"
     },
     "Hockcrow_SearchBody_Hard_Title_001": {
       "en": "Locate Missing Family Member",
-      "tr": "寻找失联的家庭成员\\n[霍克罗 - 寻找尸体 HRT]<EM3>200 REP</EM3>"
+      "tr": "寻找失联的家庭成员\\n[霍克罗 - 寻找尸体 HRT]"
     },
     "searchbodyspace_title_M": {
       "en": "My Deepest Condolences",
@@ -1817,7 +1817,7 @@
     },
     "Hockrow_searchbody_space_M_Title_001": {
       "en": "Locate Missing Friend: [TARGET]",
-      "tr": "找到失踪的好友：[TARGET]\\n[霍克罗 - 寻找尸体 MRT]<EM3>150 REP</EM3>"
+      "tr": "找到失踪的好友：[TARGET]\\n[霍克罗 - 寻找尸体 MRT]"
     },
     "searchbodyspace_title_VE": {
       "en": "Putting a Mind at Ease",
@@ -1825,19 +1825,19 @@
     },
     "Hockrow_searchbody_space_VE_Title_001": {
       "en": "Locate Missing Person: [TARGET]",
-      "tr": "找到失踪人员：[TARGET]\\n[霍克罗 - 寻找尸体 VLRT]<EM3>100 REP</EM3>"
+      "tr": "找到失踪人员：[TARGET]\\n[霍克罗 - 寻找尸体 VLRT]"
     },
     "Hockrow_searchbody_space_VH_Title_001": {
       "en": "Locate Missing Pilot: [TARGET]",
-      "tr": "找到失踪的飞行员：[TARGET]\\n[霍克罗 - 寻找尸体 VHRT]<EM3>250 REP</EM3>"
+      "tr": "找到失踪的飞行员：[TARGET]\\n[霍克罗 - 寻找尸体 VHRT]"
     },
     "Hockcrow_SearchBody_Medium_Title_001": {
       "en": "Locate Missing Team",
-      "tr": "寻找失踪的小组\\n[霍克罗 - 寻找尸体 MRT]<EM3>150 REP</EM3>"
+      "tr": "寻找失踪的小组\\n[霍克罗 - 寻找尸体 MRT]"
     },
     "Covalex_Delivery_Stanton_Hard_Title_001": {
       "en": "Long Distance Covalex Delivery Stanton",
-      "tr": "斯坦顿星系 远距离 科瓦莱什货运\\n[科瓦莱什 - 斯坦顿货运 困难]<EM3>100 REP</EM3>"
+      "tr": "斯坦顿星系 远距离 科瓦莱什货运\\n[科瓦莱什 - 斯坦顿货运 困难]"
     },
     "Local_ResourceGathering_GroundVehicleMining_MediumQuantity_Title_002": {
       "en": "Long Shot",
@@ -1845,11 +1845,11 @@
     },
     "headhunters_defendship_multi_SRT_PA_title_001": {
       "en": "Looking for a Damn Hero",
-      "tr": "急需一个英雄\\n[猎头帮 - 保卫飞船 人民联盟 ERT]<EM3>300 REP</EM3>"
+      "tr": "急需一个英雄\\n[猎头帮 - 保卫飞船 人民联盟 ERT]"
     },
     "headhunters_eliminateall_cfp_title_001": {
       "en": "Looking for a little revenge",
-      "tr": "想小小地报复一下<EM3>100 REP</EM3>"
+      "tr": "想小小地报复一下"
     },
     "Local_KillSingle_Title_001": {
       "en": "Looking For An Avenging Angel",
@@ -1857,63 +1857,63 @@
     },
     "Headhunters_SecurityPatrol_H_Title_001": {
       "en": "Looking For Trouble",
-      "tr": "主动找茬\\n[猎头帮 - 巡逻 HRT]<EM3>200 REP</EM3>"
+      "tr": "主动找茬\\n[猎头帮 - 巡逻 HRT]"
     },
     "DeadSaints_RecoverCargo_Super_Title": {
       "en": "Lost But Not Gone",
-      "tr": "迷失但并未消失\\n[死亡圣徒 - 取回货物 ERT]<EM3>300 REP</EM3>"
+      "tr": "迷失但并未消失\\n[死亡圣徒 - 取回货物 ERT]"
     },
     "RedWind_RecoverHaul_Nyx_1x32_E_Title_001": {
       "en": "Lost Cargo Container",
-      "tr": "遗失的集装箱\\n[红风物流 - 取回货物 1*32SCU]<EM3>100 REP</EM3>"
+      "tr": "遗失的集装箱\\n[红风物流 - 取回货物 1*32SCU]"
     },
     "RedWind_Recover_Nyx_3Box_E_Title_001": {
       "en": "Lost Shipment Recovery",
-      "tr": "遗失货运回收\\n[红风物流 - 取回货物 3箱]<EM3>100 REP</EM3>"
+      "tr": "遗失货运回收\\n[红风物流 - 取回货物 3箱]"
     },
     "EckhartSecurity_RecoverCargo_VeryEasy_Title": {
       "en": "Low Risk Cargo Retrieval",
-      "tr": "低风险货物找回\\n[埃克哈特 - 取回货物 VLRT]<EM3>50 REP</EM3>"
+      "tr": "低风险货物找回\\n[埃克哈特 - 取回货物 VLRT]"
     },
     "Shubin_Industrial_HandMining_Pyro_H_PlanetarySystem_Title_001": {
       "en": "Lrg. Purchase Order: Hand Mined Materials",
-      "tr": "大批量采购订单：手工开采矿石<EM3>150 REP</EM3>"
+      "tr": "大批量采购订单：手工开采矿石"
     },
     "Shubin_Industrial_HandMining_Stanton_H_PlanetarySystem_Title_001": {
       "en": "Lrg. Purchase Order: Hand Mined Materials",
-      "tr": "大批量采购订单：手工开采矿石<EM3>150 REP</EM3>"
+      "tr": "大批量采购订单：手工开采矿石"
     },
     "Shubin_Industrial_HandMining_Stanton_H_Planetary_Solar_Title_001": {
       "en": "Lrg. Purchase Order: Hand Mined Materials",
-      "tr": "大批量采购订单：手工开采矿石<EM3>150 REP</EM3>"
+      "tr": "大批量采购订单：手工开采矿石"
     },
     "Shubin_Industrial_ShipMining_Nyx_H_Secondary_Title_001": {
       "en": "Lrg. Purchase Order: Ship Mined Ore",
-      "tr": "大批量采购订单：飞船开采矿石<EM3>200 REP</EM3>"
+      "tr": "大批量采购订单：飞船开采矿石"
     },
     "Shubin_Industrial_ShipMining_Pyro_H_PrimarySecondary_Title_001": {
       "en": "Lrg. Purchase Order: Ship Mined Ore",
-      "tr": "大批量采购订单：飞船开采矿石<EM3>200 REP</EM3>"
+      "tr": "大批量采购订单：飞船开采矿石"
     },
     "Shubin_Industrial_ShipMining_Stanton_H_Secondary_Interstellar_Title_001": {
       "en": "Lrg. Purchase Order: Ship Mined Ore",
-      "tr": "大批量采购订单：飞船开采矿石<EM3>250 REP</EM3>"
+      "tr": "大批量采购订单：飞船开采矿石"
     },
     "Shubin_Industrial_ShipMining_Pyro_H_Secondary_Title_001": {
       "en": "Lrg. Purchase Order: Ship Mined Ore",
-      "tr": "大批量采购订单：飞船开采矿石<EM3>200 REP</EM3>"
+      "tr": "大批量采购订单：飞船开采矿石"
     },
     "Shubin_Industrial_ShipMining_Stanton_H_PrimarySecondary_Title_001": {
       "en": "Lrg. Purchase Order: Ship Mined Ore",
-      "tr": "大批量采购订单：飞船开采矿石<EM3>200 REP</EM3>"
+      "tr": "大批量采购订单：飞船开采矿石"
     },
     "Shubin_Industrial_ShipMining_Stanton_H_Secondary_Title_001": {
       "en": "Lrg. Purchase Order: Ship Mined Ore",
-      "tr": "大批量采购订单：飞船开采矿石<EM3>200 REP</EM3>"
+      "tr": "大批量采购订单：飞船开采矿石"
     },
     "Shubin_Industrial_GroundVehicle_Pyro_H_Solar_Title_001": {
       "en": "Lrg. Purchase Order: Vehicle Mined Ore",
-      "tr": "大批量采购订单：地面载具开采矿石<EM3>200 REP</EM3>"
+      "tr": "大批量采购订单：地面载具开采矿石"
     },
     "civilian_localdelivery_holiday_title_001": {
       "en": "Luminalia Present Delivery",
@@ -1925,39 +1925,39 @@
     },
     "Northrock_DestroyItems_Supplies_EL_Title_001": {
       "en": "Major Cache Strike",
-      "tr": "大型储备库突袭\\n[北境之岩 - 破坏]<EM3>175 REP</EM3>"
+      "tr": "大型储备库突袭\\n[北境之岩 - 破坏]"
     },
     "TheCollector_Ships_Ursa_TItle": {
       "en": "Make a Ursa Mod",
-      "tr": "做一个大熊座改款\\n[兑换 - 大熊座 医疗 维科洛版]<EM3>20 REP</EM3>"
+      "tr": "做一个大熊座改款\\n[兑换 - 大熊座 医疗 维科洛版]"
     },
     "TheCollector_Recipes_Title_AtlsPew": {
       "en": "Make ATLS shoot",
-      "tr": "让 ATLS 能射击\\n[兑换 - ATLS IKTI]<EM3>20 REP</EM3>"
+      "tr": "让 ATLS 能射击\\n[兑换 - ATLS IKTI]"
     },
     "TheCollector_Recipes_Title_IrrArm": {
       "en": "Make glowy armor",
-      "tr": "制作发光的护甲\\n[兑换 - 阿纳护甲 辐照]<EM3>25 REP</EM3>"
+      "tr": "制作发光的护甲\\n[兑换 - 阿纳护甲 辐照]"
     },
     "TheCollector_Recipes_Title_AtlsJump": {
       "en": "Make jumpy ATLS shoot",
-      "tr": "让 ATLS 能跳又能射\\n[兑换 - ATLS GEO IKTI]<EM3>20 REP</EM3>"
+      "tr": "让 ATLS 能跳又能射\\n[兑换 - ATLS GEO IKTI]"
     },
     "TheCollector_Recipes_Title_VoltThwack": {
       "en": "Make VOLT shotgun angrier",
-      "tr": "让 VOLT 霰弹枪更愤怒\\n[兑换 - 棱镜 “辐照” 激光霰弹枪]<EM3>10 REP</EM3>"
+      "tr": "让 VOLT 霰弹枪更愤怒\\n[兑换 - 棱镜 “辐照” 激光霰弹枪]"
     },
     "Covalex_HaulCargo_AToB_title": {
       "en": "Rookie Rank - Direct Small Cargo Haul",
-      "tr": "[RANK] 级别 - 直达 [CARGO_GRADE] 货物运输\\n[科瓦莱什 - 一对一货运]<EM3>2000 REP</EM3><EM4>[lv.6 蓝图]</EM4>"
+      "tr": "[RANK] 级别 - 直达 [CARGO_GRADE] 货物运输\\n[科瓦莱什 - 一对一货运]<EM4>[lv.6 蓝图]</EM4>"
     },
     "Covalex_HaulCargo_SingleToMulti_title": {
       "en": "Senior Rank - Medium Cargo Haul",
-      "tr": "[RANK] 级别 - [CARGO_GRADE] 货物运输\\n[科瓦莱什 - 一对多货运]<EM3>2000 REP</EM3><EM4>[lv.6 蓝图]</EM4>"
+      "tr": "[RANK] 级别 - [CARGO_GRADE] 货物运输\\n[科瓦莱什 - 一对多货运]<EM4>[lv.6 蓝图]</EM4>"
     },
     "BHG_Certification_Super_Title": {
       "en": "Master Tracker License Certification",
-      "tr": "大师级赏金猎人执照<EM3>50 REP</EM3>"
+      "tr": "大师级赏金猎人执照"
     },
     "Local_CourierSingle_Title_005": {
       "en": "Mechanic In Need",
@@ -1965,111 +1965,111 @@
     },
     "Covalex_RecoverCargo_Medium_Title": {
       "en": "Med. Covalex Shipment Needs Recovering",
-      "tr": "中批量科瓦莱什货物需要追回\\n[科瓦莱什 - 取回货物 中等难度 无战斗]<EM3>150 REP</EM3>"
+      "tr": "中批量科瓦莱什货物需要追回\\n[科瓦莱什 - 取回货物 中等难度 无战斗]"
     },
     "Covalex_Delivery_Nyx_Medium_Title_001": {
       "en": "Med. Distance Covalex Delivery Nyx",
-      "tr": "尼克斯星系 中距离 科瓦莱什货运\\n[科瓦莱什 - 尼克斯货运 中等难度]<EM3>100 REP</EM3>"
+      "tr": "尼克斯星系 中距离 科瓦莱什货运\\n[科瓦莱什 - 尼克斯货运 中等难度]"
     },
     "Covalex_Delivery_Stanton_Medium_Title_001": {
       "en": "Med. Distance Covalex Delivery Stanton",
-      "tr": "斯坦顿星系 中距离 科瓦莱什货运\\n[科瓦莱什 - 斯坦顿货运 中等难度]<EM3>100 REP</EM3>"
+      "tr": "斯坦顿星系 中距离 科瓦莱什货运\\n[科瓦莱什 - 斯坦顿货运 中等难度]"
     },
     "Shubin_Industrial_FPSMine_Nyx_MedQuantity_Apho_Hub_Title_001": {
       "en": "Med. Purchase Order: Hand Minded Materials",
-      "tr": "中批量采购订单：手工开采矿石<EM3>175 REP</EM3>"
+      "tr": "中批量采购订单：手工开采矿石"
     },
     "Shubin_Industrial_FPSMine_Nyx_MedQuantity_Apho_Doliv_Hub_Title_001": {
       "en": "Med. Purchase Order: Hand Minded Minerals",
-      "tr": "中批量采购订单：手工开采矿石<EM3>400 REP</EM3>"
+      "tr": "中批量采购订单：手工开采矿石"
     },
     "Shubin_Industrial_HandMining_Pyro_M_DiscoverPlanetary_Title_001": {
       "en": "Med. Purchase Order: Hand Mined Materials",
-      "tr": "中批量采购订单：手工开采矿石<EM3>100 REP</EM3>"
+      "tr": "中批量采购订单：手工开采矿石"
     },
     "Shubin_Industrial_HandMining_Stanton_M_DiscoverPlanetary_Title_001": {
       "en": "Med. Purchase Order: Hand Mined Materials",
-      "tr": "中批量采购订单：手工开采矿石<EM3>100 REP</EM3>"
+      "tr": "中批量采购订单：手工开采矿石"
     },
     "Shubin_Industrial_SMine_Nyx_MedQuantity_AlCopTinTia_Hub_Title_001": {
       "en": "Med. Purchase Order: Ship Mined Materials",
-      "tr": "中批量采购订单：飞船开采矿石<EM3>400 REP</EM3>"
+      "tr": "中批量采购订单：飞船开采矿石"
     },
     "Shubin_Industrial_SMine_Nyx_MedQuantity_Alum_Hub_Title_001": {
       "en": "Med. Purchase Order: Ship Mined Materials",
-      "tr": "中批量采购订单：飞船开采矿石<EM3>100 REP</EM3>"
+      "tr": "中批量采购订单：飞船开采矿石"
     },
     "Shubin_Industrial_SMine_Nyx_MedQuantity_Ice_Hub_Title_001": {
       "en": "Med. Purchase Order: Ship Mined Materials",
-      "tr": "中批量采购订单：飞船开采矿石<EM3>400 REP</EM3>"
+      "tr": "中批量采购订单：飞船开采矿石"
     },
     "Shubin_Industrial_ShipMining_Nyx_M_Solar_Title_001": {
       "en": "Med. Purchase Order: Ship Mined Ore",
-      "tr": "中批量采购订单：飞船开采矿石<EM3>150 REP</EM3>"
+      "tr": "中批量采购订单：飞船开采矿石"
     },
     "Shubin_Industrial_ShipMining_Pyro_M_Solar_Title_001": {
       "en": "Med. Purchase Order: Ship Mined Ore",
-      "tr": "中批量采购订单：飞船开采矿石<EM3>150 REP</EM3>"
+      "tr": "中批量采购订单：飞船开采矿石"
     },
     "Shubin_Industrial_ShipMining_Stanton_M_Solar_Title_001": {
       "en": "Med. Purchase Order: Ship Mined Ore",
-      "tr": "中批量采购订单：飞船开采矿石<EM3>150 REP</EM3>"
+      "tr": "中批量采购订单：飞船开采矿石"
     },
     "Shubin_Industrial_GVMine_Nyx_MedQuantity_Glac_Feyn_Hub_Title_001": {
       "en": "Med. Purchase Order: Vehicle Mined Materials",
-      "tr": "中批量采购订单：地面载具开采矿石<EM3>425 REP</EM3>"
+      "tr": "中批量采购订单：地面载具开采矿石"
     },
     "Shubin_Industrial_GVMine_Nyx_MedQuantity_Glac_Hub_Title_001": {
       "en": "Med. Purchase Order: Vehicle Mined Materials",
-      "tr": "中批量采购订单：地面载具开采矿石<EM3>400 REP</EM3>"
+      "tr": "中批量采购订单：地面载具开采矿石"
     },
     "Shubin_Industrial_GroundVehicle_Pyro_M_PlanetarySystem_Title_001": {
       "en": "Med. Purchase Order: Vehicle Mined Ore",
-      "tr": "中批量采购订单：地面载具开采矿石<EM3>150 REP</EM3>"
+      "tr": "中批量采购订单：地面载具开采矿石"
     },
     "Shubin_Industrial_GroundVehicle_Stanton_H_Solar_Title_001": {
       "en": "Med. Purchase Order: Vehicle Mined Ore",
-      "tr": "中批量采购订单：地面载具开采矿石<EM3>200 REP</EM3>"
+      "tr": "中批量采购订单：地面载具开采矿石"
     },
     "Covalex_HaulCargo_AToB_Nyx_MassResource_Reverse_M_Title_001": {
       "en": "Medium Mining Supplies Delivery Off-World",
-      "tr": "中规模 矿业物资 运往星球外\\n[科瓦莱什 - 一对一货运]<EM3>175 REP</EM3>"
+      "tr": "中规模 矿业物资 运往星球外\\n[科瓦莱什 - 一对一货运]"
     },
     "Covalex_HaulCargo_1to3_AidConstruction_Reverse_M_Title_001": {
       "en": "Medium Multi-Delivery Construction Run",
-      "tr": "中规模 多地点送货 建材运输\\n[科瓦莱什 - 一对三货运]<EM3>400 REP</EM3>"
+      "tr": "中规模 多地点送货 建材运输\\n[科瓦莱什 - 一对三货运]"
     },
     "Covalex_HaulCargo_1to3_ResourceRequired_M_Title_001": {
       "en": "Medium Multi-Delivery Supply Run",
-      "tr": "中规模 多地点送货 补给运输\\n[科瓦莱什 - 一对三货运]<EM3>175 REP</EM3>"
+      "tr": "中规模 多地点送货 补给运输\\n[科瓦莱什 - 一对三货运]"
     },
     "Covalex_HaulCargo_3to1_AidConstruction_M_Title_001": {
       "en": "Medium Multi-Pickup Construction Run",
-      "tr": "中规模 多地点取货 建材运输\\n[科瓦莱什 - 三对一货运]<EM3>400 REP</EM3>"
+      "tr": "中规模 多地点取货 建材运输\\n[科瓦莱什 - 三对一货运]"
     },
     "Covalex_HaulCargo_1to3_ResourceRequired_Reverse_M_Title_001": {
       "en": "Medium Multi-Pickup Supply Run",
-      "tr": "中规模 多地点取货 补给运输\\n[科瓦莱什 - 三对一货运]<EM3>175 REP</EM3>"
+      "tr": "中规模 多地点取货 补给运输\\n[科瓦莱什 - 三对一货运]"
     },
     "Covalex_HaulCargo_AToB_Nyx_MassResource_M_Title_001": {
       "en": "Medium Supply Delivery to Planet",
-      "tr": "中规模 物资 运送至星球\\n[科瓦莱什 - 一对一货运]<EM3>175 REP</EM3>"
+      "tr": "中规模 物资 运送至星球\\n[科瓦莱什 - 一对一货运]"
     },
     "Battaglia_RPT_ScanMine_06_title": {
       "en": "Mining and Data Collection",
-      "tr": "采矿与数据采集\\n[巴塔利亚 - 扫描与采矿]<EM3>600 REP</EM3>"
+      "tr": "采矿与数据采集\\n[巴塔利亚 - 扫描与采矿]"
     },
     "Battaglia_RPT_ScanMine_Mole_title": {
       "en": "Mining and MOLE",
-      "tr": "采矿与鼹鼠\\n[巴塔利亚 - 扫描与采矿 奖励鼹鼠]<EM3>800 REP</EM3>"
+      "tr": "采矿与鼹鼠\\n[巴塔利亚 - 扫描与采矿 奖励鼹鼠]"
     },
     "Battaglia_RPT_ScanMine_01_title": {
       "en": "Minor Mining Job",
-      "tr": "小型采矿作业\\n[巴塔利亚 - 扫描与采矿]<EM3>200 REP</EM3>"
+      "tr": "小型采矿作业\\n[巴塔利亚 - 扫描与采矿]"
     },
     "cfp_maintenance_E_title_001": {
       "en": "Minor Repairs Needed: [LOCATION]",
-      "tr": "需要小型维修: [LOCATION]<EM3>25 REP</EM3>"
+      "tr": "需要小型维修: [LOCATION]"
     },
     "cfp_maintenance_local_E_title_001": {
       "en": "Minor Repairs Needed: Yang's Place",
@@ -2077,31 +2077,31 @@
     },
     "Battaglia_RPT_MissCrew_02_title": {
       "en": "Missing Mining Team",
-      "tr": "失联的采矿小组\\n[巴塔利亚 - 失踪船员]<EM3>200 REP</EM3>"
+      "tr": "失联的采矿小组\\n[巴塔利亚 - 失踪船员]"
     },
     "Battaglia_RPT_MissCrew_03_title": {
       "en": "Missing Persons",
-      "tr": "失踪人员\\n[巴塔利亚 - 失踪船员]<EM3>240 REP</EM3>"
+      "tr": "失踪人员\\n[巴塔利亚 - 失踪船员]"
     },
     "Hockrow_MissingPerson_Title_001": {
       "en": "Missing: [TARGET]",
-      "tr": "失踪人员：[TARGET]\\n[霍克罗 - 失踪人员]<EM3>50 REP</EM3>"
+      "tr": "失踪人员：[TARGET]\\n[霍克罗 - 失踪人员]"
     },
     "Shubin_Industrial_ShipMining_Stanton_S_Secondary_Title_001": {
       "en": "Mjr. Purchase Order: Ship Mined Ore",
-      "tr": "主要采购订单：飞船开采矿石<EM3>250 REP</EM3>"
+      "tr": "主要采购订单：飞船开采矿石"
     },
     "Shubin_Industrial_ShipMining_Nyx_S_Secondary_Title_001": {
       "en": "Mjr. Purchase Order: Ship Mined Ore",
-      "tr": "主要采购订单：飞船开采矿石<EM3>250 REP</EM3>"
+      "tr": "主要采购订单：飞船开采矿石"
     },
     "Shubin_Industrial_ShipMining_Pyro_S_Secondary_Title_001": {
       "en": "Mjr. Purchase Order: Ship Mined Ore",
-      "tr": "主要采购订单：飞船开采矿石<EM3>250 REP</EM3>"
+      "tr": "主要采购订单：飞船开采矿石"
     },
     "cfp_maintenance_M_title_001": {
       "en": "Moderate Repairs Needed: [LOCATION]",
-      "tr": "需要常规维修: [LOCATION]<EM3>100 REP</EM3>"
+      "tr": "需要常规维修: [LOCATION]"
     },
     "cfp_maintenance_local_M_title_001": {
       "en": "Moderate Repairs Needed: Yang's Place",
@@ -2109,19 +2109,19 @@
     },
     "TheCollector_Recipes_Title_GreyHeavyCombat": {
       "en": "Monolith Armor Very Smooth",
-      "tr": "非常光滑的巨石护甲\\n[兑换 - 巨石护甲 银铸]<EM3>10 REP</EM3>"
+      "tr": "非常光滑的巨石护甲\\n[兑换 - 巨石护甲 银铸]"
     },
     "Battaglia_RPT_DataDownload_01_title": {
       "en": "Moraine Data Retrieval",
-      "tr": "冰碛帮数据检索\\n[巴塔利亚 - 数据下载]<EM3>200 REP</EM3>"
+      "tr": "冰碛帮数据检索\\n[巴塔利亚 - 数据下载]"
     },
     "Battaglia_RPT_CreateUplink_01_title": {
       "en": "Moraine Movements",
-      "tr": "冰碛帮动向\\n[巴塔利亚 - 潜入窃听]<EM3>300 REP</EM3>"
+      "tr": "冰碛帮动向\\n[巴塔利亚 - 潜入窃听]"
     },
     "TheCollector_Ships_Starlift_Max_TItle": {
       "en": "More than a Max",
-      "tr": "不仅仅是 MAX\\n[兑换 - 星际枪骑兵 MAX 维科洛工作版]<EM3>250 REP</EM3>"
+      "tr": "不仅仅是 MAX\\n[兑换 - 星际枪骑兵 MAX 维科洛工作版]"
     },
     "TheCollector_Ships_Wolf_Unique_Title": {
       "en": "Most Special Wolf",
@@ -2129,15 +2129,15 @@
     },
     "Hockrow_DownloadMultiple_H_Title_001": {
       "en": "Multi-Location Data Recovery",
-      "tr": "多地点数据回收\\n[霍克罗 - 下载 多地点 HRT]<EM3>400 REP</EM3>"
+      "tr": "多地点数据回收\\n[霍克罗 - 下载 多地点 HRT]"
     },
     "Hockrow_DestroyItems_Servers_Multiple_Locked_H_Title_001": {
       "en": "Multi-Location Demolition Run",
-      "tr": "多地点拆除行动\\n[霍克罗 - 破坏 多地点 HRT]<EM3>400 REP</EM3>"
+      "tr": "多地点拆除行动\\n[霍克罗 - 破坏 多地点 HRT]"
     },
     "Hockrow_DestroyItems_Servers_Multiple_Title_001": {
       "en": "Multi-Location Hardware Strike",
-      "tr": "多地点服务器硬件打击\\n[霍克罗 - 破坏 多地点]<EM3>175 REP</EM3>"
+      "tr": "多地点服务器硬件打击\\n[霍克罗 - 破坏 多地点]"
     },
     "Local_DeliverySingleToMulti_2Items_Title_004": {
       "en": "Multi-Stop Cargo Delivery",
@@ -2145,71 +2145,71 @@
     },
     "vaughn_searchbody_space_M_Title_001": {
       "en": "My Deepest Condolences",
-      "tr": "我最深切的哀悼\\n[沃恩 - 寻找尸体 MRT]<EM3>150 REP</EM3>"
+      "tr": "我最深切的哀悼\\n[沃恩 - 寻找尸体 MRT]"
     },
     "headhunters_EliminateSpecific_CFP_M_title_001": {
       "en": "Need a CFP taken down",
-      "tr": "需要干掉一个繁荣公民<EM3>100 REP</EM3>"
+      "tr": "需要干掉一个繁荣公民"
     },
     "headhunters_EliminateSpecific_Asteroid_Generic_M_title_001": {
       "en": "Need a death at [LOCATION]",
-      "tr": "需要在 [LOCATION] 发生一起死亡事件<EM3>300 REP</EM3>"
+      "tr": "需要在 [LOCATION] 发生一起死亡事件"
     },
     "CB_URWG_G_Cornerstone_PowerOn-Relay_3Location_H_Title_001": {
       "en": "Need A Few Batteries Hooked Up to Relays",
-      "tr": "需要几块电池接到中继站上\\n[基石开发 - 换电池]<EM3>400 REP</EM3>"
+      "tr": "需要几块电池接到中继站上\\n[基石开发 - 换电池]"
     },
     "CB_URWG_R_Cornerstone_PowerOn-Sprinkler_Multi_M_Title_001": {
       "en": "Need a Few Sprinklers Powered Up",
-      "tr": "需要给几个喷淋器通电\\n[基石开发 - 换保险]<EM3>175 REP</EM3>"
+      "tr": "需要给几个喷淋器通电\\n[基石开发 - 换保险]"
     },
     "cfp_HaulCargo_RegionLink_title_001": {
       "en": "Need a Hauler",
-      "tr": "需要一位运输工<EM3>200 REP</EM3>"
+      "tr": "需要一位运输工"
     },
     "headhunters_eliminateall_base_Generic_E_title_001": {
       "en": "Need a hitter",
-      "tr": "需要打手<EM3>50 REP</EM3>"
+      "tr": "需要打手"
     },
     "cfp_ChainElimAll_3C_ElimSpec_GenAttack_M_title_001": {
       "en": "Need multiple CFP outposts retaken",
-      "tr": "需要夺回多个繁荣公民前哨站<EM3>300 REP</EM3>"
+      "tr": "需要夺回多个繁荣公民前哨站"
     },
     "RAIN_collectresources_single_OLP_name_01": {
       "en": "Need Resource for Research",
-      "tr": "需要研究资源<EM3>100 REP</EM3>"
+      "tr": "需要研究资源"
     },
     "Battaglia_RPT_ScanMine_02_title": {
       "en": "Need Some Ore Mined",
-      "tr": "需要一些矿石开采\\n[巴塔利亚 - 扫描与采矿]<EM3>220 REP</EM3>"
+      "tr": "需要一些矿石开采\\n[巴塔利亚 - 扫描与采矿]"
     },
     "headhunters_EliminateSpecific_Generic_M_title_001": {
       "en": "Need someone taken out",
-      "tr": "需要有人被处理掉<EM3>50 REP</EM3>"
+      "tr": "需要有人被处理掉"
     },
     "CB_URWG_G_Cornerstone_Diagnostics_Download_Single_H_Title_001": {
       "en": "Need Someone to Run Diagnostics",
-      "tr": "需要人手运行诊断\\n[基石开发 - 下载数据]<EM3>400 REP</EM3>"
+      "tr": "需要人手运行诊断\\n[基石开发 - 下载数据]"
     },
     "CFP_ShipWaveAttack_ClearHostiles_Title_H_001": {
       "en": "Neutralize Dangerous Criminal Fleet",
-      "tr": "瓦解危险的罪犯舰队\\n[繁荣公民 - 击杀飞船 HRT 多波次]<EM3>200 REP</EM3>"
+      "tr": "瓦解危险的罪犯舰队\\n[繁荣公民 - 击杀飞船 HRT 多波次]"
     },
     "Intersec_KillShip_Title_Medium_001": {
       "en": "Neutralize UEE Threat: [TARGET]",
-      "tr": "消除 UEE 威胁：[TARGET]\\n[互安防务 - 击杀飞船 MRT]<EM3>150 REP</EM3>"
+      "tr": "消除 UEE 威胁：[TARGET]\\n[互安防务 - 击杀飞船 MRT]"
     },
     "Intersec_3Way_Title_VeryHard_001": {
       "en": "Neutralize Vanduul and Shattered Blade Threat",
-      "tr": "消除剜度与碎刃帮的威胁\\n[互安防务 - 击杀飞船 VHRT]<EM3>300 REP</EM3>"
+      "tr": "消除剜度与碎刃帮的威胁\\n[互安防务 - 击杀飞船 VHRT]"
     },
     "Intersec_KillShip_Vanduul_Title_VeryHard_001": {
       "en": "Neutralize Vanduul Target",
-      "tr": "消灭剜度目标\\n[互安防务 - 击杀飞船 剜度 VHRT]<EM3>250 REP</EM3>"
+      "tr": "消灭剜度目标\\n[互安防务 - 击杀飞船 剜度 VHRT]"
     },
     "Intersec_KillShip_Title_Intro_001": {
       "en": "New Defense Contract: [TARGET] Elimination",
-      "tr": "新防御合约：消灭 [TARGET]\\n[互安防务 - 击杀飞船 入门]<EM3>100 REP</EM3>"
+      "tr": "新防御合约：消灭 [TARGET]\\n[互安防务 - 击杀飞船 入门]"
     },
     "searchbodyspace_title_intro": {
       "en": "NEW HIRE: Locate Missing Person",
@@ -2217,7 +2217,7 @@
     },
     "Hockrow_searchbody_space_Intro_Title_001": {
       "en": "NEW HIRE: Locate Missing Person",
-      "tr": "新雇佣：寻找失踪人员\\n[霍克罗 - 寻找尸体 入门]<EM3>100 REP</EM3>"
+      "tr": "新雇佣：寻找失踪人员\\n[霍克罗 - 寻找尸体 入门]"
     },
     "Local_ResourceGathering_FPSMining_MediumQuantity_Title_003": {
       "en": "New Kid Needs Help",
@@ -2225,19 +2225,19 @@
     },
     "TheCollector_Ships_Starlancer_ATC_Title": {
       "en": "New Move Big Starlancer Ship",
-      "tr": "新技巧大型星际枪骑兵飞船\\n[兑换 - 星际枪骑兵 TAC 维科洛战争版]<EM3>250 REP</EM3>"
+      "tr": "新技巧大型星际枪骑兵飞船\\n[兑换 - 星际枪骑兵 TAC 维科洛战争版]"
     },
     "Eckhart_ShipAmbush_Intro_title": {
       "en": "New Opportunity - Ambush Strike",
-      "tr": "新机会 - 埋伏突袭\\n[埃克哈特 - 伏击 入门]<EM3>100 REP</EM3>"
+      "tr": "新机会 - 埋伏突袭\\n[埃克哈特 - 伏击 入门]"
     },
     "Adagio_LawfulSalvage_BuyInLarge_M_Title_001": {
       "en": "New Salvage Buy-In: [SHIP]",
-      "tr": "新打捞权认购：[SHIP]<EM3>175 REP</EM3>"
+      "tr": "新打捞权认购：[SHIP]"
     },
     "headhunters_bombingrun_E_title_001": {
       "en": "No Fly Zone",
-      "tr": "禁飞区\\n[猎头帮 - 轰炸 LRT]<EM3>100 REP</EM3>"
+      "tr": "禁飞区\\n[猎头帮 - 轰炸 LRT]"
     },
     "searchbodyspace_title_S": {
       "en": "Verify Deceased Criminal: [TARGET]",
@@ -2245,7 +2245,7 @@
     },
     "vaughn_searchbody_space_S_Title_001": {
       "en": "No Honor Amongst Assassins",
-      "tr": "身为刺客毫无荣誉我最深切的哀悼\\n[沃恩 - 寻找尸体 ERT]<EM3>300 REP</EM3>"
+      "tr": "身为刺客毫无荣誉我最深切的哀悼\\n[沃恩 - 寻找尸体 ERT]"
     },
     "Local_DeliverySingle_Title_003": {
       "en": "Normal Delivery Person Messed Up",
@@ -2253,31 +2253,31 @@
     },
     "TheCollector_Menu_Title_PolarisShip": {
       "en": "Now make Polaris. Short Time Deal.",
-      "tr": "现在可以造北极星了。限时交易。\\n[兑换 - 北极星 维科洛版]<EM3>1000 REP</EM3>"
+      "tr": "现在可以造北极星了。限时交易。\\n[兑换 - 北极星 维科洛版]"
     },
     "TheCollector_Ships_Nox_TItle": {
       "en": "Noxy Mod",
-      "tr": "Nox 改款\\n[兑换 - Nox 维科洛版]<EM3>20 REP</EM3>"
+      "tr": "Nox 改款\\n[兑换 - Nox 维科洛版]"
     },
     "RAIN_CollectResources_storm_title_002": {
       "en": "Obtain Irradiated Valakkar Pearls",
-      "tr": "获取受辐射的瓦拉卡珍珠<EM3>150 REP</EM3>"
+      "tr": "获取受辐射的瓦拉卡珍珠"
     },
     "Intersec_DefendShip_Title_Medium_001": {
       "en": "Operative Extraction",
-      "tr": "人员撤离\\n[互安防务 - 保卫飞船 MRT]<EM3>150 REP</EM3>"
+      "tr": "人员撤离\\n[互安防务 - 保卫飞船 MRT]"
     },
     "Covalex_HaulCargo_AToB_Intro_title": {
       "en": "Opportunity for Independent Cargo Hauler",
-      "tr": "成为独立货运员的机会\\n[科瓦莱什 - 货运 入门]<EM3>100 REP</EM3>"
+      "tr": "成为独立货运员的机会\\n[科瓦莱什 - 货运 入门]"
     },
     "foxwell_DefendShip_M_title_001": {
       "en": "Orange Level Contract: [SHIP] Needs Assistance",
-      "tr": "橙色级别合约：[SHIP] 需要援助<EM3>150 REP</EM3>"
+      "tr": "橙色级别合约：[SHIP] 需要援助"
     },
     "Foxwell_ShipWaveAttack_ClearHostiles_Title_M_001": {
       "en": "Orange Level Contract: Destroy Outlaw Threat",
-      "tr": "橙色级别合约：铲除不法分子威胁\\n[福克斯韦尔 - 击杀飞船 MRT 多波次]<EM3>150 REP</EM3>"
+      "tr": "橙色级别合约：铲除不法分子威胁\\n[福克斯韦尔 - 击杀飞船 MRT 多波次]"
     },
     "destroyprobelegal_title": {
       "en": "Orange Level Contract: Handle Security Threat",
@@ -2285,47 +2285,47 @@
     },
     "Foxwell_destroyprobe_M_name_001": {
       "en": "Orange Level Contract: Handle Security Threat",
-      "tr": "橙色级别合约：处理安全威胁\\n[福克斯韦尔 - 摧毁监视器 MRT]<EM3>100 REP</EM3>"
+      "tr": "橙色级别合约：处理安全威胁\\n[福克斯韦尔 - 摧毁监视器 MRT]"
     },
     "Foxwell_SecurityPatrol_H_Title_001": {
       "en": "Orange Level Contract: Potential Security Threat",
-      "tr": "橙色级别合约：潜在安全威胁<EM3>200 REP</EM3>"
+      "tr": "橙色级别合约：潜在安全威胁"
     },
     "Foxwell_ShipAmbush_H_title_001": {
       "en": "Orange Level Contract: Return the Favor",
-      "tr": "橙色级别合约：以牙还牙<EM3>200 REP</EM3>"
+      "tr": "橙色级别合约：以牙还牙"
     },
     "Foxwell_SecurityPatrol_M_Title_001": {
       "en": "Orange Level Contract: Security Patrol",
-      "tr": "橙色级别合约：安保巡逻<EM3>150 REP</EM3>"
+      "tr": "橙色级别合约：安保巡逻"
     },
     "Foxwell_ShipAmbush_M_title_001": {
       "en": "Orange Level Contract: Spring a Trap",
-      "tr": "橙色级别合约：设下圈套<EM3>150 REP</EM3>"
+      "tr": "橙色级别合约：设下圈套"
     },
     "Foxwell_ShipWaveAttack_ClearHostiles_Title_H_001": {
       "en": "Orange Level Contract: Take Out Criminal Fleet",
-      "tr": "橙色级别合约：端掉犯罪舰队\\n[福克斯韦尔 - 击杀飞船 HRT 多波次]<EM3>200 REP</EM3>"
+      "tr": "橙色级别合约：端掉犯罪舰队\\n[福克斯韦尔 - 击杀飞船 HRT 多波次]"
     },
     "Foxwell_DefendDestructibleEntites_M_Title_001": {
       "en": "Orange Lvl. Contract: Defend Fuel Tanks",
-      "tr": "橙色级别合约：保卫 [OBJECTS]\\n[福克斯韦尔 - 保护可摧毁实体 MRT]<EM3>150 REP</EM3>"
+      "tr": "橙色级别合约：保卫 [OBJECTS]\\n[福克斯韦尔 - 保护可摧毁实体 MRT]"
     },
     "Foxwell_DefendEntitesAndEscort_M_Title": {
       "en": "Orange Lvl. Contract: Defend Fuel Tanks and Escort Employees",
-      "tr": "橙色级别合约：保卫 [OBJECTS] 并护送员工\\n[福克斯韦尔 - 保护实体并护航 MRT]<EM3>150 REP</EM3>"
+      "tr": "橙色级别合约：保卫 [OBJECTS] 并护送员工\\n[福克斯韦尔 - 保护实体并护航 MRT]"
     },
     "Foxwell_DefendDestructibleEntites_H_Title_001": {
       "en": "Orange Lvl. Contract: Protect Fuel Tanks",
-      "tr": "橙色级别合约：保护 [OBJECTS]\\n[福克斯韦尔 - 保护可摧毁实体 HRT]<EM3>200 REP</EM3>"
+      "tr": "橙色级别合约：保护 [OBJECTS]\\n[福克斯韦尔 - 保护可摧毁实体 HRT]"
     },
     "Foxwell_DefendEntitesAndEscort_H_Title": {
       "en": "Orange Lvl. Contract: Protect Fuel Tanks and Escort Employees",
-      "tr": "橙色级别合约：保护 [OBJECTS] 并护送员工\\n[福克斯韦尔 - 保护实体并护航 HRT]<EM3>200 REP</EM3>"
+      "tr": "橙色级别合约：保护 [OBJECTS] 并护送员工\\n[福克斯韦尔 - 保护实体并护航 HRT]"
     },
     "Battaglia_RPT_ScanMine_04_title": {
       "en": "Ore Needs Gathering",
-      "tr": "需要收集矿石\\n[巴塔利亚 - 扫描与采矿]<EM3>380 REP</EM3>"
+      "tr": "需要收集矿石\\n[巴塔利亚 - 扫描与采矿]"
     },
     "northrock_SOO_intro_title_001": {
       "en": "Orison Platforms Under Attack",
@@ -2385,11 +2385,11 @@
     },
     "cfp_ChainElimAll_2C_ElimSpec_GenAttack_M_title_001": {
       "en": "Outlaw attack at [LOCATION]",
-      "tr": "不法分子在攻击 [LOCATION]<EM3>300 REP</EM3>"
+      "tr": "不法分子在攻击 [LOCATION]"
     },
     "Northrock_DestroyItems_Supplies_Hostiles_M_Title_001": {
       "en": "Outlaw Supply Raid",
-      "tr": "不法分子补给突袭\\n[北境之岩 - 破坏]<EM3>175 REP</EM3>"
+      "tr": "不法分子补给突袭\\n[北境之岩 - 破坏]"
     },
     "Local_DeliveryMultiToSingle_3Items_Title_002": {
       "en": "Outpost Supply Delivery",
@@ -2397,7 +2397,7 @@
     },
     "headhunters_bombingrun_S_title_001": {
       "en": "Outsmarting our Enemies",
-      "tr": "智取敌人\\n[猎头帮 - 轰炸 ERT]<EM3>300 REP</EM3>"
+      "tr": "智取敌人\\n[猎头帮 - 轰炸 ERT]"
     },
     "Local_ResourceGathering_Plants_LowQuantity_Title_002": {
       "en": "Overdue Pouchweed",
@@ -2405,7 +2405,7 @@
     },
     "headhunters_EliminateSpecific_CFP_H_title_001": {
       "en": "Paid Target in CFP",
-      "tr": "繁荣公民里的付费目标<EM3>1200 REP</EM3>"
+      "tr": "繁荣公民里的付费目标"
     },
     "Local_CourierSingle_Title_007": {
       "en": "Partake in a Prank?",
@@ -2413,55 +2413,55 @@
     },
     "CFP_SecurityPatrol_VH_Title_001": {
       "en": "Patrol Dangerous Outlaw Sector",
-      "tr": "巡逻危险的非法区域\\n[繁荣公民 - 巡逻 VHRT]<EM3>250 REP</EM3>"
+      "tr": "巡逻危险的非法区域\\n[繁荣公民 - 巡逻 VHRT]"
     },
     "InterSec_SecurityPatrol_H_Title_001": {
       "en": "Patrol Dangerous Sector",
-      "tr": "巡逻危险区域\\n[互安防务 - 巡逻 HRT]<EM3>200 REP</EM3>"
+      "tr": "巡逻危险区域\\n[互安防务 - 巡逻 HRT]"
     },
     "CFP_SecurityPatrol_M_Title_001": {
       "en": "Patrol Dangerous Travel Lanes",
-      "tr": "巡逻危险航道\\n[繁荣公民 - 巡逻 MRT]<EM3>150 REP</EM3>"
+      "tr": "巡逻危险航道\\n[繁荣公民 - 巡逻 MRT]"
     },
     "CFP_SecurityPatrol_S_Title_001": {
       "en": "Patrol Extremely Dangerous Sector",
-      "tr": "巡逻极端危险区域\\n[繁荣公民 - 巡逻 ERT]<EM3>300 REP</EM3>"
+      "tr": "巡逻极端危险区域\\n[繁荣公民 - 巡逻 ERT]"
     },
     "CFP_SecurityPatrol_H_Title_001": {
       "en": "Patrol Outlaw Hunting Grounds",
-      "tr": "巡逻不法分子的狩猎场\\n[繁荣公民 - 巡逻 HRT]<EM3>200 REP</EM3>"
+      "tr": "巡逻不法分子的狩猎场\\n[繁荣公民 - 巡逻 HRT]"
     },
     "CFP_SecurityPatrol_E_Title_001": {
       "en": "Patrol Risky Travel Lanes",
-      "tr": "巡逻高危航道\\n[繁荣公民 - 巡逻 LRT]<EM3>100 REP</EM3>"
+      "tr": "巡逻高危航道\\n[繁荣公民 - 巡逻 LRT]"
     },
     "InterSec_SecurityPatrol_VH_Title_001": {
       "en": "Patrol to Prevent Possible Attack",
-      "tr": "巡逻以防范可能的袭击\\n[互安防务 - 巡逻 VHRT]<EM3>250 REP</EM3>"
+      "tr": "巡逻以防范可能的袭击\\n[互安防务 - 巡逻 VHRT]"
     },
     "CFP_SecurityPatrol_VE_Title_001": {
       "en": "Patrol Travel Lanes",
-      "tr": "巡逻航道\\n[繁荣公民 - 巡逻 VLRT]<EM3>100 REP</EM3>"
+      "tr": "巡逻航道\\n[繁荣公民 - 巡逻 VLRT]"
     },
     "InterSec_SecurityPatrol_S_Title_001": {
       "en": "Patrol Vanduul Hunting Ground",
-      "tr": "巡逻剜度狩猎场\\n[互安防务 - 巡逻 ERT]<EM3>300 REP</EM3>"
+      "tr": "巡逻剜度狩猎场\\n[互安防务 - 巡逻 ERT]"
     },
     "TheCollector_Ships_Peregrine_TItle": {
       "en": "Peregrine Wikelo Mod",
-      "tr": "游隼维科洛改款\\n[兑换 - 军刀 游隼 维科洛极速版]<EM3>30 REP</EM3>"
+      "tr": "游隼维科洛改款\\n[兑换 - 军刀 游隼 维科洛极速版]"
     },
     "cfp_defendship_VLRT_title_001": {
       "en": "Pilot in Distress",
-      "tr": "危机中的飞行员\\n[繁荣公民 - 保卫飞船 VLRT]<EM3>100 REP</EM3>"
+      "tr": "危机中的飞行员\\n[繁荣公民 - 保卫飞船 VLRT]"
     },
     "cfp_defendship_LRT_title_001": {
       "en": "Pilot Seeking Combat Support",
-      "tr": "飞行员寻求战斗支援\\n[繁荣公民 - 保卫飞船 LRT]<EM3>150 REP</EM3>"
+      "tr": "飞行员寻求战斗支援\\n[繁荣公民 - 保卫飞船 LRT]"
     },
     "Intersec_DefendShip_Vanduul_Title_VeryHard_001": {
       "en": "Pilot Under Fire From Vanduul",
-      "tr": "遭到剜度攻击的飞行员\\n[互安防务 - 保卫飞船 VHRT]<EM3>250 REP</EM3>"
+      "tr": "遭到剜度攻击的飞行员\\n[互安防务 - 保卫飞船 VHRT]"
     },
     "TheCollector_Recipes_Title_Pitbull": {
       "en": "Pitbull No Bark",
@@ -2469,39 +2469,39 @@
     },
     "CB_URWG_R_Cornerstone_PowerOn-Relay_Single_M_Title_001": {
       "en": "Planetary Relay Needs Some Power",
-      "tr": "行星中继站需要供电\\n[基石开发 - 换电池]<EM3>175 REP</EM3>"
+      "tr": "行星中继站需要供电\\n[基石开发 - 换电池]"
     },
     "headhunters_EliminateSpecific_Defector_title_001": {
       "en": "Plug a traitor",
-      "tr": "干掉叛徒<EM3>100 REP</EM3>"
+      "tr": "干掉叛徒"
     },
     "Hockrow_searchbody_space_E_Title_001": {
       "en": "Potential Assassin Victim: [TARGET]",
-      "tr": "潜在的暗杀受害者：[TARGET]\\n[霍克罗 - 寻找尸体 LRT]<EM3>100 REP</EM3>"
+      "tr": "潜在的暗杀受害者：[TARGET]\\n[霍克罗 - 寻找尸体 LRT]"
     },
     "Adagio_RecoverComponent_Powerplant_E_Title_001": {
       "en": "Power Plant Collection",
-      "tr": "发电机回收<EM3>50 REP</EM3>"
+      "tr": "发电机回收"
     },
     "Foxwell_EliminateSpecific_NonHostiles_title_001": {
       "en": "Precision Strike on [TARGET]",
-      "tr": "精确打击 [TARGET]<EM3>100 REP</EM3>"
+      "tr": "精确打击 [TARGET]"
     },
     "Intersec_KillShip_Title_Hard_001": {
       "en": "Preemptive Strike On [TARGET]",
-      "tr": "先发打击 [TARGET]\\n[互安防务 - 击杀飞船 HRT]<EM3>200 REP</EM3>"
+      "tr": "先发打击 [TARGET]\\n[互安防务 - 击杀飞船 HRT]"
     },
     "bhg_bounty_title_FPS_intro": {
       "en": "Preliminary Bounty: [TARGET]",
-      "tr": "初步赏金：[TARGET]\\n[玛瑙设施赏金 - 入门]<EM3>50 REP</EM3>"
+      "tr": "初步赏金：[TARGET]\\n[玛瑙设施赏金 - 入门]"
     },
     "headhunters_killship_cfp_vhrt_title_001": {
       "en": "Primo Target",
-      "tr": "首要目标<EM3>1200 REP</EM3>"
+      "tr": "首要目标"
     },
     "Northrock_Bounty_OLP_Boss_H_title_001": {
       "en": "Pro Tem Bounty Assignment: [TARGET]",
-      "tr": "临时赏金任务：[TARGET]<EM3>150 REP</EM3>"
+      "tr": "临时赏金任务：[TARGET]"
     },
     "northrock_bounty_prisoner_title_intro": {
       "en": "Pro Tem Escapee Bounty Contract",
@@ -2513,83 +2513,83 @@
     },
     "TheCollector_Ships_MISC_Prospector_Title": {
       "en": "Prospects Look Good",
-      "tr": "勘探者看起来不错\\n[兑换 - 勘探者 维科洛工作版]<EM3>30 REP</EM3>"
+      "tr": "勘探者看起来不错\\n[兑换 - 勘探者 维科洛工作版]"
     },
     "cfp_defend-xenothreat_title_001": {
       "en": "Protect [LOCATION] from XenoThreat Attack",
-      "tr": "保护 [LOCATION] 抵御异种威胁的攻击<EM3>300 REP</EM3>"
+      "tr": "保护 [LOCATION] 抵御异种威胁的攻击"
     },
     "cfp_defend-xenothreat_title_003": {
       "en": "Protect [LOCATION] from XenoThreat Incursion",
-      "tr": "保护 [LOCATION] 抵御异种威胁的入侵<EM3>300 REP</EM3>"
+      "tr": "保护 [LOCATION] 抵御异种威胁的入侵"
     },
     "cfp_defend-xenothreat_title_002": {
       "en": "Protect [LOCATION] from XenoThreat Raid",
-      "tr": "保护 [LOCATION] 抵御异种威胁的袭击<EM3>200 REP</EM3>"
+      "tr": "保护 [LOCATION] 抵御异种威胁的袭击"
     },
     "Headhunters_DefendDestructibleEntites_E_Title_001": {
       "en": "Protect Fuel Tanks From Luggers",
-      "tr": "从走私犯手里保护 [OBJECTS]\\n[猎头帮 - 保护可摧毁实体 LRT]<EM3>100 REP</EM3>"
+      "tr": "从走私犯手里保护 [OBJECTS]\\n[猎头帮 - 保护可摧毁实体 LRT]"
     },
     "EckhartSecurity_Defend_M_Title_001": {
       "en": "Protect Location",
-      "tr": "保卫地点\\n[埃克哈特 - 保卫站点 MRT]<EM3>500 REP</EM3>"
+      "tr": "保卫地点\\n[埃克哈特 - 保卫站点 MRT]"
     },
     "Intersec_DefendShip_Title_Hard_001": {
       "en": "Protect Vital Asset",
-      "tr": "保护重要资产\\n[互安防务 - 保卫飞船 HRT]<EM3>200 REP</EM3>"
+      "tr": "保护重要资产\\n[互安防务 - 保卫飞船 HRT]"
     },
     "cfp_eliminateall_fromCFP_XT_M_title_001": {
       "en": "Protecting outpost from XenoThreat",
-      "tr": "保护前哨站免受异种威胁攻击<EM3>400 REP</EM3>"
+      "tr": "保护前哨站免受异种威胁攻击"
     },
     "cfp_EliminateSpecific_Generic_E_title_001": {
       "en": "Protection against [TARGET]",
-      "tr": "保护并对抗 [TARGET]<EM3>75 REP</EM3>"
+      "tr": "保护并对抗 [TARGET]"
     },
     "cfp_defendship_LRT_SB_title_001": {
       "en": "Provide Combat Support",
-      "tr": "提供战斗支援\\n[繁荣公民 - 保卫飞船 碎刃帮 LRT]<EM3>100 REP</EM3>"
+      "tr": "提供战斗支援\\n[繁荣公民 - 保卫飞船 碎刃帮 LRT]"
     },
     "HeadHunters_DefendEntitesAndEscort_E_Title": {
       "en": "Provide Protection at [LOCATION]",
-      "tr": "在 [LOCATION] 提供保护\\n[猎头帮 - 保护实体并护航 LRT]<EM3>100 REP</EM3>"
+      "tr": "在 [LOCATION] 提供保护\\n[猎头帮 - 保护实体并护航 LRT]"
     },
     "TheCollector_Ships_Prowler_Util_Title": {
       "en": "Prowler More Utility",
-      "tr": "徘徊者更加多功能\\n[兑换 - 徘徊者 多功能 维科洛工作版]<EM3>250 REP</EM3>"
+      "tr": "徘徊者更加多功能\\n[兑换 - 徘徊者 多功能 维科洛工作版]"
     },
     "TheCollector_Ships_Pulse_TItle": {
       "en": "Pulse Plus",
-      "tr": "脉冲 Plus\\n[兑换 - 脉冲 维科洛版]<EM3>20 REP</EM3>"
+      "tr": "脉冲 Plus\\n[兑换 - 脉冲 维科洛版]"
     },
     "EckhartSecurity_DestroyServers_FacilityDelving_Title_002": {
       "en": "PURGE ASD SERVERS",
-      "tr": "清除 ASD 服务器\\n[研究翼楼 - 异种科技实验室]<EM3>50 REP</EM3>"
+      "tr": "清除 ASD 服务器\\n[研究翼楼 - 异种科技实验室]"
     },
     "headhunters_sabotage_servers_VH_XT_title_001": {
       "en": "Purge XenoThreat Servers",
-      "tr": "清除异种威胁的服务器<EM3>3200 REP</EM3>"
+      "tr": "清除异种威胁的服务器"
     },
     "EckhartSecurity_Locate_KillSingle_VH_Title_001": {
       "en": "Pursue Wanted Criminal: [TARGET]",
-      "tr": "追缉通缉犯：[TARGET]\\n[埃克哈特 - 找到/消灭人员 VHRT]<EM3>400 REP</EM3>"
+      "tr": "追缉通缉犯：[TARGET]\\n[埃克哈特 - 找到/消灭人员 VHRT]"
     },
     "EckhartSecurity_KillSingle_M_Title_001": {
       "en": "Put a Stop to [TARGET]",
-      "tr": "制止 [TARGET]\\n[埃克哈特 - 消灭人员 MRT]<EM3>175 REP</EM3>"
+      "tr": "制止 [TARGET]\\n[埃克哈特 - 消灭人员 MRT]"
     },
     "vaughn_searchbody_space_VE_Title_001": {
       "en": "Putting a Mind at Ease",
-      "tr": "让人安心\\n[沃恩 - 寻找尸体 VLRT]<EM3>100 REP</EM3>"
+      "tr": "让人安心\\n[沃恩 - 寻找尸体 VLRT]"
     },
     "Adagio_RecoverComponent_Quantum_E_Title_001": {
       "en": "Quantum Drive Collection",
-      "tr": "量子驱动器回收<EM3>50 REP</EM3>"
+      "tr": "量子驱动器回收"
     },
     "CB_URWG_L_Cornerstone_PowerOn-Antenna_Single_E_Title_001": {
       "en": "Quick Antenna Fuse Change",
-      "tr": "天线保险丝速换\\n[基石开发 - 换保险]<EM3>50 REP</EM3>"
+      "tr": "天线保险丝速换\\n[基石开发 - 换保险]"
     },
     "shubin_rockcracker_pvp_title_specific_24": {
       "en": "QV Breaker Station BRK-110 Mining Rights (Shared)",
@@ -2717,7 +2717,7 @@
     },
     "headhunters_defendship_multi_VHRT_PA_title_001": {
       "en": "Rally to Help Clips Convoy",
-      "tr": "集结起来帮助运输舰队\\n[猎头帮 - 保卫飞船 人民联盟 VHRT]<EM3>250 REP</EM3>"
+      "tr": "集结起来帮助运输舰队\\n[猎头帮 - 保卫飞船 人民联盟 VHRT]"
     },
     "Local_ResourceGathering_GroundVehicleMining_MediumQuantity_Title_001": {
       "en": "Re-Stock Needed",
@@ -2725,51 +2725,51 @@
     },
     "TheCollector_Ships_ARGO_Raft_Title": {
       "en": "Ready for RAFT?",
-      "tr": "准备好木筏了吗？\\n[兑换 - 木筏 维科洛工作版]<EM3>30 REP</EM3>"
+      "tr": "准备好木筏了吗？\\n[兑换 - 木筏 维科洛工作版]"
     },
     "cfp_eliminateall_hh_E_title_001": {
       "en": "Reclaim Headhunter Outpost",
-      "tr": "夺回猎头帮前哨站<EM3>100 REP</EM3>"
+      "tr": "夺回猎头帮前哨站"
     },
     "cfp_eliminateall_XT_E_title_001": {
       "en": "Reclaim XenoThreat Outpost",
-      "tr": "夺回异种威胁前哨站<EM3>200 REP</EM3>"
+      "tr": "夺回异种威胁前哨站"
     },
     "cfp_ChainElimAll_3C_ElimSpec_HHAttack_VH_title_001": {
       "en": "Reclaiming Clusters from Headhunters",
-      "tr": "从猎头帮手里夺回前哨站集群<EM3>300 REP</EM3>"
+      "tr": "从猎头帮手里夺回前哨站集群"
     },
     "cfp_ChainElimAll_2C_ElimSpec_XTAttack_H_title_001": {
       "en": "Reclaiming Outposts from XenoThreat",
-      "tr": "从异种威胁手中夺回前哨站<EM3>400 REP</EM3>"
+      "tr": "从异种威胁手中夺回前哨站"
     },
     "BHG_ShipWaveAttack_DrawOutBoss_S_Title_001": {
       "en": "Reclusive Bounty: [TARGET] | Extreme Risk",
-      "tr": "隐匿赏金：[TARGET] | 极端危险\\n[飞船赏金 - 击杀飞船 ERT 多波次]<EM3>300 REP</EM3>"
+      "tr": "隐匿赏金：[TARGET] | 极端危险\\n[飞船赏金 - 击杀飞船 ERT 多波次]"
     },
     "BHG_ShipWaveAttack_DrawOutBoss_H_Title_001": {
       "en": "Reclusive Bounty: [TARGET] | High Risk",
-      "tr": "隐匿赏金：[TARGET] | 高风险\\n[飞船赏金 - 击杀飞船 HRT 多波次]<EM3>200 REP</EM3>"
+      "tr": "隐匿赏金：[TARGET] | 高风险\\n[飞船赏金 - 击杀飞船 HRT 多波次]"
     },
     "BHG_ShipWaveAttack_DrawOutBoss_VH_Title_001": {
       "en": "Reclusive Bounty: [TARGET] | Very-High Risk",
-      "tr": "隐匿赏金：[TARGET] | 极高风险\\n[飞船赏金 - 击杀飞船 VHRT 多波次]<EM3>250 REP</EM3>"
+      "tr": "隐匿赏金：[TARGET] | 极高风险\\n[飞船赏金 - 击杀飞船 VHRT 多波次]"
     },
     "Hockrow_DownloadMultiple_Title_001": {
       "en": "Recover Data From Multiple Locations",
-      "tr": "从多地点回收数据\\n[霍克罗 - 下载 多地点]<EM3>175 REP</EM3>"
+      "tr": "从多地点回收数据\\n[霍克罗 - 下载 多地点]"
     },
     "Hockrow_RecoverSingle_Title_001": {
       "en": "Recover High-Value Item",
-      "tr": "追回高价值物品\\n[霍克罗 - 物品取回]<EM3>400 REP</EM3>"
+      "tr": "追回高价值物品\\n[霍克罗 - 物品取回]"
     },
     "RedWind_RecoverHaul_Nyx_1x24_E_Title_001": {
       "en": "Recover Lost Cargo",
-      "tr": "寻回丢失货物\\n[红风物流 - 取回货物 1*24SCU]<EM3>100 REP</EM3>"
+      "tr": "寻回丢失货物\\n[红风物流 - 取回货物 1*24SCU]"
     },
     "RedWind_RecoverHaul_Nyx_1x16_E_Title_001": {
       "en": "Recover Missing Haul",
-      "tr": "寻回失踪货物\\n[红风物流 - 取回货物 1*16SCU]<EM3>400 REP</EM3>"
+      "tr": "寻回失踪货物\\n[红风物流 - 取回货物 1*16SCU]"
     },
     "InterSec_ResourceGathering_Cryopods_Title": {
       "en": "Recover Vanduul Corpses",
@@ -2781,11 +2781,11 @@
     },
     "Covalex_RecoverCargo_Super_Title": {
       "en": "Recover VIP Covalex Shipment",
-      "tr": "追回科瓦莱什 VIP 货物\\n[科瓦莱什 - 取回货物 超级困难 无战斗]<EM3>300 REP</EM3>"
+      "tr": "追回科瓦莱什 VIP 货物\\n[科瓦莱什 - 取回货物 超级困难 无战斗]"
     },
     "CFP_RecoverCargo_Medium_Title": {
       "en": "Recovering Valuable Supplies",
-      "tr": "回收珍贵物资\\n[繁荣公民 - 取回货物 MRT]<EM3>150 REP</EM3>"
+      "tr": "回收珍贵物资\\n[繁荣公民 - 取回货物 MRT]"
     },
     "TheCollector_Recipes_Title_ApolloSkin": {
       "en": "Red Fight Apollo",
@@ -2793,15 +2793,15 @@
     },
     "TheCollector_Recipes_Title_RedHunterArmor": {
       "en": "Red Fight Armor",
-      "tr": "红色战斗护甲\\n[兑换 - 蒙德护甲 猩红迷彩]<EM3>10 REP</EM3>"
+      "tr": "红色战斗护甲\\n[兑换 - 蒙德护甲 猩红迷彩]"
     },
     "TheCollector_Recipes_Title_GMNI_Shotgun": {
       "en": "Red Fight Shotgun",
-      "tr": "红色战斗霰弹枪\\n[兑换 - R97 “猩红迷彩” 霰弹枪]<EM3>10 REP</EM3>"
+      "tr": "红色战斗霰弹枪\\n[兑换 - R97 “猩红迷彩” 霰弹枪]"
     },
     "Foxwell_ShipAmbush_VH_title_001": {
       "en": "Red Level Contract: Ambush Attack Squad",
-      "tr": "红色级别合约：伏击攻击小队<EM3>250 REP</EM3>"
+      "tr": "红色级别合约：伏击攻击小队"
     },
     "Foxwell_HaulCargo_MultiToSingle_title_01": {
       "en": "Red Level Contract: Clear PAFs, Recover Cargo, and Deliver to OLP",
@@ -2809,11 +2809,11 @@
     },
     "Foxwell_bombingrun_S_title_001": {
       "en": "Red Level Contract: Destroy Outlaw Infrastructure",
-      "tr": "红色级别合约：摧毁非法基础设施\\n[福克斯韦尔 - 轰炸 ERT]<EM3>300 REP</EM3>"
+      "tr": "红色级别合约：摧毁非法基础设施\\n[福克斯韦尔 - 轰炸 ERT]"
     },
     "Foxwell_SecurityPatrol_VH_Title_001": {
       "en": "Red Level Contract: High-Risk Security Patrol",
-      "tr": "红色级别合约：高风险安保巡逻<EM3>250 REP</EM3>"
+      "tr": "红色级别合约：高风险安保巡逻"
     },
     "Foxwell_HaulCargo_AToB_PAF_title_01": {
       "en": "Red Level Contract: Recoup Stolen Cargo Haul",
@@ -2825,55 +2825,55 @@
     },
     "Foxwell_SecurityPatrol_S_Title_001": {
       "en": "Red Level Contract: Secure Threatened Space",
-      "tr": "红色级别合约：保卫受威胁空域<EM3>300 REP</EM3>"
+      "tr": "红色级别合约：保卫受威胁空域"
     },
     "foxwell_DefendShip_H_title_001": {
       "en": "Red Level Contract: Ship Under Attack",
-      "tr": "红色级别合约：飞船遭到攻击<EM3>200 REP</EM3>"
+      "tr": "红色级别合约：飞船遭到攻击"
     },
     "Foxwell_ShipAmbush_S_title_001": {
       "en": "Red Level Contract: Surprise Attack",
-      "tr": "红色级别合约：突袭攻击<EM3>300 REP</EM3>"
+      "tr": "红色级别合约：突袭攻击"
     },
     "Foxwell_DefendDestructibleEntites_VH_Title_001": {
       "en": "Red Lvl. Contract: Defend Fuel Tanks",
-      "tr": "红色级别合约：保卫 [OBJECTS]\\n[福克斯韦尔 - 保护可摧毁实体 VHRT]<EM3>250 REP</EM3>"
+      "tr": "红色级别合约：保卫 [OBJECTS]\\n[福克斯韦尔 - 保护可摧毁实体 VHRT]"
     },
     "Foxwell_DefendEntitesAndEscort_VH_Title": {
       "en": "Red Lvl. Contract: Defend Fuel Tanks and Escort Employees",
-      "tr": "红色级别合约：保卫 [OBJECTS] 并护送员工\\n[福克斯韦尔 - 保护实体并护航 VHRT]<EM3>250 REP</EM3>"
+      "tr": "红色级别合约：保卫 [OBJECTS] 并护送员工\\n[福克斯韦尔 - 保护实体并护航 VHRT]"
     },
     "Foxwell_DefendDestructibleEntites_S_Title_001": {
       "en": "Red Lvl. Contract: Protect Fuel Tanks",
-      "tr": "红色级别合约：保护 [OBJECTS]\\n[福克斯韦尔 - 保护可摧毁实体 ERT]<EM3>300 REP</EM3>"
+      "tr": "红色级别合约：保护 [OBJECTS]\\n[福克斯韦尔 - 保护可摧毁实体 ERT]"
     },
     "Foxwell_DefendEntitesAndEscort_S_Title": {
       "en": "Red Lvl. Contract: Protect Fuel Tanks and Escort Employees",
-      "tr": "红色级别合约：保护 [OBJECTS] 并护送员工\\n[福克斯韦尔 - 保护实体并护航 ERT]<EM3>300 REP</EM3>"
+      "tr": "红色级别合约：保护 [OBJECTS] 并护送员工\\n[福克斯韦尔 - 保护实体并护航 ERT]"
     },
     "RedWind_RecoverCargo_Hard_Title": {
       "en": "Red Wind Challenging Cargo Recovery",
-      "tr": "红风物流高难度货物找回\\n[红风物流 - 取回货物 HRT]<EM3>200 REP</EM3>"
+      "tr": "红风物流高难度货物找回\\n[红风物流 - 取回货物 HRT]"
     },
     "RedWind_RecoverCargo_VeryHard_Title": {
       "en": "Red Wind Dangerous Cargo Recovery",
-      "tr": "红风物流危险货物找回\\n[红风物流 - 取回货物 VHRT]<EM3>250 REP</EM3>"
+      "tr": "红风物流危险货物找回\\n[红风物流 - 取回货物 VHRT]"
     },
     "RedWind_RecoverCargo_Easy_Title": {
       "en": "Red Wind Easy Cargo Recovery",
-      "tr": "红风物流货物找回\\n[红风物流 - 取回货物 LRT]<EM3>100 REP</EM3>"
+      "tr": "红风物流货物找回\\n[红风物流 - 取回货物 LRT]"
     },
     "RedWind_HaulCargo_title_intro": {
       "en": "Red Wind Seeking New Haulers",
-      "tr": "红风物流 招募新人运输员\\n[红风物流 - 货运 入门]<EM3>250 REP</EM3>"
+      "tr": "红风物流 招募新人运输员\\n[红风物流 - 货运 入门]"
     },
     "RedWind_RecoverCargo_Super_Title": {
       "en": "Red Wind Special Cargo Recovery",
-      "tr": "红风物流特殊货物找回\\n[红风物流 - 取回货物 ERT]<EM3>300 REP</EM3>"
+      "tr": "红风物流特殊货物找回\\n[红风物流 - 取回货物 ERT]"
     },
     "RedWind_RecoverCargo_Medium_Title": {
       "en": "Red Wind Straightforward Cargo Recovery",
-      "tr": "红风物流简便货物找回\\n[红风物流 - 取回货物 MRT]<EM3>150 REP</EM3>"
+      "tr": "红风物流简便货物找回\\n[红风物流 - 取回货物 MRT]"
     },
     "Highpoint_KillAnimals_OneType_title": {
       "en": "Reduce Overpopulation",
@@ -2881,27 +2881,27 @@
     },
     "Highpoint_KillAnimals_rockcracker_title_E_001": {
       "en": "Reduce Valakkar Breaker Station Population",
-      "tr": "削减碎岩站的瓦拉卡种群数量\\n[高境荒野 - 击杀动物 LRT 碎岩站]<EM3>100 REP</EM3>"
+      "tr": "削减碎岩站的瓦拉卡种群数量\\n[高境荒野 - 击杀动物 LRT 碎岩站]"
     },
     "UWC_Refueling_easy_title_001": {
       "en": "REFUEL REQUEST: [SHIP]",
-      "tr": "加油请求：[SHIP]\\n[旅者联合 - 燃料补给 LRT]<EM3>100 REP</EM3>"
+      "tr": "加油请求：[SHIP]\\n[旅者联合 - 燃料补给 LRT]"
     },
     "EckhartSecurity_MultiEliminateAll_VE_Title_001": {
       "en": "Remove Hostile Forces",
-      "tr": "清除敌对势力\\n[埃克哈特 - 消灭人员 VLRT]<EM3>50 REP</EM3>"
+      "tr": "清除敌对势力\\n[埃克哈特 - 消灭人员 VLRT]"
     },
     "CFP_ShipWaveAttack_ClearHostiles_Title_M_001": {
       "en": "Remove Upstart Gang From Sector",
-      "tr": "清除星区的新兴帮派\\n[繁荣公民 - 击杀飞船 MRT 多波次]<EM3>150 REP</EM3>"
+      "tr": "清除星区的新兴帮派\\n[繁荣公民 - 击杀飞船 MRT 多波次]"
     },
     "EckhartSecurity_Defend_H_Title_001": {
       "en": "Repel Raiders",
-      "tr": "击退袭击者\\n[埃克哈特 - 保卫站点 HRT]<EM3>500 REP</EM3>"
+      "tr": "击退袭击者\\n[埃克哈特 - 保卫站点 HRT]"
     },
     "eckhart_defendship_MRT_SB_title_001": {
       "en": "Repel Shattered Blade Ships",
-      "tr": "击退碎刃帮的飞船\\n[埃克哈特 - 保卫飞船 碎刃帮 MRT]<EM3>150 REP</EM3>"
+      "tr": "击退碎刃帮的飞船\\n[埃克哈特 - 保卫飞船 碎刃帮 MRT]"
     },
     "Local_ResourceGathering_FPSMining_LowQuantity_Title_002": {
       "en": "Replace Lost Delivery",
@@ -2909,23 +2909,23 @@
     },
     "HeadHunters_ShipAmbush_H_title_001": {
       "en": "Reprisal Attack",
-      "tr": "报复行动\\n[猎头帮 - 伏击 HRT]<EM3>200 REP</EM3>"
+      "tr": "报复行动\\n[猎头帮 - 伏击 HRT]"
     },
     "headhunters_eliminateall_outpost_title_01": {
       "en": "Reputation Management",
-      "tr": "声誉管理<EM3>25 REP</EM3>"
+      "tr": "声誉管理"
     },
     "eckhart_defendship_LRT_SB_title_001": {
       "en": "Request for Ship Support",
-      "tr": "请求飞船支援\\n[埃克哈特 - 保卫飞船 碎刃帮 LRT]<EM3>100 REP</EM3>"
+      "tr": "请求飞船支援\\n[埃克哈特 - 保卫飞船 碎刃帮 LRT]"
     },
     "EckhartSecurity_EliminateAll_storm_shut_H_title_001": {
       "en": "Requesting Help",
-      "tr": "请求帮助\\n[埃克哈特 - 消灭人员 HRT]<EM3>2000 REP</EM3>"
+      "tr": "请求帮助\\n[埃克哈特 - 消灭人员 HRT]"
     },
     "LingFamily_RecoverCargo_Medium_Title": {
       "en": "Rescue Incomplete Ling Delivery",
-      "tr": "抢救玲家快递未完成的交付\\n[玲家快递 - 取回货物 中等难度 无战斗]<EM3>150 REP</EM3>"
+      "tr": "抢救玲家快递未完成的交付\\n[玲家快递 - 取回货物 中等难度 无战斗]"
     },
     "Local_CourierSingleToMulti_2Items_Title_002": {
       "en": "Research Team Needs Your Help!",
@@ -2933,11 +2933,11 @@
     },
     "cfp_defendship_multi_VHRT_title_001": {
       "en": "Respond to Distress Beacon",
-      "tr": "响应求救信标\\n[繁荣公民 - 保卫飞船 VHRT]<EM3>250 REP</EM3>"
+      "tr": "响应求救信标\\n[繁荣公民 - 保卫飞船 VHRT]"
     },
     "Intersec_BoardShip_ShatteredBlade_Title_001": {
       "en": "Retake Boarded Vessel",
-      "tr": "夺回被劫持的飞船\\n[互安防务 - 登船任务]<EM3>300 REP</EM3>"
+      "tr": "夺回被劫持的飞船\\n[互安防务 - 登船任务]"
     },
     "northrock_SOO_repeat_title_001": {
       "en": "Retake Platforms From Nine Tails",
@@ -2945,39 +2945,39 @@
     },
     "cfp_ChainElimAll_2C_ElimSpec_HHAttack_H_title_001": {
       "en": "Retaking Outposts from Headhunters",
-      "tr": "从猎头帮手中夺回前哨站<EM3>300 REP</EM3>"
+      "tr": "从猎头帮手中夺回前哨站"
     },
     "DeadSaints_RecoverCargo_Medium_Title": {
       "en": "Retrieval Op",
-      "tr": "回收行动\\n[死亡圣徒 - 取回货物 MRT]<EM3>150 REP</EM3>"
+      "tr": "回收行动\\n[死亡圣徒 - 取回货物 MRT]"
     },
     "Kaboos_Mission_Title": {
       "en": "Retrieve Additional Smuggler Intel",
-      "tr": "获取更多走私犯情报\\n[互安防务 - 调查剜度科技走私]<EM3>100 REP</EM3>"
+      "tr": "获取更多走私犯情报\\n[互安防务 - 调查剜度科技走私]"
     },
     "Hockrow_DownloadSingle_Locked_Title_001": {
       "en": "Retrieve Pirated Data",
-      "tr": "取回被盗数据\\n[霍克罗 - 下载]<EM3>400 REP</EM3>"
+      "tr": "取回被盗数据\\n[霍克罗 - 下载]"
     },
     "Hockrow_RecoverSingle_H_Title_001": {
       "en": "Retrieve Ransomed Goods",
-      "tr": "取回遭勒索的物品\\n[霍克罗 - 物品取回 HRT]<EM3>400 REP</EM3>"
+      "tr": "取回遭勒索的物品\\n[霍克罗 - 物品取回 HRT]"
     },
     "Northrock_RecoverCargo_Hostiles_Title_001": {
       "en": "Return Client's Stolen Cargo",
-      "tr": "送还客户被盗的货物\\n[北境之岩 - 取回货物]<EM3>175 REP</EM3>"
+      "tr": "送还客户被盗的货物\\n[北境之岩 - 取回货物]"
     },
     "RedWind_Recover_Nyx_1Box_VE_Title_001": {
       "en": "Return Missing Box",
-      "tr": "送还遗失的箱子\\n[红风物流 - 取回货物 1箱]<EM3>100 REP</EM3>"
+      "tr": "送还遗失的箱子\\n[红风物流 - 取回货物 1箱]"
     },
     "Hockrow_RecoverItem_Multiple_M_Title_001": {
       "en": "Return Stolen Goods to Owner",
-      "tr": "将赃物归还原主\\n[霍克罗 - 物品取回 MRT]<EM3>175 REP</EM3>"
+      "tr": "将赃物归还原主\\n[霍克罗 - 物品取回 MRT]"
     },
     "EckhartSecurity_ChainLocate_KillSingle_E_Title_001": {
       "en": "Rout Out [TARGET]",
-      "tr": "揪出 [TARGET]\\n[埃克哈特 - 找到/消灭人员]<EM3>175 REP</EM3>"
+      "tr": "揪出 [TARGET]\\n[埃克哈特 - 找到/消灭人员]"
     },
     "iasi_EliminateAll_M_Title": {
       "en": "RSI Disc. Month: Clear Hostiles from Site",
@@ -3101,27 +3101,27 @@
     },
     "TheCollector_Ships_Meteor_Title": {
       "en": "RSI Meteor Mod",
-      "tr": "RSI 流星改款\\n[兑换 - 流星 维科洛鬼祟版]<EM3>30 REP</EM3>"
+      "tr": "RSI 流星改款\\n[兑换 - 流星 维科洛鬼祟版]"
     },
     "Battaglia_RPT_Salvage_H_01_title": {
       "en": "Salvage Job: Large",
-      "tr": "打捞工作：大型\\n[巴塔利亚 - 打捞]<EM3>600 REP</EM3>"
+      "tr": "打捞工作：大型\\n[巴塔利亚 - 打捞]"
     },
     "Battaglia_RPT_Salvage_M_01_title": {
       "en": "Salvage Job: Mid",
-      "tr": "打捞工作：中型\\n[巴塔利亚 - 打捞]<EM3>400 REP</EM3>"
+      "tr": "打捞工作：中型\\n[巴塔利亚 - 打捞]"
     },
     "Battaglia_RPT_Salvage_E_01_title": {
       "en": "Salvage Job: Small",
-      "tr": "打捞工作：小型\\n[巴塔利亚 - 打捞]<EM3>200 REP</EM3>"
+      "tr": "打捞工作：小型\\n[巴塔利亚 - 打捞]"
     },
     "Adagio_ResourceGathering_SmallList_VE_Title_001": {
       "en": "Salvage Order (RMC)",
-      "tr": "打捞订单（RMC）<EM3>50 REP</EM3>"
+      "tr": "打捞订单（RMC）"
     },
     "Adagio_LawfulSalvage_BuyInSmall_E_Title_001": {
       "en": "Salvage Rights Available: [SHIP]",
-      "tr": "可获得的打捞权：[SHIP]<EM3>100 REP</EM3>"
+      "tr": "可获得的打捞权：[SHIP]"
     },
     "roughready_salvage_M_title_001": {
       "en": "Salvage Wrecked Ships on the Drift",
@@ -3129,79 +3129,79 @@
     },
     "Adagio_RecoverComponent_Cooler_M_Title_001": {
       "en": "Salvaged Cooler Pick-up",
-      "tr": "取走打捞来的冷却器<EM3>100 REP</EM3>"
+      "tr": "取走打捞来的冷却器"
     },
     "Adagio_RecoverComponent_Powerplant_M_Title_001": {
       "en": "Salvaged Power Plant Pick-up",
-      "tr": "取走打捞来的发电机<EM3>100 REP</EM3>"
+      "tr": "取走打捞来的发电机"
     },
     "Adagio_RecoverComponent_Quantum_M_Title_001": {
       "en": "Salvaged Quantum Drive Pick-Up",
-      "tr": "取走打捞来的量子驱动器<EM3>100 REP</EM3>"
+      "tr": "取走打捞来的量子驱动器"
     },
     "Adagio_RecoverComponent_Shield_M_Title_001": {
       "en": "Salvaged Shield Generator Pick-up",
-      "tr": "取走打捞来的护盾生成器<EM3>100 REP</EM3>"
+      "tr": "取走打捞来的护盾生成器"
     },
     "Adagio_Industrial_Component_Salvage_Levski_H_Title_001": {
       "en": "Salvager Needed (Lrg. Special Order of RMC / UCM / Components)",
-      "tr": "需要打捞人员 (大型特别订单 RMC / UCM / 组件)<EM3>400 REP</EM3>"
+      "tr": "需要打捞人员 (大型特别订单 RMC / UCM / 组件)"
     },
     "Adagio_Industrial_Component_Salvage_Pyro_H_Title_001": {
       "en": "Salvager Needed (Lrg. Special Order of RMC / UCM / Components)",
-      "tr": "需要打捞人员 (大型特别订单 RMC / UCM / 组件)<EM3>150 REP</EM3>"
+      "tr": "需要打捞人员 (大型特别订单 RMC / UCM / 组件)"
     },
     "Adagio_Industrial_Component_Salvage_Stanton_H_Title_001": {
       "en": "Salvager Needed (Lrg. Special Order of RMC / UCM / Components)",
-      "tr": "需要打捞人员 (大型特别订单 RMC / UCM / 组件)<EM3>150 REP</EM3>"
+      "tr": "需要打捞人员 (大型特别订单 RMC / UCM / 组件)"
     },
     "Adagio_Industrial_Component_Salvage_Universal_H_Title_001": {
       "en": "Salvager Needed (Lrg. Supply of RMC / UCM / Components)",
-      "tr": "需要打捞人员 (大量供应 RMC / UCM / 组件)<EM3>400 REP</EM3>"
+      "tr": "需要打捞人员 (大量供应 RMC / UCM / 组件)"
     },
     "Adagio_Industrial_Component_Salvage_Levski_M_Title_001": {
       "en": "Salvager Needed (Med. Special Order of RMC / UCM / Components)",
-      "tr": "需要打捞人员 (中型特别订单 RMC / UCM / 组件)<EM3>175 REP</EM3>"
+      "tr": "需要打捞人员 (中型特别订单 RMC / UCM / 组件)"
     },
     "Adagio_Industrial_Component_Salvage_Pyro_M_Title_001": {
       "en": "Salvager Needed (Med. Special Order of RMC / UCM / Components)",
-      "tr": "需要打捞人员 (中型特别订单 RMC / UCM / 组件)<EM3>100 REP</EM3>"
+      "tr": "需要打捞人员 (中型特别订单 RMC / UCM / 组件)"
     },
     "Adagio_Industrial_Component_Salvage_Stanton_M_Title_001": {
       "en": "Salvager Needed (Med. Special Order of RMC / UCM / Components)",
-      "tr": "需要打捞人员 (中型特别订单 RMC / UCM / 组件)<EM3>100 REP</EM3>"
+      "tr": "需要打捞人员 (中型特别订单 RMC / UCM / 组件)"
     },
     "Adagio_Industrial_Component_Salvage_Universal_M_Title_001": {
       "en": "Salvager Needed (Med. Supply of RMC / UCM / Components)",
-      "tr": "需要打捞人员 (中等量供应 RMC / UCM / 组件)<EM3>175 REP</EM3>"
+      "tr": "需要打捞人员 (中等量供应 RMC / UCM / 组件)"
     },
     "Adagio_Industrial_Salvage_Universal_M_Title_001": {
       "en": "Salvager Needed (Med. Supply of RMC)",
-      "tr": "需要打捞人员 (中等量供应 RMC)<EM3>175 REP</EM3>"
+      "tr": "需要打捞人员 (中等量供应 RMC)"
     },
     "Adagio_Industrial_Component_Salvage_Levski_E_Title_001": {
       "en": "Salvager Needed (Small Special Order of RMC / Components)",
-      "tr": "需要打捞人员 (小型特别订单 RMC / 组件)<EM3>100 REP</EM3>"
+      "tr": "需要打捞人员 (小型特别订单 RMC / 组件)"
     },
     "Adagio_Industrial_Component_Salvage_Pyro_E_Title_001": {
       "en": "Salvager Needed (Small Special Order of RMC / Components)",
-      "tr": "需要打捞人员 (小型特别订单 RMC / 组件)<EM3>100 REP</EM3>"
+      "tr": "需要打捞人员 (小型特别订单 RMC / 组件)"
     },
     "Adagio_Industrial_Component_Salvage_Stanton_E_Title_001": {
       "en": "Salvager Needed (Small Special Order of RMC / Components)",
-      "tr": "需要打捞人员 (小型特别订单 RMC / 组件)<EM3>100 REP</EM3>"
+      "tr": "需要打捞人员 (小型特别订单 RMC / 组件)"
     },
     "Adagio_Industrial_Component_Salvage_Universal_E_Title_001": {
       "en": "Salvager Needed (Small Supply of RMC / Components)",
-      "tr": "需要打捞人员 (少量供应 RMC / 组件)<EM3>100 REP</EM3>"
+      "tr": "需要打捞人员 (少量供应 RMC / 组件)"
     },
     "Adagio_Industrial_Salvage_Universal_E_Title_002": {
       "en": "Salvager Needed (Small Supply of RMC / UCM)",
-      "tr": "需要打捞人员 (少量供应 RMC / UCM)<EM3>100 REP</EM3>"
+      "tr": "需要打捞人员 (少量供应 RMC / UCM)"
     },
     "Adagio_Industrial_Salvage_Universal_E_Title_001": {
       "en": "Salvager Needed (Small Supply of RMC)",
-      "tr": "需要打捞人员 (少量供应 RMC)<EM3>100 REP</EM3>"
+      "tr": "需要打捞人员 (少量供应 RMC)"
     },
     "Local_ResourceGathering_Fauna_LowQuantity_Title_001": {
       "en": "Save Me From The Upsell",
@@ -3221,103 +3221,103 @@
     },
     "eckhart_defendship_VLRT_title_001": {
       "en": "Save Ship",
-      "tr": "拯救飞船\\n[埃克哈特 - 保卫飞船 VLRT]<EM3>100 REP</EM3>"
+      "tr": "拯救飞船\\n[埃克哈特 - 保卫飞船 VLRT]"
     },
     "Battaglia_RPT_ScanMine_03_title": {
       "en": "Scan And Mining Needed",
-      "tr": "需要扫描与开采\\n[巴塔利亚 - 扫描与采矿]<EM3>260 REP</EM3>"
+      "tr": "需要扫描与开采\\n[巴塔利亚 - 扫描与采矿]"
     },
     "Battaglia_RPT_Scan_Prosp_title": {
       "en": "Scan with a Prospector Payout",
-      "tr": "扫描与勘探者报酬\\n[巴塔利亚 - 扫描 奖励勘探者]<EM3>800 REP</EM3>"
+      "tr": "扫描与勘探者报酬\\n[巴塔利亚 - 扫描 奖励勘探者]"
     },
     "Headhunters_SecurityPatrol_E_Title_001": {
       "en": "Scout and Scan",
-      "tr": "侦查与扫描\\n[猎头帮 - 巡逻 LRT]<EM3>100 REP</EM3>"
+      "tr": "侦查与扫描\\n[猎头帮 - 巡逻 LRT]"
     },
     "HeadHunters_DefendEntitesAndEscort_M_Title": {
       "en": "Secure [LOCATION] from Upstarts",
-      "tr": "从愣头青手里保护 [LOCATION]\\n[猎头帮 - 保护实体并护航 MRT]<EM3>150 REP</EM3>"
+      "tr": "从愣头青手里保护 [LOCATION]\\n[猎头帮 - 保护实体并护航 MRT]"
     },
     "Headhunters_DefendDestructibleEntites_M_Title_001": {
       "en": "Secure Fuel Tanks From Rivals",
-      "tr": "从死对头手里保护 [OBJECTS]\\n[猎头帮 - 保护可摧毁实体 MRT]<EM3>150 REP</EM3>"
+      "tr": "从死对头手里保护 [OBJECTS]\\n[猎头帮 - 保护可摧毁实体 MRT]"
     },
     "EckhartSecurity_Defend_E_Title_001": {
       "en": "Secure Site",
-      "tr": "确保站点安全\\n[埃克哈特 - 保卫站点 LRT]<EM3>500 REP</EM3>"
+      "tr": "确保站点安全\\n[埃克哈特 - 保卫站点 LRT]"
     },
     "EckhartSecurity_Mercenary_Intro_Title_001": {
       "en": "Security Contractor Evaluation",
-      "tr": "安保承包商评估<EM3>50 REP</EM3>"
+      "tr": "安保承包商评估"
     },
     "EckhartSecurity_Mercenary_Rehire_Title_001": {
       "en": "Security Contractor Reevaluation",
-      "tr": "安保承包商重新评估<EM3>500 REP</EM3>"
+      "tr": "安保承包商重新评估"
     },
     "Headhunters_SecurityPatrol_VE_Title_001": {
       "en": "See What’s Out There",
-      "tr": "看看那儿有啥\\n[猎头帮 - 巡逻 VLRT]<EM3>100 REP</EM3>"
+      "tr": "看看那儿有啥\\n[猎头帮 - 巡逻 VLRT]"
     },
     "EckhartSecurity_DestroyServers_FacilityDelving_Title_004": {
       "en": "SEEK AND DESTROY ASD DATA",
-      "tr": "搜寻并摧毁 ASD 的数据\\n[工程翼楼 - 控制中心]<EM3>50 REP</EM3>"
+      "tr": "搜寻并摧毁 ASD 的数据\\n[工程翼楼 - 控制中心]"
     },
     "Intersec_ShipWaveAttack_DrawOutBoss_H_Van_Title_001": {
       "en": "Seek and Destroy Super Stingers",
-      "tr": "搜索并摧毁超级毒刺\\n[互安防务 - 飞船战斗 多波次 HRT]<EM3>300 REP</EM3>"
+      "tr": "搜索并摧毁超级毒刺\\n[互安防务 - 飞船战斗 多波次 HRT]"
     },
     "cfp_defendship_Intro_title_001": {
       "en": "Seeking Experienced Combat Pilots",
-      "tr": "招募经验丰富的战斗飞行员\\n[繁荣公民 - 保卫飞船 入门]<EM3>50 REP</EM3>"
+      "tr": "招募经验丰富的战斗飞行员\\n[繁荣公民 - 保卫飞船 入门]"
     },
     "Hockrow_DownloadSingle_Title_001": {
       "en": "Sensitive Data Retrieval",
-      "tr": "敏感数据回收\\n[霍克罗 - 下载]<EM3>50 REP</EM3>"
+      "tr": "敏感数据回收\\n[霍克罗 - 下载]"
     },
     "Adagio_LawfulSalvage_BuyInHuge_H_Title_001": {
       "en": "Serious Salvage Offer: [SHIP]",
-      "tr": "大宗打捞权出让：[SHIP]<EM3>400 REP</EM3>"
+      "tr": "大宗打捞权出让：[SHIP]"
     },
     "eckhart_defendship_multi_HRT_SB_title_001": {
       "en": "Serious Shattered Blade Attack",
-      "tr": "碎刃帮的大量袭击\\n[埃克哈特 - 保卫飞船 碎刃帮 HRT]<EM3>200 REP</EM3>"
+      "tr": "碎刃帮的大量袭击\\n[埃克哈特 - 保卫飞船 碎刃帮 HRT]"
     },
     "Hockrow_DestroyItems_Servers_Locked_EliminateAll_H_Title_001": {
       "en": "Server Hub Demolition",
-      "tr": "服务器枢纽拆除\\n[霍克罗 - 破坏/消灭人员 HRT]<EM3>400 REP</EM3>"
+      "tr": "服务器枢纽拆除\\n[霍克罗 - 破坏/消灭人员 HRT]"
     },
     "Hockrow_UploadSingle_Title_001": {
       "en": "Server Purge",
-      "tr": "服务器清除\\n[霍克罗 - 上传]<EM3>175 REP</EM3>"
+      "tr": "服务器清除\\n[霍克罗 - 上传]"
     },
     "Hockrow_DestroyItems_Servers_Title_001": {
       "en": "Server Strike - Scorched Earth",
-      "tr": "服务器突袭 - 焦土\\n[霍克罗 - 破坏]<EM3>400 REP</EM3>"
+      "tr": "服务器突袭 - 焦土\\n[霍克罗 - 破坏]"
     },
     "Hockrow_DestroyItems_Servers_EliminateAll_Title_001": {
       "en": "Server Strike With Prejudice",
-      "tr": "服务器突袭，格杀勿论\\n[霍克罗 - 破坏/消灭人员]<EM3>50 REP</EM3>"
+      "tr": "服务器突袭，格杀勿论\\n[霍克罗 - 破坏/消灭人员]"
     },
     "HeadHunters_ShipAmbush_Intro_title_001": {
       "en": "Setting a Trap",
-      "tr": "设个陷阱\\n[猎头帮 - 伏击 入门]<EM3>100 REP</EM3>"
+      "tr": "设个陷阱\\n[猎头帮 - 伏击 入门]"
     },
     "Eckhart_ShipAmbush_VE_title": {
       "en": "Settle a Score",
-      "tr": "报仇雪恨\\n[埃克哈特 - 伏击 VLRT]<EM3>100 REP</EM3>"
+      "tr": "报仇雪恨\\n[埃克哈特 - 伏击 VLRT]"
     },
     "Hockrow_UploadSingle_Locked_Title_001": {
       "en": "Shadow Server Virus Upload",
-      "tr": "影子服务器病毒上传\\n[霍克罗 - 上传]<EM3>400 REP</EM3>"
+      "tr": "影子服务器病毒上传\\n[霍克罗 - 上传]"
     },
     "eckhart_defendship_multi_SRT_SB_title_001": {
       "en": "Shattered Blade Strike",
-      "tr": "碎刃帮袭击\\n[埃克哈特 - 保卫飞船 碎刃帮 ERT]<EM3>300 REP</EM3>"
+      "tr": "碎刃帮袭击\\n[埃克哈特 - 保卫飞船 碎刃帮 ERT]"
     },
     "Adagio_RecoverComponent_Shield_E_Title_001": {
       "en": "Shield Generator Collection",
-      "tr": "护盾生成器回收<EM3>50 REP</EM3>"
+      "tr": "护盾生成器回收"
     },
     "TheCollector_Recipes_Title_HeavyUtil": {
       "en": "Shiny Builder Suit",
@@ -3325,15 +3325,15 @@
     },
     "Battaglia_RPT_BoardShip_01_title": {
       "en": "Ship In Distress",
-      "tr": "飞船遇险\\n[巴塔利亚 - 登船任务]<EM3>300 REP</EM3>"
+      "tr": "飞船遇险\\n[巴塔利亚 - 登船任务]"
     },
     "cfp_defendship_MRT_title_001": {
       "en": "Ship Needs Emergency Assistance",
-      "tr": "飞船需要紧急协助\\n[繁荣公民 - 保卫飞船 MRT]<EM3>200 REP</EM3>"
+      "tr": "飞船需要紧急协助\\n[繁荣公民 - 保卫飞船 MRT]"
     },
     "headhunters_EliminateSpecific_CFP_E_title_001": {
       "en": "Shot in the chaos",
-      "tr": "混乱中的一击<EM3>50 REP</EM3>"
+      "tr": "混乱中的一击"
     },
     "Headhunters_EliminateAll_PAF_H_title_001": {
       "en": "Show Them Who's Boss",
@@ -3341,23 +3341,23 @@
     },
     "Headhunters_SabotageRelays_CFP_001_Title": {
       "en": "Shutdown CFP’s Comms",
-      "tr": "关掉繁荣公民的通讯\\n[猎头帮 - 关闭通讯塔]<EM3>75 REP</EM3>"
+      "tr": "关掉繁荣公民的通讯\\n[猎头帮 - 关闭通讯塔]"
     },
     "CFP_SabotageRelays_XT_001_Title": {
       "en": "Shutdown Xenothreat Comm Towers",
-      "tr": "关闭异种威胁的通讯塔\\n[繁荣公民 - 关闭通讯塔]<EM3>100 REP</EM3>"
+      "tr": "关闭异种威胁的通讯塔\\n[繁荣公民 - 关闭通讯塔]"
     },
     "Headhunters_SabotageRelays_XT_001_Title": {
       "en": "Silence the Xenothreat",
-      "tr": "让异种威胁闭嘴\\n[猎头帮 - 关闭通讯塔]<EM3>100 REP</EM3>"
+      "tr": "让异种威胁闭嘴\\n[猎头帮 - 关闭通讯塔]"
     },
     "HeadHunters_ShipAmbush_E_title_001": {
       "en": "Silent Strike",
-      "tr": "无声突袭\\n[猎头帮 - 伏击 LRT]<EM3>100 REP</EM3>"
+      "tr": "无声突袭\\n[猎头帮 - 伏击 LRT]"
     },
     "headhunters_killship_gen_lrt_title_001": {
       "en": "Simple Hit",
-      "tr": "简单攻击<EM3>75 REP</EM3>"
+      "tr": "简单攻击"
     },
     "Local_CourierSingle_Title_008": {
       "en": "Small Box Delivery",
@@ -3369,95 +3369,95 @@
     },
     "Covalex_RecoverCargo_Easy_Title": {
       "en": "Small Covalex Shipment Needs Recovering",
-      "tr": "小批量科瓦莱什货物需要追回\\n[科瓦莱什 - 取回货物 简单 无战斗]<EM3>100 REP</EM3>"
+      "tr": "小批量科瓦莱什货物需要追回\\n[科瓦莱什 - 取回货物 简单 无战斗]"
     },
     "Shubin_Industrial_HandMining_Nyx_M_PlanetarySystem_Title_001": {
       "en": "Small Mining Order: Sadaryx",
-      "tr": "小批量采矿订单：萨达瑞晶<EM3>100 REP</EM3>"
+      "tr": "小批量采矿订单：萨达瑞晶"
     },
     "Covalex_HaulCargo_AToB_Nyx_MassResource_Reverse_Title": {
       "en": "Small Mining Supplies Delivery Off-World",
-      "tr": "小规模 矿业物资 运往星球外\\n[科瓦莱什 - 一对一货运]<EM3>100 REP</EM3>"
+      "tr": "小规模 矿业物资 运往星球外\\n[科瓦莱什 - 一对一货运]"
     },
     "Covalex_HaulCargo_1to3_AidConstruction_Reverse_Title": {
       "en": "Small Multi-Delivery Construction Run",
-      "tr": "小规模 多地点送货 建材运输\\n[科瓦莱什 - 一对三货运]<EM3>175 REP</EM3>"
+      "tr": "小规模 多地点送货 建材运输\\n[科瓦莱什 - 一对三货运]"
     },
     "Covalex_HaulCargo_1to3_ResourceRequired_Title_001": {
       "en": "Small Multi-Delivery Supply Run",
-      "tr": "小规模 多地点送货 补给运输\\n[科瓦莱什 - 一对三货运]<EM3>100 REP</EM3>"
+      "tr": "小规模 多地点送货 补给运输\\n[科瓦莱什 - 一对三货运]"
     },
     "Covalex_HaulCargo_3to1_AidConstruction_Title": {
       "en": "Small Multi-Pickup Construction Run",
-      "tr": "小规模 多地点取货 建材运输\\n[科瓦莱什 - 三对一货运]<EM3>175 REP</EM3>"
+      "tr": "小规模 多地点取货 建材运输\\n[科瓦莱什 - 三对一货运]"
     },
     "Covalex_HaulCargo_1to3_ResourceRequired_Reverse_Title": {
       "en": "Small Multi-Pickup Supply Run",
-      "tr": "小规模 多地点取货 补给运输\\n[科瓦莱什 - 三对一货运]<EM3>100 REP</EM3>"
+      "tr": "小规模 多地点取货 补给运输\\n[科瓦莱什 - 三对一货运]"
     },
     "Shubin_Industrial_FPSMine_Nyx_IntroQuantity_Apho_Hub_Title_001": {
       "en": "Small Purchase Order: Hand Minded Minerals",
-      "tr": "小批量采购订单：手工开采矿石<EM3>50 REP</EM3>"
+      "tr": "小批量采购订单：手工开采矿石"
     },
     "Shubin_Industrial_HandMining_Intro_Local_Title_001": {
       "en": "Small Purchase Order: Hand Mined Materials",
-      "tr": "小批量采购订单：手工开采矿石<EM3>100 REP</EM3>"
+      "tr": "小批量采购订单：手工开采矿石"
     },
     "Shubin_Industrial_HandMining_Pyro_E_Local_Title_001": {
       "en": "Small Purchase Order: Hand Mined Materials",
-      "tr": "小批量采购订单：手工开采矿石<EM3>100 REP</EM3>"
+      "tr": "小批量采购订单：手工开采矿石"
     },
     "Shubin_Industrial_HandMining_Stanton_E_Local_Title_001": {
       "en": "Small Purchase Order: Hand Mined Materials",
-      "tr": "小批量采购订单：手工开采矿石<EM3>100 REP</EM3>"
+      "tr": "小批量采购订单：手工开采矿石"
     },
     "Shubin_Industrial_HandMining_Stanton_E_PlanetarySystem_Title_001": {
       "en": "Small Purchase Order: Hand Mined Materials",
-      "tr": "小批量采购订单：手工开采矿石<EM3>100 REP</EM3>"
+      "tr": "小批量采购订单：手工开采矿石"
     },
     "Shubin_Industrial_SMine_Nyx_IntroQuantity_Alum_Hub_Title_001": {
       "en": "Small Purchase Order: Ship Mined Materials",
-      "tr": "小批量采购订单：飞船开采矿石<EM3>50 REP</EM3>"
+      "tr": "小批量采购订单：飞船开采矿石"
     },
     "Shubin_Industrial_ShipMining_Nyx_E_Local_Title_001": {
       "en": "Small Purchase Order: Ship Mined Ore",
-      "tr": "小批量采购订单：飞船开采矿石<EM3>100 REP</EM3>"
+      "tr": "小批量采购订单：飞船开采矿石"
     },
     "Shubin_Industrial_ShipMining_Pyro_E_Local_Title_001": {
       "en": "Small Purchase Order: Ship Mined Ore",
-      "tr": "小批量采购订单：飞船开采矿石<EM3>100 REP</EM3>"
+      "tr": "小批量采购订单：飞船开采矿石"
     },
     "Shubin_Industrial_ShipMining_Stanton_E_Local_Title_001": {
       "en": "Small Purchase Order: Ship Mined Ore",
-      "tr": "小批量采购订单：飞船开采矿石<EM3>100 REP</EM3>"
+      "tr": "小批量采购订单：飞船开采矿石"
     },
     "Shubin_Industrial_GVMine_Nyx_IntroQuantity_Glac_Hub_Title_001": {
       "en": "Small Purchase Order: Vehicle Mined Materials",
-      "tr": "小批量采购订单：地面载具开采矿石<EM3>50 REP</EM3>"
+      "tr": "小批量采购订单：地面载具开采矿石"
     },
     "Shubin_Industrial_GroundVehicle_Pyro_E_DiscoverPlanetary_Title_001": {
       "en": "Small Purchase Order: Vehicle Mined Ore",
-      "tr": "小批量采购订单：地面载具开采矿石<EM3>100 REP</EM3>"
+      "tr": "小批量采购订单：地面载具开采矿石"
     },
     "Shubin_Industrial_GroundVehicle_Stanton_E_DiscoverPlanetary_Title_001": {
       "en": "Small Purchase Order: Vehicle Mined Ore",
-      "tr": "小批量采购订单：地面载具开采矿石<EM3>100 REP</EM3>"
+      "tr": "小批量采购订单：地面载具开采矿石"
     },
     "Shubin_Industrial_GroundVehicle_Stanton_M_PlanetarySystem_Title_001": {
       "en": "Small Purchase Order: Vehicle Mined Ore",
-      "tr": "小批量采购订单：地面载具开采矿石<EM3>150 REP</EM3>"
+      "tr": "小批量采购订单：地面载具开采矿石"
     },
     "TheCollector_Ships_F8C_Stealth_TItle": {
       "en": "Sneaky Stabber",
-      "tr": "鬼鬼祟祟刺客\\n[兑换 - F8C 闪电 维科洛鬼祟版]<EM3>250 REP</EM3>"
+      "tr": "鬼鬼祟祟刺客\\n[兑换 - F8C 闪电 维科洛鬼祟版]"
     },
     "TheCollector_Ships_Starfighter_Ion_Title": {
       "en": "Sneaky Starfighter Ion",
-      "tr": "鬼鬼祟祟星际战斗机离子光\\n[兑换 - 战神 离子光 维科洛鬼祟版]<EM3>100 REP</EM3>"
+      "tr": "鬼鬼祟祟星际战斗机离子光\\n[兑换 - 战神 离子光 维科洛鬼祟版]"
     },
     "TheCollector_Recipes_Title_ZipZap": {
       "en": "Snow Snipe",
-      "tr": "雪天狙击\\n[兑换 - 天顶 “雪地迷彩” 激光狙击步枪]<EM3>10 REP</EM3>"
+      "tr": "雪天狙击\\n[兑换 - 天顶 “雪地迷彩” 激光狙击步枪]"
     },
     "Local_ResourceGathering_GroundVehicleMining_LowQuantity_Title_002": {
       "en": "Solar Flare Repair",
@@ -3465,11 +3465,11 @@
     },
     "Headhunters_SecurityPatrol_M_Title_001": {
       "en": "Space Patrol",
-      "tr": "空域巡逻\\n[猎头帮 - 巡逻 MRT]<EM3>150 REP</EM3>"
+      "tr": "空域巡逻\\n[猎头帮 - 巡逻 MRT]"
     },
     "Covalex_Delivery_Stanton_Super_Title_001": {
       "en": "Special Covalex Delivery Stanton System",
-      "tr": "斯坦顿星系 特殊 科瓦莱什货运\\n[科瓦莱什 - 斯坦顿货运 超级困难]<EM3>200 REP</EM3>"
+      "tr": "斯坦顿星系 特殊 科瓦莱什货运\\n[科瓦莱什 - 斯坦顿货运 超级困难]"
     },
     "TheCollector_Ships_Idris_Title": {
       "en": "Special Idris For Killing",
@@ -3477,43 +3477,43 @@
     },
     "Shubin_Industrial_ShipMining_VH_Org_Title_001": {
       "en": "Special Purchase Order: Mined Materials",
-      "tr": "特殊采购订单：开采的材料<EM3>250 REP</EM3>"
+      "tr": "特殊采购订单：开采的材料"
     },
     "CFP_RecoverCargo_Super_Title": {
       "en": "Special Recovery Operation",
-      "tr": "特别回收行动\\n[繁荣公民 - 取回货物 ERT]<EM3>300 REP</EM3>"
+      "tr": "特别回收行动\\n[繁荣公民 - 取回货物 ERT]"
     },
     "TheCollector_Ships_Spirit_C1_TItle": {
       "en": "Spirit Cargo mod",
-      "tr": "星灵货运改款\\n[兑换 - C1 星灵 维科洛版]<EM3>30 REP</EM3>"
+      "tr": "星灵货运改款\\n[兑换 - C1 星灵 维科洛版]"
     },
     "vaughn_assassination_PA_E_title": {
       "en": "Splintering the Alliance",
-      "tr": "分裂那个联盟\\n[沃恩 - 刺杀 人民联盟 LRT]<EM3>100 REP</EM3>"
+      "tr": "分裂那个联盟\\n[沃恩 - 刺杀 人民联盟 LRT]"
     },
     "Hockrow_RecoverItem_Multiple_Title_001": {
       "en": "Split-Location Recovery",
-      "tr": "分地点回收\\n[霍克罗 - 物品取回]<EM3>100 REP</EM3>"
+      "tr": "分地点回收\\n[霍克罗 - 物品取回]"
     },
     "CB_URWG_L_Cornerstone_PowerOn-Sprinkler_Single_E_Title_001": {
       "en": "Sprinkler Needs a Fuse Change",
-      "tr": "喷淋器要换保险丝\\n[基石开发 - 换保险]<EM3>50 REP</EM3>"
+      "tr": "喷淋器要换保险丝\\n[基石开发 - 换保险]"
     },
     "Headhunters_SecurityPatrol_VH_Title_001": {
       "en": "Stand Our Ground",
-      "tr": "坚守阵地\\n[猎头帮 - 巡逻 VHRT]<EM3>250 REP</EM3>"
+      "tr": "坚守阵地\\n[猎头帮 - 巡逻 VHRT]"
     },
     "EckhartSecurity_RecoverCargo_Medium_Title": {
       "en": "Standard Cargo Recovery Op.",
-      "tr": "标准货物取回行动\\n[埃克哈特 - 取回货物 MRT]<EM3>150 REP</EM3>"
+      "tr": "标准货物取回行动\\n[埃克哈特 - 取回货物 MRT]"
     },
     "TheCollector_Ships_Starfighter_Inferno_Title": {
       "en": "Starfighter Inferno Special",
-      "tr": "星际战斗机地狱火特别版\\n[兑换 - 战神 地狱火 维科洛战争版]<EM3>100 REP</EM3>"
+      "tr": "星际战斗机地狱火特别版\\n[兑换 - 战神 地狱火 维科洛战争版]"
     },
     "TheCollector_Ships_Crusader_A2_Title": {
       "en": "Starlifter A2 War Mod",
-      "tr": "星际运输船 A2 战争改款\\n[兑换 - A2 大力神 维科洛战争版]<EM3>500 REP</EM3>"
+      "tr": "星际运输船 A2 战争改款\\n[兑换 - A2 大力神 维科洛战争版]"
     },
     "TheCollector_Recipes_Title_Starlite": {
       "en": "Starlite Shine Brighter",
@@ -3525,75 +3525,75 @@
     },
     "Foxwell_Mercenary_Rehire_title_001": {
       "en": "Still Looking for Work?",
-      "tr": "还在找工作？<EM3>100 REP</EM3>"
+      "tr": "还在找工作？"
     },
     "Headhunters_HaulCargo_AToB_PAF_title_01": {
       "en": "Stock Taking",
-      "tr": "清点库存<EM3>200 REP</EM3>"
+      "tr": "清点库存"
     },
     "Hockrow_RecoverSingle_M_Title_001": {
       "en": "Stolen Item Recovery",
-      "tr": "被盗物品追回\\n[霍克罗 - 物品取回 MRT]<EM3>175 REP</EM3>"
+      "tr": "被盗物品追回\\n[霍克罗 - 物品取回 MRT]"
     },
     "eckhart_defendship_MRT_title_001": {
       "en": "Stop Attack on High-Profile Client",
-      "tr": "阻止对知名客户的攻击\\n[埃克哈特 - 保卫飞船 MRT]<EM3>150 REP</EM3>"
+      "tr": "阻止对知名客户的攻击\\n[埃克哈特 - 保卫飞船 MRT]"
     },
     "cfp_defendship_MRT_SB_title_001": {
       "en": "Stop Attack on Ship",
-      "tr": "阻止对飞船的攻击\\n[繁荣公民 - 保卫飞船 碎刃帮 MRT]<EM3>150 REP</EM3>"
+      "tr": "阻止对飞船的攻击\\n[繁荣公民 - 保卫飞船 碎刃帮 MRT]"
     },
     "eckhart_defendship_multi_VHRT_title_001": {
       "en": "Stop Deadly Ship Attack",
-      "tr": "阻止致命的飞船攻击\\n[埃克哈特 - 保卫飞船 VHRT]<EM3>250 REP</EM3>"
+      "tr": "阻止致命的飞船攻击\\n[埃克哈特 - 保卫飞船 VHRT]"
     },
     "Headhunters_DefendDestructibleEntites_H_Title_001": {
       "en": "Stop Gang From Destroying Fuel Tanks",
-      "tr": "阻止帮派破坏 [OBJECTS]\\n[猎头帮 - 保护可摧毁实体 HRT]<EM3>200 REP</EM3>"
+      "tr": "阻止帮派破坏 [OBJECTS]\\n[猎头帮 - 保护可摧毁实体 HRT]"
     },
     "EckhartSecurity_MultiEliminateAll_S_Title_003": {
       "en": "Stop Hostile Takeover",
-      "tr": "阻止恶意收购\\n[埃克哈特 - 消灭人员 ERT]<EM3>175 REP</EM3>"
+      "tr": "阻止恶意收购\\n[埃克哈特 - 消灭人员 ERT]"
     },
     "HeadHunters_DefendEntitesAndEscort_H_Title": {
       "en": "Stop Rival Attack at [LOCATION]",
-      "tr": "在 [LOCATION] 阻止对手攻击\\n[猎头帮 - 保护实体并护航 HRT]<EM3>200 REP</EM3>"
+      "tr": "在 [LOCATION] 阻止对手攻击\\n[猎头帮 - 保护实体并护航 HRT]"
     },
     "headhunters_bombingrun_sabotage_servers_VH_title_001": {
       "en": "Stop Rivals from Launching Heist",
-      "tr": "阻止竞争对手发起抢劫\\n[猎头帮 - 轰炸/破坏服务器 VHRT]<EM3>3200 REP</EM3>"
+      "tr": "阻止竞争对手发起抢劫\\n[猎头帮 - 轰炸/破坏服务器 VHRT]"
     },
     "cfp_defendship_multi_SRT_SB_title_001": {
       "en": "Stop Savage Shattered Blade Attack",
-      "tr": "停止碎刃帮野蛮人的攻击\\n[繁荣公民 - 保卫飞船 碎刃帮 ERT]<EM3>300 REP</EM3>"
+      "tr": "停止碎刃帮野蛮人的攻击\\n[繁荣公民 - 保卫飞船 碎刃帮 ERT]"
     },
     "eckhart_defendship_VLRT_SB_title_001": {
       "en": "Stop Shattered Blade Attack",
-      "tr": "阻止碎刃帮的攻击\\n[埃克哈特 - 保卫飞船 碎刃帮 VLRT]<EM3>100 REP</EM3>"
+      "tr": "阻止碎刃帮的攻击\\n[埃克哈特 - 保卫飞船 碎刃帮 VLRT]"
     },
     "Intersec_3Way_Title_Super_001": {
       "en": "Stop Vanduul and Shattered Blade Hostilities",
-      "tr": "制止剜度与碎刃帮的敌对行动\\n[互安防务 - 击杀飞船 ERT]<EM3>300 REP</EM3>"
+      "tr": "制止剜度与碎刃帮的敌对行动\\n[互安防务 - 击杀飞船 ERT]"
     },
     "headhunters_bombingrun_M_title_001": {
       "en": "Stopping the Competition",
-      "tr": "遏制竞争\\n[猎头帮 - 轰炸 MRT]<EM3>150 REP</EM3>"
+      "tr": "遏制竞争\\n[猎头帮 - 轰炸 MRT]"
     },
     "Intersec_TSG_BombRun_Solo_Title_001": {
       "en": "Strategic Bombing",
-      "tr": "战略轰炸\\n[互安防务 - 战术打击群]<EM3>200 REP</EM3>"
+      "tr": "战略轰炸\\n[互安防务 - 战术打击群]"
     },
     "Northrock_DestroyItems_Gas_M_Title_001": {
       "en": "Strike Outlaw Fuel Stores",
-      "tr": "打击不法分子燃料储备\\n[北境之岩 - 破坏 MRT]<EM3>175 REP</EM3>"
+      "tr": "打击不法分子燃料储备\\n[北境之岩 - 破坏 MRT]"
     },
     "LingFamily_RecoverCargo_Super_Title": {
       "en": "Stuck Ling Shipment Pending Delivery",
-      "tr": "受困的玲家快递货运待交付\\n[玲家快递 - 取回货物 超级困难 无战斗]<EM3>300 REP</EM3>"
+      "tr": "受困的玲家快递货运待交付\\n[玲家快递 - 取回货物 超级困难 无战斗]"
     },
     "TheCollector_Recipes_Title_VGLflightsuit": {
       "en": "Suit Up Take Off",
-      "tr": "穿搭好再起飞\\n[兑换 - 顺风 飞行服 统御迷彩]<EM3>10 REP</EM3>"
+      "tr": "穿搭好再起飞\\n[兑换 - 顺风 飞行服 统御迷彩]"
     },
     "Northrock_DestroyItems_Supplies_Hostiles_Title_001": {
       "en": "Supply Depot Demolition",
@@ -3601,19 +3601,19 @@
     },
     "Northrock_DestroyItems_Supplies_Hostiles_EL_Title_001": {
       "en": "Supply Hub Demolition Run",
-      "tr": "补给枢纽拆除行动\\n[北境之岩 - 破坏]<EM3>400 REP</EM3>"
+      "tr": "补给枢纽拆除行动\\n[北境之岩 - 破坏]"
     },
     "Shubin_Rockcracker_CollectLenses_Title_001": {
       "en": "Supply Order: Sadaryx Focus Lenses",
-      "tr": "供货订单：萨达瑞晶聚焦透镜<EM3>100 REP</EM3>"
+      "tr": "供货订单：萨达瑞晶聚焦透镜"
     },
     "eckhart_defendship_LRT_title_001": {
       "en": "Support Client Under Attack",
-      "tr": "支援遭受袭击的客户\\n[埃克哈特 - 保卫飞船 LRT]<EM3>100 REP</EM3>"
+      "tr": "支援遭受袭击的客户\\n[埃克哈特 - 保卫飞船 LRT]"
     },
     "cfp_defendship_VLRT_SB_title_001": {
       "en": "Support Ship Under Attack",
-      "tr": "支援遭受攻击的飞船\\n[繁荣公民 - 保卫飞船 碎刃帮 VLRT]<EM3>100 REP</EM3>"
+      "tr": "支援遭受攻击的飞船\\n[繁荣公民 - 保卫飞船 碎刃帮 VLRT]"
     },
     "Local_CourierSingle_Title_017": {
       "en": "Surprise Beer Delivery to [DESTINATION]",
@@ -3621,7 +3621,7 @@
     },
     "HeadHunters_ShipAmbush_VE_title_001": {
       "en": "Surprise Party",
-      "tr": "惊喜派对\\n[猎头帮 - 伏击 VLRT]<EM3>100 REP</EM3>"
+      "tr": "惊喜派对\\n[猎头帮 - 伏击 VLRT]"
     },
     "BHG_Certification_Criminal_Title": {
       "en": "Suspect Apprehension Certification",
@@ -3629,63 +3629,63 @@
     },
     "Foxwell_EliminateAll_title_001": {
       "en": "Sweep and Clear Location",
-      "tr": "清扫地点<EM3>150 REP</EM3>"
+      "tr": "清扫地点"
     },
     "headhunters_ChainElimAll_2C_ElimSpec_AttackCFP_H_title_001": {
       "en": "Sweep and clear some CFP haunts",
-      "tr": "清理一些繁荣公民的聚集地<EM3>300 REP</EM3>"
+      "tr": "清理一些繁荣公民的聚集地"
     },
     "HeadHunters_ShipAmbush_VH_title_001": {
       "en": "Tactical Strike",
-      "tr": "战术打击\\n[猎头帮 - 伏击 VHRT]<EM3>250 REP</EM3>"
+      "tr": "战术打击\\n[猎头帮 - 伏击 VHRT]"
     },
     "Intersec_TSG_Group_Title_001": {
       "en": "Tactical Strike Group Needed",
-      "tr": "需要战术打击群\\n[互安防务 - 战术打击群]<EM3>300 REP</EM3>"
+      "tr": "需要战术打击群\\n[互安防务 - 战术打击群]"
     },
     "headhunters_bombingrun_E_CFP_title_001": {
       "en": "Take Out Citizens for Prosperity Fuel Supply",
-      "tr": "消灭繁荣公民的燃料供应\\n[猎头帮 - 轰炸 繁荣公民 LRT]<EM3>200 REP</EM3>"
+      "tr": "消灭繁荣公民的燃料供应\\n[猎头帮 - 轰炸 繁荣公民 LRT]"
     },
     "cfp_sabotage_generators_M_title_001": {
       "en": "Take Outlaws at [LOCATION] Offline",
-      "tr": "让 [LOCATION] 的不法分子下线<EM3>150 REP</EM3>"
+      "tr": "让 [LOCATION] 的不法分子下线"
     },
     "cfp_ChainElimAll_1C_ElimSpec_HHAttack_M_title_001": {
       "en": "Taking back from the Headhunters",
-      "tr": "从猎头帮手里收回<EM3>300 REP</EM3>"
+      "tr": "从猎头帮手里收回"
     },
     "DeadSaints_RecoverCargo_Hard_Title": {
       "en": "Taking Back Our Goods",
-      "tr": "拿回我们的货\\n[死亡圣徒 - 取回货物 HRT]<EM3>200 REP</EM3>"
+      "tr": "拿回我们的货\\n[死亡圣徒 - 取回货物 HRT]"
     },
     "headhunters_ChainElimAll_3C_ElimSpec_AttackXT_VH_title_001": {
       "en": "Taking down a XenoThreat Hideout",
-      "tr": "摧毁一个异种威胁藏身处<EM3>400 REP</EM3>"
+      "tr": "摧毁一个异种威胁藏身处"
     },
     "headhunters_ChainElimAll_1C_AttackXT_M_title_001": {
       "en": "Taking out some XenoThreat trash",
-      "tr": "处理掉一些异种威胁的垃圾<EM3>150 REP</EM3>"
+      "tr": "处理掉一些异种威胁的垃圾"
     },
     "HeadHunters_RecoverCargo_Easy_Title": {
       "en": "Taking what’s ours",
-      "tr": "拿回我们的东西\\n[猎头帮 - 取回货物 LRT]<EM3>100 REP</EM3>"
+      "tr": "拿回我们的东西\\n[猎头帮 - 取回货物 LRT]"
     },
     "headhunters_ChainElimAll_2C_ElimSpec_AttackXT_H_title_001": {
       "en": "Taking XenoThreat Turf",
-      "tr": "夺取异种威胁的地盘<EM3>300 REP</EM3>"
+      "tr": "夺取异种威胁的地盘"
     },
     "headhunters_killship_asteroid_rank1_title_001": {
       "en": "Target at [LOCATION]",
-      "tr": "目标位于 [LOCATION]<EM3>50 REP</EM3>"
+      "tr": "目标位于 [LOCATION]"
     },
     "Intersec_ElimAux_ShatteredBlade_Med_Title_001": {
       "en": "Target Shattered Blade: [TARGET]",
-      "tr": "目标碎刃帮：[TARGET]\\n[互安防务 - 消灭人员 MRT]<EM3>150 REP</EM3>"
+      "tr": "目标碎刃帮：[TARGET]\\n[互安防务 - 消灭人员 MRT]"
     },
     "headhunters_killship_asteroid_rank0_title_001": {
       "en": "Target takedown for a fast track in",
-      "tr": "干掉目标以快速加入<EM3>50 REP</EM3>"
+      "tr": "干掉目标以快速加入"
     },
     "Foxwell_X2_AttackIdris_Title": {
       "en": "Target: XenoThreat Attack Group",
@@ -3693,19 +3693,19 @@
     },
     "headhunters_bombingrun_multi_E_CFP_title_001": {
       "en": "Teach Citizens for Prosperity A Lesson",
-      "tr": "给繁荣公民上一课\\n[猎头帮 - 多目标轰炸 繁荣公民 LRT]<EM3>100 REP</EM3>"
+      "tr": "给繁荣公民上一课\\n[猎头帮 - 多目标轰炸 繁荣公民 LRT]"
     },
     "Intersec_ShipWaveAttack_DrawOutBoss_VH_Title_001": {
       "en": "Terminate UEE Threat: [TARGET]",
-      "tr": "终结 UEE 的威胁：[TARGET]\\n[互安防务 - 击杀飞船 VHRT 多波次]<EM3>250 REP</EM3>"
+      "tr": "终结 UEE 的威胁：[TARGET]\\n[互安防务 - 击杀飞船 VHRT 多波次]"
     },
     "Intersec_KillShip_Title_Easy_001": {
       "en": "Terrorist [TARGET] to be Neutralized",
-      "tr": "恐怖分子 [TARGET] 该被消灭\\n[互安防务 - 击杀飞船 LRT]<EM3>100 REP</EM3>"
+      "tr": "恐怖分子 [TARGET] 该被消灭\\n[互安防务 - 击杀飞船 LRT]"
     },
     "TheCollector_Recipes_Title_Battle": {
       "en": "Test Armor",
-      "tr": "测试护甲\\n[兑换 - 帕拉蒂诺护甲 I 型]<EM3>25 REP</EM3>"
+      "tr": "测试护甲\\n[兑换 - 帕拉蒂诺护甲 I 型]"
     },
     "Local_ResourceGathering_Fauna_LowQuantity_Title_003": {
       "en": "The Perfect Dinner Party",
@@ -3721,11 +3721,11 @@
     },
     "headhunters_ChainElimAll_AttackCFP_E_title_001": {
       "en": "Time to roll on CFP",
-      "tr": "该让繁荣公民滚蛋了<EM3>400 REP</EM3>"
+      "tr": "该让繁荣公民滚蛋了"
     },
     "Eckhart_ShipAmbush_E_title": {
       "en": "Time to Teach a Lesson",
-      "tr": "是时候上一课了\\n[埃克哈特 - 伏击 LRT]<EM3>100 REP</EM3>"
+      "tr": "是时候上一课了\\n[埃克哈特 - 伏击 LRT]"
     },
     "Local_CourierSingle_Title_004": {
       "en": "Tiny Box Delivery",
@@ -3737,7 +3737,7 @@
     },
     "TheCollector_Recipes_Title_aparGatlingGun": {
       "en": "Too Much Gun",
-      "tr": "太多枪了\\n[兑换 - 世仇 “雪地迷彩” 重机枪]<EM3>10 REP</EM3>"
+      "tr": "太多枪了\\n[兑换 - 世仇 “雪地迷彩” 重机枪]"
     },
     "Hockrow_RecoverItem_Teachs_Title_001": {
       "en": "Tools Stolen from Teach's",
@@ -3745,23 +3745,23 @@
     },
     "Foxwell_EliminateSpecific_title_001": {
       "en": "Track Down [TARGET]",
-      "tr": "追捕 [TARGET]<EM3>100 REP</EM3>"
+      "tr": "追捕 [TARGET]"
     },
     "EckhartSecurity_Locate_KillSingle_VE_Title_001": {
       "en": "Track Down [TARGET]",
-      "tr": "追查 [TARGET]\\n[埃克哈特 - 找到/消灭人员 VLRT]<EM3>50 REP</EM3>"
+      "tr": "追查 [TARGET]\\n[埃克哈特 - 找到/消灭人员 VLRT]"
     },
     "BHG_Certification_Easy_Title": {
       "en": "Tracker Beginner's Permit Certification",
-      "tr": "入门级赏金猎人执照<EM3>50 REP</EM3>"
+      "tr": "入门级赏金猎人执照"
     },
     "BHG_Certification_Medium_Title": {
       "en": "Tracker License Certification",
-      "tr": "正式赏金猎人执照<EM3>50 REP</EM3>"
+      "tr": "正式赏金猎人执照"
     },
     "BHG_Certification_VeryEasy_Title": {
       "en": "Tracker Training Permit Certification",
-      "tr": "见习赏金猎人执照<EM3>50 REP</EM3>"
+      "tr": "见习赏金猎人执照"
     },
     "TheCollector_Conversion_Favors_Title_2": {
       "en": "Trade Council Scrip for Favors?",
@@ -3777,19 +3777,19 @@
     },
     "headhunters_bombingrun_VH_title_001": {
       "en": "Trapping a Rat",
-      "tr": "困住“老鼠”\\n[猎头帮 - 轰炸 VHRT]<EM3>250 REP</EM3>"
+      "tr": "困住“老鼠”\\n[猎头帮 - 轰炸 VHRT]"
     },
     "headhunters_killship_gen_mrt_title_001": {
       "en": "Treat yourself to a fight",
-      "tr": "奖励自己一场战斗<EM3>300 REP</EM3>"
+      "tr": "奖励自己一场战斗"
     },
     "Eckhart_ShipAmbush_H_title": {
       "en": "Tricky Ambush",
-      "tr": "棘手的伏击\\n[埃克哈特 - 伏击 HRT]<EM3>200 REP</EM3>"
+      "tr": "棘手的伏击\\n[埃克哈特 - 伏击 HRT]"
     },
     "headhunters_eliminateall_XT_derelicts_title_01": {
       "en": "Turf War",
-      "tr": "地盘之争<EM3>200 REP</EM3>"
+      "tr": "地盘之争"
     },
     "TheCollector_Conversion_Favors_Title": {
       "en": "Turn Things to Favor",
@@ -3813,15 +3813,15 @@
     },
     "RedWind_Courier_Nyx_SmallDelivery_Title": {
       "en": "Under-Threat Courier Run",
-      "tr": "受到威胁的快递运送\\n[红风物流 - 投递]<EM3>175 REP</EM3>"
+      "tr": "受到威胁的快递运送\\n[红风物流 - 投递]"
     },
     "Cornerstone_DownloadData_E_Title_001": {
       "en": "Updated Status Report",
-      "tr": "状态更新报告\\n[基石开发 - 下载数据]<EM3>50 REP</EM3>"
+      "tr": "状态更新报告\\n[基石开发 - 下载数据]"
     },
     "TheCollector_Ships_Intrepid_TItle": {
       "en": "Upgrade Intrepid",
-      "tr": "升级的无畏\\n[兑换 - 无畏 维科洛工作版]<EM3>30 REP</EM3>"
+      "tr": "升级的无畏\\n[兑换 - 无畏 维科洛工作版]"
     },
     "Foxwell_X2_ShipDefend_Title": {
       "en": "Urgent - Ship Under XenoThreat Attack",
@@ -3829,7 +3829,7 @@
     },
     "UWC_Refueling_multiple_med_title_001": {
       "en": "URGENT CONVOY REFUEL",
-      "tr": "紧急舰队补油\\n[旅者联合 - 燃料补给 多飞船 MRT]<EM3>200 REP</EM3>"
+      "tr": "紧急舰队补油\\n[旅者联合 - 燃料补给 多飞船 MRT]"
     },
     "Local_ResourceGathering_FPSMining_MediumQuantity_Title_001": {
       "en": "Urgent Re-supply Needed",
@@ -3841,67 +3841,67 @@
     },
     "northrock_boarders_890J_title_001": {
       "en": "URGENT: Boarding Action In Progress",
-      "tr": "紧急：登舰行动进行中<EM3>8000 REP</EM3>"
+      "tr": "紧急：登舰行动进行中"
     },
     "Adagio_RecoverComponent_Cooler_H_Title_001": {
       "en": "Used Cooler Order",
-      "tr": "二手冷却器订单<EM3>175 REP</EM3>"
+      "tr": "二手冷却器订单"
     },
     "Adagio_RecoverComponent_Powerplant_H_Title_001": {
       "en": "Used Power Plant Order",
-      "tr": "二手发电机订单<EM3>175 REP</EM3>"
+      "tr": "二手发电机订单"
     },
     "Adagio_RecoverComponent_Quantum_H_Title_001": {
       "en": "Used Quantum Drive Order",
-      "tr": "二手量子驱动器订单<EM3>175 REP</EM3>"
+      "tr": "二手量子驱动器订单"
     },
     "Adagio_RecoverComponent_Shield_H_Title_001": {
       "en": "Used Shield Generator Order",
-      "tr": "二手护盾生成器订单<EM3>175 REP</EM3>"
+      "tr": "二手护盾生成器订单"
     },
     "UWC_Refueling_intro_title_001": {
       "en": "UWC'S HIRING REFUELERS",
-      "tr": "UWC 正在招募加油员\\n[旅者联合 - 燃料补给 入门]<EM3>200 REP</EM3>"
+      "tr": "UWC 正在招募加油员\\n[旅者联合 - 燃料补给 入门]"
     },
     "Intersec_ShipWaveAttack_H_Van_Title_001": {
       "en": "Vanduul Strike Group Detected",
-      "tr": "检测到剜度打击编队\\n[互安防务 - 飞船战斗 多波次 HRT]<EM3>300 REP</EM3>"
+      "tr": "检测到剜度打击编队\\n[互安防务 - 飞船战斗 多波次 HRT]"
     },
     "Kaboos_Intro_Title": {
       "en": "Vanduul-Tech Smugglers",
-      "tr": "剜度科技走私犯\\n[互安防务 - 调查剜度科技走私 入门]<EM3>100 REP</EM3>"
+      "tr": "剜度科技走私犯\\n[互安防务 - 调查剜度科技走私 入门]"
     },
     "bhg_bounty_title_ShatteredBlade_001": {
       "en": "Verified Bounty: [TARGET]",
-      "tr": "已验证赏金：[TARGET]\\n[碎刃帮赏金 HRT]<EM3>1000 REP</EM3>"
+      "tr": "已验证赏金：[TARGET]\\n[碎刃帮赏金 HRT]"
     },
     "bhg_bounty_title_ASD_Engineering_001": {
       "en": "Verified Bounty: [TARGET] at [LOCATION]",
-      "tr": "已验证赏金：位于 [LOCATION] 的 [TARGET]\\n[玛瑙设施赏金 - 工程翼楼]<EM3>50 REP</EM3>"
+      "tr": "已验证赏金：位于 [LOCATION] 的 [TARGET]\\n[玛瑙设施赏金 - 工程翼楼]"
     },
     "bhg_bounty_title_ASD_Research_001": {
       "en": "Verified Bounty: [TARGET] at [LOCATION]",
-      "tr": "已验证赏金：位于 [LOCATION] 的 [TARGET]\\n[玛瑙设施赏金 - 研究翼楼]<EM3>50 REP</EM3>"
+      "tr": "已验证赏金：位于 [LOCATION] 的 [TARGET]\\n[玛瑙设施赏金 - 研究翼楼]"
     },
     "bhg_bounty_title_Rockcracker_001": {
       "en": "Verified Bounty: [TARGET] at QV Breaker Station",
-      "tr": "已验证赏金：位于 QV 碎岩站的 [TARGET]<EM3>150 REP</EM3>"
+      "tr": "已验证赏金：位于 QV 碎岩站的 [TARGET]"
     },
     "bhg_bounty_title_gen_001": {
       "en": "Verified Bounty: [TARGET] | Very Low-Risk Target",
-      "tr": "已验证赏金：[TARGET]\\n[DANGER]<EM3>16000 REP</EM3>"
+      "tr": "已验证赏金：[TARGET]\\n[DANGER]"
     },
     "bhg_bounty_title_HeadHunters_001": {
       "en": "Verified Bounty: [TARGET] | HeadHunters | Very High-Risk Target",
-      "tr": "已验证赏金：[TARGET] | 猎头帮 | [DANGER]<EM3>4000 REP</EM3>"
+      "tr": "已验证赏金：[TARGET] | 猎头帮 | [DANGER]"
     },
     "bhg_bounty_title_XT_001": {
       "en": "Verified Bounty: [TARGET] | XenoThreat | Extreme-Risk Target",
-      "tr": "已验证赏金：[TARGET] | 异种威胁 | [DANGER]<EM3>16000 REP</EM3>"
+      "tr": "已验证赏金：[TARGET] | 异种威胁 | [DANGER]"
     },
     "Hockrow_searchbody_space_S_Title_001": {
       "en": "Verify Deceased Criminal: [TARGET]",
-      "tr": "验证罪犯的死讯：[TARGET]\\n[霍克罗 - 寻找尸体 ERT]<EM3>300 REP</EM3>"
+      "tr": "验证罪犯的死讯：[TARGET]\\n[霍克罗 - 寻找尸体 ERT]"
     },
     "TheCollector_Lunch_Title": {
       "en": "Very Hungry",
@@ -3909,7 +3909,7 @@
     },
     "Covalex_Delivery_Stanton_VeryHard_Title_001": {
       "en": "Very Long Distance Covalex Delivery Stanton",
-      "tr": "斯坦顿星系 超远距离 科瓦莱什货运\\n[科瓦莱什 - 斯坦顿货运 非常困难]<EM3>150 REP</EM3>"
+      "tr": "斯坦顿星系 超远距离 科瓦莱什货运\\n[科瓦莱什 - 斯坦顿货运 非常困难]"
     },
     "Local_CourierSingle_Title_009": {
       "en": "Vital Data Pickup at [LOCATION]",
@@ -3917,11 +3917,11 @@
     },
     "RAIN_collectresources_multiple_OLP_name_01": {
       "en": "Vital Resources Needed For Research",
-      "tr": "研究需要关键资源<EM3>100 REP</EM3>"
+      "tr": "研究需要关键资源"
     },
     "headhunters_killship_gen_vlrt_rank0_title_001": {
       "en": "Wanna be a Headhunter?",
-      "tr": "想成为猎头帮成员吗？<EM3>50 REP</EM3>"
+      "tr": "想成为猎头帮成员吗？"
     },
     "TheCollector_Conversion_SpecialFavors_Title": {
       "en": "Want Polaris? Need something special.",
@@ -3929,19 +3929,19 @@
     },
     "TheCollector_Ships_Constellation_Taurus_TItle": {
       "en": "Want Taurus ship",
-      "tr": "想要金牛座飞船\\n[兑换 - 金牛座 维科洛战争版]<EM3>250 REP</EM3>"
+      "tr": "想要金牛座飞船\\n[兑换 - 金牛座 维科洛战争版]"
     },
     "headhunters_killship_gen_hrt_title_001": {
       "en": "Wanted: [TARGET]",
-      "tr": "通缉：[TARGET]<EM3>600 REP</EM3>"
+      "tr": "通缉：[TARGET]"
     },
     "headhunters_EliminateSpecific_XenoThreat_VH_title_001": {
       "en": "Wanted: [TARGET]",
-      "tr": "通缉：[TARGET]<EM3>600 REP</EM3>"
+      "tr": "通缉：[TARGET]"
     },
     "headhunters_bombingrun_H_title_001": {
       "en": "Wasting Their Stockpile",
-      "tr": "耗尽他们的囤货\\n[猎头帮 - 轰炸 HRT]<EM3>200 REP</EM3>"
+      "tr": "耗尽他们的囤货\\n[猎头帮 - 轰炸 HRT]"
     },
     "Northrock_DestroyItems_Gas_Title_001": {
       "en": "Waypoint Strike",
@@ -3949,39 +3949,39 @@
     },
     "Battaglia_Story01_title": {
       "en": "Welcome to the System",
-      "tr": "欢迎来到这个星系<EM3>800 REP</EM3>"
+      "tr": "欢迎来到这个星系"
     },
     "Northrock_DestroyItems_Supplies_Hostiles_L_Title_001": {
       "en": "Well-Defended Waypoint Strike",
-      "tr": "防御严密的航路点打击\\n[北境之岩 - 破坏]<EM3>400 REP</EM3>"
+      "tr": "防御严密的航路点打击\\n[北境之岩 - 破坏]"
     },
     "TheCollector_Ships_Terrapin_Medic_Title": {
       "en": "What is Terrapin?",
-      "tr": "水龟是啥？\\n[兑换 - 水龟 医疗 维科洛拯救者版]<EM3>100 REP</EM3>"
+      "tr": "水龟是啥？\\n[兑换 - 水龟 医疗 维科洛拯救者版]"
     },
     "TheCollector_Ships_Kruger_Wolf_Title": {
       "en": "Where Wolf? Here Wolf",
-      "tr": "狼在哪？狼在这\\n[兑换 - 狼式 维科洛鬼祟版]<EM3>30 REP</EM3>"
+      "tr": "狼在哪？狼在这\\n[兑换 - 狼式 维科洛鬼祟版]"
     },
     "TheCollector_Intro_Title": {
       "en": "Wikelo Arrive to System",
-      "tr": "维科洛抵达这个星系<EM3>10 REP</EM3>"
+      "tr": "维科洛抵达这个星系"
     },
     "TheCollector_Ships_F7_MK2_TItle": {
       "en": "Wikelo Navy F7",
-      "tr": "维科洛海军 F7\\n[兑换 - F7C-M Mk II 维科洛版]<EM3>100 REP</EM3>"
+      "tr": "维科洛海军 F7\\n[兑换 - F7C-M Mk II 维科洛版]"
     },
     "headhunters_sabotage_servers_M_CFP_title_001": {
       "en": "Wipe Citizens for Prosperity Data Farm",
-      "tr": "擦除繁荣公民的数据农场<EM3>200 REP</EM3>"
+      "tr": "擦除繁荣公民的数据农场"
     },
     "headhunters_sabotage_servers_H_XT_Title_001": {
       "en": "Wipe Out XenoThreat Servers",
-      "tr": "清除异种威胁的服务器<EM3>1500 REP</EM3>"
+      "tr": "清除异种威胁的服务器"
     },
     "HeadHunters_RecoverCargo_Super_Title": {
       "en": "Worth the trouble",
-      "tr": "值得费心\\n[猎头帮 - 取回货物 ERT]<EM3>300 REP</EM3>"
+      "tr": "值得费心\\n[猎头帮 - 取回货物 ERT]"
     },
     "roughready_salvage_E_title_001": {
       "en": "Wrecked Ships for Sale",
@@ -3993,143 +3993,143 @@
     },
     "headhunters_EliminateSpecific_XenoThreat_H_title_001": {
       "en": "XenoThreat Lieutenant needs some killing",
-      "tr": "异种威胁中尉需要被干掉<EM3>75 REP</EM3>"
+      "tr": "异种威胁中尉需要被干掉"
     },
     "Shubin_Industrial_HandMining_Pyro_Nyx_VH_Interstellar_Title_001": {
       "en": "XL Purchase Order: Hand Mined Materials",
-      "tr": "超大批量采购订单：手工开采矿石<EM3>200 REP</EM3>"
+      "tr": "超大批量采购订单：手工开采矿石"
     },
     "Shubin_Industrial_HandMining_Pyro_VH_Interstellar_Title_001": {
       "en": "XL Purchase Order: Hand Mined Materials",
-      "tr": "超大批量采购订单：手工开采矿石<EM3>200 REP</EM3>"
+      "tr": "超大批量采购订单：手工开采矿石"
     },
     "Shubin_Industrial_HandMining_Stanton_VH_Solar_Title_001": {
       "en": "XL Purchase Order: Hand Mined Materials",
-      "tr": "超大批量采购订单：手工开采矿石<EM3>200 REP</EM3>"
+      "tr": "超大批量采购订单：手工开采矿石"
     },
     "Shubin_Industrial_ShipMining_Nyx_VH_Secondary_Title_001": {
       "en": "XL Purchase Order: Ship Mined Ore",
-      "tr": "超大批量采购订单：飞船开采矿石<EM3>250 REP</EM3>"
+      "tr": "超大批量采购订单：飞船开采矿石"
     },
     "Shubin_Industrial_ShipMining_Nyx_VH_Interstellar_Title_001": {
       "en": "XL Purchase Order: Ship Mined Ore",
-      "tr": "超大批量采购订单：飞船开采矿石<EM3>250 REP</EM3>"
+      "tr": "超大批量采购订单：飞船开采矿石"
     },
     "Shubin_Industrial_ShipMining_Stanton_VH_Secondary_Interstellar_Title_001": {
       "en": "XL Purchase Order: Ship Mined Ore",
-      "tr": "超大批量采购订单：飞船开采矿石<EM3>250 REP</EM3>"
+      "tr": "超大批量采购订单：飞船开采矿石"
     },
     "Shubin_Industrial_ShipMining_Pyro_VH_Secondary_Title_001": {
       "en": "XL Purchase Order: Ship Mined Ore",
-      "tr": "超大批量采购订单：飞船开采矿石<EM3>250 REP</EM3>"
+      "tr": "超大批量采购订单：飞船开采矿石"
     },
     "Shubin_Industrial_ShipMining_Stanton_VH_Secondary_Title_001": {
       "en": "XL Purchase Order: Ship Mined Ore",
-      "tr": "超大批量采购订单：飞船开采矿石<EM3>250 REP</EM3>"
+      "tr": "超大批量采购订单：飞船开采矿石"
     },
     "Shubin_Industrial_ShipMining_Stanton_VH_Interstellar_Title_001": {
       "en": "XL Purchase Order: Ship Mined Ore",
-      "tr": "超大批量采购订单：飞船开采矿石<EM3>250 REP</EM3>"
+      "tr": "超大批量采购订单：飞船开采矿石"
     },
     "Shubin_Industrial_GroundVehicle_Nyx_VH_Interstellar_Title_001": {
       "en": "XL Purchase Order: Vehicle Mined Ore",
-      "tr": "超大批量采购订单：地面载具开采矿石<EM3>250 REP</EM3>"
+      "tr": "超大批量采购订单：地面载具开采矿石"
     },
     "Shubin_Industrial_GroundVehicle_Pyro_VH_Interstellar_Title_001": {
       "en": "XL Purchase Order: Vehicle Mined Ore",
-      "tr": "超大批量采购订单：地面载具开采矿石<EM3>250 REP</EM3>"
+      "tr": "超大批量采购订单：地面载具开采矿石"
     },
     "Shubin_Industrial_GroundVehicle_Stanton_VH_Solar_Title_001": {
       "en": "XL Purchase Order: Vehicle Mined Ore",
-      "tr": "超大批量采购订单：地面载具开采矿石<EM3>250 REP</EM3>"
+      "tr": "超大批量采购订单：地面载具开采矿石"
     },
     "Shubin_Industrial_ShipMining_Nyx_VE_Local_Title_001": {
       "en": "XS Purchase Order: Ship Mined Ore",
-      "tr": "超小批量采购订单：飞船开采矿石<EM3>100 REP</EM3>"
+      "tr": "超小批量采购订单：飞船开采矿石"
     },
     "Shubin_Industrial_ShipMining_Stanton_VE_Local_Title_001": {
       "en": "XS Purchase Order: Ship Mined Ore",
-      "tr": "超小批量采购订单：飞船开采矿石<EM3>100 REP</EM3>"
+      "tr": "超小批量采购订单：飞船开采矿石"
     },
     "Foxwell_ShipAmbush_VE_title_001": {
       "en": "Yellow Level Contract: Ambush An Amateur",
-      "tr": "黄色级别合约：伏击一个外行<EM3>100 REP</EM3>"
+      "tr": "黄色级别合约：伏击一个外行"
     },
     "Foxwell_EliminateAll_PAF_M_title_001": {
       "en": "Yellow Level Contract: Clear Out PAF",
-      "tr": "黄色级别合约：清理平台校准设施<EM3>100 REP</EM3>"
+      "tr": "黄色级别合约：清理平台校准设施"
     },
     "Foxwell_ShipWaveAttack_ClearHostiles_Title_VE_001": {
       "en": "Yellow Level Contract: Clear Shipjacking Group",
-      "tr": "黄色级别合约：清除劫船团体\\n[福克斯韦尔 - 击杀飞船 VLRT 多波次]<EM3>100 REP</EM3>"
+      "tr": "黄色级别合约：清除劫船团体\\n[福克斯韦尔 - 击杀飞船 VLRT 多波次]"
     },
     "Foxwell_bombingrun_VE_title_001": {
       "en": "Yellow Level Contract: Limiting Potential Threat",
-      "tr": "黄色级别合约：遏制潜在威胁\\n[福克斯韦尔 - 轰炸 VLRT]<EM3>100 REP</EM3>"
+      "tr": "黄色级别合约：遏制潜在威胁\\n[福克斯韦尔 - 轰炸 VLRT]"
     },
     "Foxwell_EliminateAll_OLP_M_title_001": {
       "en": "Yellow Level Contract: Merc Work",
-      "tr": "黄色级别合约：雇佣兵工作<EM3>100 REP</EM3>"
+      "tr": "黄色级别合约：雇佣兵工作"
     },
     "Foxwell_ShipWaveAttack_ClearHostiles_Title_E_001": {
       "en": "Yellow Level Contract: Neutralize Shipjacking Gang",
-      "tr": "黄色级别合约：干掉劫船帮派\\n[福克斯韦尔 - 击杀飞船 LRT 多波次]<EM3>100 REP</EM3>"
+      "tr": "黄色级别合约：干掉劫船帮派\\n[福克斯韦尔 - 击杀飞船 LRT 多波次]"
     },
     "Foxwell_SecurityPatrol_VE_Title_001": {
       "en": "Yellow Level Contract: Routine Patrol",
-      "tr": "黄色级别合约：例行巡逻<EM3>100 REP</EM3>"
+      "tr": "黄色级别合约：例行巡逻"
     },
     "Foxwell_SecurityPatrol_E_Title_001": {
       "en": "Yellow Level Contract: Security Sweep",
-      "tr": "黄色级别合约：安全扫查<EM3>100 REP</EM3>"
+      "tr": "黄色级别合约：安全扫查"
     },
     "foxwell_DefendShip_E_title_001": {
       "en": "Yellow Level Contract: Ship Under Attack",
-      "tr": "黄色级别合约：飞船遭到攻击<EM3>100 REP</EM3>"
+      "tr": "黄色级别合约：飞船遭到攻击"
     },
     "Foxwell_ShipAmbush_E_title_001": {
       "en": "Yellow Level Contract: Surprise Strike",
-      "tr": "黄色级别合约：突袭打击<EM3>100 REP</EM3>"
+      "tr": "黄色级别合约：突袭打击"
     },
     "Foxwell_DefendDestructibleEntites_VE_Title_001": {
       "en": "Yellow Lvl. Contract: Defend Fuel Tanks",
-      "tr": "黄色级别合约：保卫 [OBJECTS]\\n[福克斯韦尔 - 保护可摧毁实体 VLRT]<EM3>100 REP</EM3>"
+      "tr": "黄色级别合约：保卫 [OBJECTS]\\n[福克斯韦尔 - 保护可摧毁实体 VLRT]"
     },
     "Foxwell_DefendEntitesAndEscort_VE_Title": {
       "en": "Yellow Lvl. Contract: Defend Fuel Tanks and Escort Employees",
-      "tr": "黄色级别合约：保卫 [OBJECTS] 并护送员工\\n[福克斯韦尔 - 保护实体并护航 VLRT]<EM3>100 REP</EM3>"
+      "tr": "黄色级别合约：保卫 [OBJECTS] 并护送员工\\n[福克斯韦尔 - 保护实体并护航 VLRT]"
     },
     "Foxwell_DefendDestructibleEntites_E_Title_001": {
       "en": "Yellow Lvl. Contract: Protect Fuel Tanks",
-      "tr": "黄色级别合约：保护 [OBJECTS]\\n[福克斯韦尔 - 保护可摧毁实体 LRT]<EM3>100 REP</EM3>"
+      "tr": "黄色级别合约：保护 [OBJECTS]\\n[福克斯韦尔 - 保护可摧毁实体 LRT]"
     },
     "Foxwell_DefendEntitesAndEscort_E_Title": {
       "en": "Yellow Lvl. Contract: Protect Fuel Tanks and Escort Employees",
-      "tr": "黄色级别合约：保护 [OBJECTS] 并护送员工\\n[福克斯韦尔 - 保护实体并护航 LRT]<EM3>100 REP</EM3>"
+      "tr": "黄色级别合约：保护 [OBJECTS] 并护送员工\\n[福克斯韦尔 - 保护实体并护航 LRT]"
     },
     "TheCollector_Recipes_Title_SlimyLMG": {
       "en": "Yormandi Gun",
-      "tr": "约曼迪枪\\n[兑换 - 菲涅尔 “约曼迪” 轻机枪]<EM3>10 REP</EM3>"
+      "tr": "约曼迪枪\\n[兑换 - 菲涅尔 “约曼迪” 轻机枪]"
     },
     "TheCollector_Recipes_Title_NoneAR": {
       "en": "Your Best Shot",
-      "tr": "你的最好的枪\\n[兑换 - 绝杀 “统御迷彩” 步枪]<EM3>10 REP</EM3>"
+      "tr": "你的最好的枪\\n[兑换 - 绝杀 “统御迷彩” 步枪]"
     },
     "TheCollector_Ships_ZeusCL_TItle": {
       "en": "Zeus Cargo Special",
-      "tr": "宙斯货运特别版\\n[兑换 - 宙斯 MK II CL 维科洛工作版]<EM3>100 REP</EM3>"
+      "tr": "宙斯货运特别版\\n[兑换 - 宙斯 MK II CL 维科洛工作版]"
     },
     "TheCollector_Ships_ZeusES_TItle": {
       "en": "Zeus Special",
-      "tr": "宙斯特别版\\n[兑换 - 宙斯 MK II ES 维科洛工作版]<EM3>30 REP</EM3>"
+      "tr": "宙斯特别版\\n[兑换 - 宙斯 MK II ES 维科洛工作版]"
     },
     "Covalex_HaulCargo_AToB_Rehire_title": {
       "en": "Covalex Cargo Hauling Re-evaluation",
-      "tr": "科瓦莱什货运员重新评估\\n[科瓦莱什 - 货运 再评估]<EM3>50 REP</EM3>"
+      "tr": "科瓦莱什货运员重新评估\\n[科瓦莱什 - 货运 再评估]"
     },
     "Covalex_HaulCargo_MultiToSingle_title": {
       "en": "Senior Rank - Large Cargo Haul",
-      "tr": "[RANK] 级别 - [CARGO_GRADE] 货物运输\\n[科瓦莱什 - 多对一货运]<EM3>2000 REP</EM3>"
+      "tr": "[RANK] 级别 - [CARGO_GRADE] 货物运输\\n[科瓦莱什 - 多对一货运]"
     },
     "Headhunters_Delivery_Outpost_desc_001": {
       "en": "Got a box sitting at <EM4>[LOCATION]</EM4> that needs to make its way over to <EM4>[DESTINATION]</EM4>. Any chance you can knock this out real quick?\\n\\nMight be the easiest gig I’ve ever assigned out. Only real threat would be tripping over your own feet. A <EM4>handheld tractor beam</EM4> would also be smart to bring along. \\n\\nStows out.",

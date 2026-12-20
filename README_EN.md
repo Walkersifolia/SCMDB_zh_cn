@@ -36,7 +36,7 @@ Notes:
 - Both versions count translated entries using `tr != en`. Entries retaining English: 241 in LIVE and 220 in PTU.
 - Two LIVE entries are missing (`CriminalGuild_RepUI_Name`, `UDM_LocalDelivery_desc`): they are new 5.0.0 keys whose text is not yet present in the official Chinese `global.ini`.
 
-The 5.0.0 LIVE update adds Nyx-system local courier/hauling, salvage and salvage-rights contracts, plus new weapons and attachments (Hellion pistol, Model-K2 and Skarnov rifles, Verdict LMG), Venture "Rust Society" armour and Wikelo Special ship names; mission titles now include reputation (REP) reward tags, and some older escort and site-defence contracts were removed in the 5.0.0 content rotation.
+The 5.0.0 LIVE update adds Nyx-system local courier/hauling, salvage and salvage-rights contracts, plus new weapons and attachments (Hellion pistol, Model-K2 and Skarnov rifles, Verdict LMG), Venture "Rust Society" armour and Wikelo Special ship names; reputation (REP) reward tags (`<EM3>…REP</EM3>`) in the official Chinese mission titles are stripped and not displayed, and some older escort and site-defence contracts were removed in the 5.0.0 content rotation.
 
 ## Maintenance
 

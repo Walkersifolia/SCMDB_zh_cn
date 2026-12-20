@@ -36,7 +36,7 @@ https://scmdb.net?lang=https://raw.githubusercontent.com/Walkersifolia/SCMDB_zh_
 - 两个版本均按 `tr != en` 统计已翻译条目；保留英文的条目为 LIVE 241 条、PTU 220 条。
 - LIVE 缺失的 2 条（`CriminalGuild_RepUI_Name`、`UDM_LocalDelivery_desc`）为 5.0.0 新增 key，官方中文 `global.ini` 暂未提供对应文本。
 
-5.0.0 LIVE 新增尼克斯（Nyx）星系本地快递/货运、打捞与打捞权收购等合约，以及 Hellion 手枪、Model-K2/Skarnov 步枪、Verdict 轻机枪等新武器与配件、Venture“锈红协会”护甲和维科洛特别版舰船；任务标题同步加入声望奖励（REP）标签，旧版部分护航/地点保卫合约随内容轮换移除。
+5.0.0 LIVE 新增尼克斯（Nyx）星系本地快递/货运、打捞与打捞权收购等合约，以及 Hellion 手枪、Model-K2/Skarnov 步枪、Verdict 轻机枪等新武器与配件、Venture“锈红协会”护甲和维科洛特别版舰船；官方任务标题中的声望奖励标签（`<EM3>…REP</EM3>`）已按规则清除、不显示；旧版部分护航/地点保卫合约随内容轮换移除。
 
 ## 更新维护
 
