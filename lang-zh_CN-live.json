@@ -2,10 +2,10 @@
   "version": "5.0.0-live.13468618",
   "sourceLanguage": "en",
   "targetLanguage": "zh_CN",
-  "keyCount": 7117,
+  "keyCount": 7118,
   "stats": {
-    "total": 7117,
-    "translated": 6876,
+    "total": 7118,
+    "translated": 6877,
     "unTranslated": 241,
     "missing": 2,
     "noLocKey": 1844,
@@ -22169,7 +22169,7 @@
     },
     "Burst": {
       "en": "Burst",
-      "tr": "爆发 [量子 S1 民用 B]"
+      "tr": "爆发"
     },
     "C-788 Cannon": {
       "en": "C-788 Cannon",
@@ -28482,6 +28482,10 @@
     "ZeroRush": {
       "en": "ZeroRush",
       "tr": "零冲 [冷却 S1 竞速 B]"
+    },
+    "Rapid": {
+      "en": "Rapid",
+      "tr": "自动"
     }
   }
 }

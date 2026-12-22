@@ -28,7 +28,7 @@ To remove the translation: visit `https://scmdb.net?lang=clear`, or remove the U
 
 | Version | Total keys | Translated | Missing | No loc key | Placeholder fallback |
 |---|---|---|---|---|---|
-| 5.0.0-live.13468618 (LIVE) | 7117 | 6876 | 2 | 1844 | 74 |
+| 5.0.0-live.13468618 (LIVE) | 7118 | 6877 | 2 | 1844 | 74 |
 | 4.10.3-ptu.13093654 (PTU) | 6515 | 6295 | 0 | 1753 | 69 |
 
 Notes:

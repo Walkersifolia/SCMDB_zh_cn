@@ -28,7 +28,7 @@ https://scmdb.net?lang=https://raw.githubusercontent.com/Walkersifolia/SCMDB_zh_
 
 | 版本 | 总 key | 已翻译 | 缺失 | 无 loc key | 占位符回退 |
 |---|---|---|---|---|---|
-| 5.0.0-live.13468618（LIVE） | 7117 | 6876 | 2 | 1844 | 74 |
+| 5.0.0-live.13468618（LIVE） | 7118 | 6877 | 2 | 1844 | 74 |
 | 4.10.3-ptu.13093654（PTU） | 6515 | 6295 | 0 | 1753 | 69 |
 
 说明：
