@@ -1,18 +1,18 @@
 {
-  "version": "5.0.0-live.13468618",
+  "version": "5.0.0-live.13486822",
   "sourceLanguage": "en",
   "targetLanguage": "zh_CN",
-  "keyCount": 7118,
+  "keyCount": 7238,
   "stats": {
-    "total": 7118,
-    "translated": 6877,
-    "unTranslated": 241,
+    "total": 7238,
+    "translated": 7061,
+    "unTranslated": 177,
     "missing": 2,
-    "noLocKey": 1844,
+    "noLocKey": 1780,
     "placeholderFallback": 74,
     "lengthFallback": 0,
     "mismatch": 259,
-    "communityUiHits": 60
+    "communityUiHits": 244
   },
   "keys": {
     "Headhunters_Delivery_Outpost_title_001": {
@@ -19557,267 +19557,267 @@
     },
     "_noloc_craftingslot_Substrate": {
       "en": "Substrate",
-      "tr": "Substrate"
+      "tr": "基底"
     },
     "_noloc_craftingslot_Lattice": {
       "en": "Lattice",
-      "tr": "Lattice"
+      "tr": "晶格"
     },
     "_noloc_craftingslot_Filament Coating": {
       "en": "Filament Coating",
-      "tr": "Filament Coating"
+      "tr": "丝材涂层"
     },
     "_noloc_craftingslot_Frame": {
       "en": "Frame",
-      "tr": "Frame"
+      "tr": "机匣"
     },
     "_noloc_craftingslot_Electronics": {
       "en": "Electronics",
-      "tr": "Electronics"
+      "tr": "电子元件"
     },
     "_noloc_craftingslot_Case": {
       "en": "Case",
-      "tr": "Case"
+      "tr": "外壳"
     },
     "_noloc_craftingslot_Amino Solution": {
       "en": "Amino Solution",
-      "tr": "Amino Solution"
+      "tr": "氨基酸溶液"
     },
     "_noloc_craftingslot_Canister": {
       "en": "Canister",
-      "tr": "Canister"
+      "tr": "罐体"
     },
     "_noloc_craftingslot_Magazine": {
       "en": "Magazine",
-      "tr": "Magazine"
+      "tr": "弹匣"
     },
     "_noloc_craftingslot_Core": {
       "en": "Core",
-      "tr": "Core"
+      "tr": "核心"
     },
     "_noloc_craftingslot_Charge Chamber": {
       "en": "Charge Chamber",
-      "tr": "Charge Chamber"
+      "tr": "充能腔室"
     },
     "_noloc_craftingslot_Internal Array": {
       "en": "Internal Array",
-      "tr": "Internal Array"
+      "tr": "内置阵列"
     },
     "_noloc_craftingslot_Conduit Channel": {
       "en": "Conduit Channel",
-      "tr": "Conduit Channel"
+      "tr": "导管槽"
     },
     "_noloc_craftingslot_Shot": {
       "en": "Shot",
-      "tr": "Shot"
+      "tr": "弹丸"
     },
     "_noloc_craftingslot_Armored Carapace": {
       "en": "Armored Carapace",
-      "tr": "Armored Carapace"
+      "tr": "装甲外壳"
     },
     "_noloc_craftingslot_Insulative Liner": {
       "en": "Insulative Liner",
-      "tr": "Insulative Liner"
+      "tr": "绝缘内衬"
     },
     "_noloc_craftingslot_Support Structure": {
       "en": "Support Structure",
-      "tr": "Support Structure"
+      "tr": "支撑结构"
     },
     "_noloc_craftingslot_Segment Paneling": {
       "en": "Segment Paneling",
-      "tr": "Segment Paneling"
+      "tr": "分段式外板"
     },
     "_noloc_craftingslot_Casing": {
       "en": "Casing",
-      "tr": "Casing"
+      "tr": "套管"
     },
     "_noloc_craftingslot_Casing Weave": {
       "en": "Casing Weave",
-      "tr": "Casing Weave"
+      "tr": "外壳编织层"
     },
     "_noloc_craftingslot_Shell": {
       "en": "Shell",
-      "tr": "Shell"
+      "tr": "外壳"
     },
     "_noloc_craftingslot_Panel Covering": {
       "en": "Panel Covering",
-      "tr": "Panel Covering"
+      "tr": "面板覆层"
     },
     "_noloc_craftingslot_Suit Underlay": {
       "en": "Suit Underlay",
-      "tr": "Suit Underlay"
+      "tr": "内衬"
     },
     "_noloc_craftingslot_Protective Sheathing": {
       "en": "Protective Sheathing",
-      "tr": "Protective Sheathing"
+      "tr": "保护套"
     },
     "_noloc_craftingslot_Sheathing Coating": {
       "en": "Sheathing Coating",
-      "tr": "Sheathing Coating"
+      "tr": "护套涂层"
     },
     "_noloc_craftingslot_Plating": {
       "en": "Plating",
-      "tr": "Plating"
+      "tr": "镀层"
     },
     "_noloc_craftingslot_Plating Barrier": {
       "en": "Plating Barrier",
-      "tr": "Plating Barrier"
+      "tr": "装甲隔层"
     },
     "_noloc_craftingslot_Filter": {
       "en": "Filter",
-      "tr": "Filter"
+      "tr": "过滤器"
     },
     "_noloc_craftingslot_Barrel": {
       "en": "Barrel",
-      "tr": "Barrel"
+      "tr": "枪管"
     },
     "_noloc_craftingslot_Lenses": {
       "en": "Lenses",
-      "tr": "Lenses"
+      "tr": "透镜"
     },
     "_noloc_craftingslot_Emitter": {
       "en": "Emitter",
-      "tr": "Emitter"
+      "tr": "发射器"
     },
     "_noloc_craftingslot_Wiring": {
       "en": "Wiring",
-      "tr": "Wiring"
+      "tr": "线束"
     },
     "_noloc_craftingslot_Coolant": {
       "en": "Coolant",
-      "tr": "Coolant"
+      "tr": "冷却剂"
     },
     "_noloc_craftingslot_Pump Impeller": {
       "en": "Pump Impeller",
-      "tr": "Pump Impeller"
+      "tr": "泵叶轮"
     },
     "_noloc_craftingslot_Bus Bars": {
       "en": "Bus Bars",
-      "tr": "Bus Bars"
+      "tr": "汇流排"
     },
     "_noloc_craftingslot_Voltage Regulator": {
       "en": "Voltage Regulator",
-      "tr": "Voltage Regulator"
+      "tr": "电压调节器"
     },
     "_noloc_craftingslot_Stator Cores": {
       "en": "Stator Cores",
-      "tr": "Stator Cores"
+      "tr": "定子核心"
     },
     "_noloc_craftingslot_Injector Nozzles": {
       "en": "Injector Nozzles",
-      "tr": "Injector Nozzles"
+      "tr": "注射器喷嘴"
     },
     "_noloc_craftingslot_Containment Matrix": {
       "en": "Containment Matrix",
-      "tr": "Containment Matrix"
+      "tr": "控制矩阵"
     },
     "_noloc_craftingslot_Transmitter": {
       "en": "Transmitter",
-      "tr": "Transmitter"
+      "tr": "发射器"
     },
     "_noloc_craftingslot_Signal Provessor": {
       "en": "Signal Provessor",
-      "tr": "Signal Provessor"
+      "tr": "信号处理器"
     },
     "_noloc_craftingslot_Main Valve": {
       "en": "Main Valve",
-      "tr": "Main Valve"
+      "tr": "主阀"
     },
     "_noloc_craftingslot_Ocular Enhancer": {
       "en": "Ocular Enhancer",
-      "tr": "Ocular Enhancer"
+      "tr": "眼部增强器"
     },
     "_noloc_craftingslot_Field Array": {
       "en": "Field Array",
-      "tr": "Field Array"
+      "tr": "场阵列"
     },
     "_noloc_craftingslot_Frequency Controller": {
       "en": "Frequency Controller",
-      "tr": "Frequency Controller"
+      "tr": "频率控制器"
     },
     "_noloc_craftingslot_Focus Zone Plate": {
       "en": "Focus Zone Plate",
-      "tr": "Focus Zone Plate"
+      "tr": "聚焦区板"
     },
     "_noloc_craftingslot_Aperture Iris": {
       "en": "Aperture Iris",
-      "tr": "Aperture Iris"
+      "tr": "孔径光圈"
     },
     "_noloc_craftingslot_Barrels": {
       "en": "Barrels",
-      "tr": "Barrels"
+      "tr": "枪管组"
     },
     "_noloc_craftingslot_Tensive Fibre": {
       "en": "Tensive Fibre",
-      "tr": "Tensive Fibre"
+      "tr": "张力纤维"
     },
     "_noloc_craftingslot_Drive Motor": {
       "en": "Drive Motor",
-      "tr": "Drive Motor"
+      "tr": "驱动电机"
     },
     "_noloc_craftingslot_Anchor Pins": {
       "en": "Anchor Pins",
-      "tr": "Anchor Pins"
+      "tr": "锚定销"
     },
     "_noloc_craftingslot_Magnetizer": {
       "en": "Magnetizer",
-      "tr": "Magnetizer"
+      "tr": "磁化器"
     },
     "_noloc_craftingslot_Cycler": {
       "en": "Cycler",
-      "tr": "Cycler"
+      "tr": "循环组件"
     },
     "_noloc_craftingslot_Reinforced Frame": {
       "en": "Reinforced Frame",
-      "tr": "Reinforced Frame"
+      "tr": "加强框架"
     },
     "_noloc_craftingslot_Radiator": {
       "en": "Radiator",
-      "tr": "Radiator"
+      "tr": "散热器"
     },
     "_noloc_craftingslot_Distorter Unit": {
       "en": "Distorter Unit",
-      "tr": "Distorter Unit"
+      "tr": "畸变单元"
     },
     "_noloc_craftingslot_Torque Junction": {
       "en": "Torque Junction",
-      "tr": "Torque Junction"
+      "tr": "力矩铰接点"
     },
     "_noloc_craftingslot_Thermal Sink": {
       "en": "Thermal Sink",
-      "tr": "Thermal Sink"
+      "tr": "散热片"
     },
     "_noloc_craftingslot_Stock": {
       "en": "Stock",
-      "tr": "Stock"
+      "tr": "枪托"
     },
     "_noloc_craftingslot_Cabling": {
       "en": "Cabling",
-      "tr": "Cabling"
+      "tr": "线缆"
     },
     "_noloc_craftingslot_Power Regulator": {
       "en": "Power Regulator",
-      "tr": "Power Regulator"
+      "tr": "功率调节器"
     },
     "_noloc_craftingslot_Grip": {
       "en": "Grip",
-      "tr": "Grip"
+      "tr": "握把"
     },
     "_noloc_craftingslot_Conduit": {
       "en": "Conduit",
-      "tr": "Conduit"
+      "tr": "导管"
     },
     "_noloc_craftingslot_Stabilizer": {
       "en": "Stabilizer",
-      "tr": "Stabilizer"
+      "tr": "枪口稳定器"
     },
     "_noloc_craftingslot_Precision Parts": {
       "en": "Precision Parts",
-      "tr": "Precision Parts"
+      "tr": "精密零件"
     },
     "_noloc_craftingslot_Acceleration Unit": {
       "en": "Acceleration Unit",
-      "tr": "Acceleration Unit"
+      "tr": "加速单元"
     },
     "items_commodities_agricium_ore": {
       "en": "Agricium (Ore)",
@@ -20543,6 +20543,42 @@
       "en": "Part of a mission chain",
       "tr": "任务链的一部分"
     },
+    "scmdb_ui_tag_board": {
+      "en": "BOARD",
+      "tr": "任务板"
+    },
+    "scmdb_ui_tag_notice": {
+      "en": "NOTICE",
+      "tr": "公告"
+    },
+    "scmdb_ui_board_accept_at": {
+      "en": "Accept at",
+      "tr": "接取地点"
+    },
+    "scmdb_ui_board_also": {
+      "en": "also",
+      "tr": "另有"
+    },
+    "scmdb_ui_board_reach": {
+      "en": "Reach",
+      "tr": "范围"
+    },
+    "scmdb_ui_board_noticeboard": {
+      "en": "Noticeboard",
+      "tr": "公告板"
+    },
+    "scmdb_ui_board_terminal": {
+      "en": "Guild terminal",
+      "tr": "公会终端"
+    },
+    "scmdb_ui_board_notice_note": {
+      "en": "Taken from the noticeboard, not in the mobiGlas.",
+      "tr": "从公告板接取，不在 mobiGlas 中。"
+    },
+    "scmdb_ui_board_career_note": {
+      "en": "Taken at the guild terminal, not in the mobiGlas.",
+      "tr": "在公会终端接取，不在 mobiGlas 中。"
+    },
     "scmdb_ui_tag_min": {
       "en": "MIN",
       "tr": "最低"
@@ -20623,6 +20659,18 @@
       "en": "Hiding recipes with non-returning materials. Click to clear.",
       "tr": "正在隐藏含不可返还材料的配方。点击清除。"
     },
+    "scmdb_ui_fab_dismantle_blacklist_note": {
+      "en": "Some materials in this recipe are on the dismantle blacklist - {materials} - and won't be recovered when you take the item apart.",
+      "tr": "此配方中的部分材料位于拆解黑名单上 - {materials} - 拆解该物品时不会返还。"
+    },
+    "scmdb_ui_fab_dismantle_blacklist_note_tt": {
+      "en": "These materials won't be returned when you dismantle the crafted item. Plan your sourcing accordingly.",
+      "tr": "拆解制成品时，这些材料不会返还。请相应规划材料来源。"
+    },
+    "scmdb_ui_fab_dismantle_blacklist_note_short": {
+      "en": "Some materials are blacklisted and won't be returned on dismantle.",
+      "tr": "部分材料被列入黑名单，拆解时不会返还。"
+    },
     "scmdb_ui_stat_fire_rate": {
       "en": "Fire Rate",
       "tr": "射速"
@@ -20631,9 +20679,41 @@
       "en": "DPS",
       "tr": "每秒伤害"
     },
+    "scmdb_ui_stat_dmg_per_shot": {
+      "en": "Damage / Shot",
+      "tr": "每发伤害"
+    },
     "scmdb_ui_stat_phys_dmg_per_shot": {
       "en": "Physical Damage / Shot",
       "tr": "每发物理伤害"
+    },
+    "scmdb_ui_stat_energy_dmg_per_shot": {
+      "en": "Energy Damage / Shot",
+      "tr": "每发能量伤害"
+    },
+    "scmdb_ui_stat_distortion_dmg_per_shot": {
+      "en": "Distortion Damage / Shot",
+      "tr": "每发畸变伤害"
+    },
+    "scmdb_ui_stat_thermal_dmg_per_shot": {
+      "en": "Thermal Damage / Shot",
+      "tr": "每发热能伤害"
+    },
+    "scmdb_ui_stat_biochemical_dmg_per_shot": {
+      "en": "Biochemical Damage / Shot",
+      "tr": "每发生化伤害"
+    },
+    "scmdb_ui_stat_stun_dmg_per_shot": {
+      "en": "Stun Damage / Shot",
+      "tr": "每发眩晕伤害"
+    },
+    "scmdb_ui_stat_detonation_suffix": {
+      "en": "(detonation)",
+      "tr": "（引爆）"
+    },
+    "scmdb_ui_stat_heat_per_shot": {
+      "en": "Heat / Shot",
+      "tr": "每发热量"
     },
     "scmdb_ui_stat_recoil_pitch": {
       "en": "Recoil Pitch",
@@ -20670,6 +20750,406 @@
     "scmdb_ui_unit_ms": {
       "en": "m/s",
       "tr": "米/秒"
+    },
+    "_noloc_manufacturer_ACOM": {
+      "en": "ACOM",
+      "tr": "ACOM"
+    },
+    "_noloc_manufacturer_Ace Astrogation": {
+      "en": "Ace Astrogation",
+      "tr": "王牌航天"
+    },
+    "_noloc_manufacturer_Aegis Dynamics": {
+      "en": "Aegis Dynamics",
+      "tr": "圣盾动力"
+    },
+    "_noloc_manufacturer_Amon & Reese Co.": {
+      "en": "Amon & Reese Co.",
+      "tr": "亚蒙里斯公司"
+    },
+    "_noloc_manufacturer_Aopoa": {
+      "en": "Aopoa",
+      "tr": "奥波亚"
+    },
+    "_noloc_manufacturer_Apocalypse Arms": {
+      "en": "Apocalypse Arms",
+      "tr": "启示录军备"
+    },
+    "_noloc_manufacturer_Argo Astronautics": {
+      "en": "Argo Astronautics",
+      "tr": "南船座宇航"
+    },
+    "_noloc_manufacturer_ArmaMod": {
+      "en": "ArmaMod",
+      "tr": "武改厂"
+    },
+    "_noloc_manufacturer_Ascension Astro": {
+      "en": "Ascension Astro",
+      "tr": "上升航天"
+    },
+    "_noloc_manufacturer_Banu": {
+      "en": "Banu",
+      "tr": "巴努"
+    },
+    "_noloc_manufacturer_Basilisk": {
+      "en": "Basilisk",
+      "tr": "毒蜥公司"
+    },
+    "_noloc_manufacturer_Behring": {
+      "en": "Behring",
+      "tr": "贝林财团"
+    },
+    "_noloc_manufacturer_Blue Triangle Inc.": {
+      "en": "Blue Triangle Inc.",
+      "tr": "蓝三角股份有限公司"
+    },
+    "_noloc_manufacturer_CC's Conversions": {
+      "en": "CC's Conversions",
+      "tr": "CC改造"
+    },
+    "_noloc_manufacturer_Caldera": {
+      "en": "Caldera",
+      "tr": "火山臼公司"
+    },
+    "_noloc_manufacturer_Chimera Communications": {
+      "en": "Chimera Communications",
+      "tr": "奇美拉通讯"
+    },
+    "_noloc_manufacturer_Clark Defense Systems": {
+      "en": "Clark Defense Systems",
+      "tr": "卡拉克防御系统"
+    },
+    "_noloc_manufacturer_Curelife": {
+      "en": "Curelife",
+      "tr": "疗生"
+    },
+    "_noloc_manufacturer_Doomsday": {
+      "en": "Doomsday",
+      "tr": "末日护甲"
+    },
+    "_noloc_manufacturer_Drake Interplanetary": {
+      "en": "Drake Interplanetary",
+      "tr": "德雷克行星际"
+    },
+    "_noloc_manufacturer_Esperia": {
+      "en": "Esperia",
+      "tr": "埃斯佩里亚"
+    },
+    "_noloc_manufacturer_GNP": {
+      "en": "GNP",
+      "tr": "新范式集团"
+    },
+    "_noloc_manufacturer_Gallenson Tactical Systems": {
+      "en": "Gallenson Tactical Systems",
+      "tr": "加仑森战术系统"
+    },
+    "_noloc_manufacturer_Gemini": {
+      "en": "Gemini",
+      "tr": "双子座公司"
+    },
+    "_noloc_manufacturer_Gorgon Defender Industries": {
+      "en": "Gorgon Defender Industries",
+      "tr": "戈贡防御工业"
+    },
+    "_noloc_manufacturer_Greycat Industrial": {
+      "en": "Greycat Industrial",
+      "tr": "灰猫工业"
+    },
+    "_noloc_manufacturer_Gyson Inc.": {
+      "en": "Gyson Inc.",
+      "tr": "吉森公司"
+    },
+    "_noloc_manufacturer_Hardin Tactical": {
+      "en": "Hardin Tactical",
+      "tr": "哈丁战术"
+    },
+    "_noloc_manufacturer_Hedeby Gunworks": {
+      "en": "Hedeby Gunworks",
+      "tr": "赫德比枪械"
+    },
+    "_noloc_manufacturer_J-Span": {
+      "en": "J-Span",
+      "tr": "J-Span"
+    },
+    "_noloc_manufacturer_Joker Engineering": {
+      "en": "Joker Engineering",
+      "tr": "小丑工程"
+    },
+    "_noloc_manufacturer_Juno Starwerk": {
+      "en": "Juno Starwerk",
+      "tr": "朱诺星际工厂"
+    },
+    "_noloc_manufacturer_Kastak Arms": {
+      "en": "Kastak Arms",
+      "tr": "卡斯塔克武器"
+    },
+    "_noloc_manufacturer_Kilgore and Poole": {
+      "en": "Kilgore and Poole",
+      "tr": "基尔戈和普尔"
+    },
+    "_noloc_manufacturer_Klaus & Werner": {
+      "en": "Klaus & Werner",
+      "tr": "克劳斯&韦纳"
+    },
+    "_noloc_manufacturer_KnightBridge Arms": {
+      "en": "KnightBridge Arms",
+      "tr": "骑士桥军备"
+    },
+    "_noloc_manufacturer_Kroneg": {
+      "en": "Kroneg",
+      "tr": "克罗内格公司"
+    },
+    "_noloc_manufacturer_Kruger Intergalactic": {
+      "en": "Kruger Intergalactic",
+      "tr": "克鲁格星际"
+    },
+    "_noloc_manufacturer_LBCO": {
+      "en": "LBCO",
+      "tr": "雷击公司"
+    },
+    "_noloc_manufacturer_Lightning Power Ltd.": {
+      "en": "Lightning Power Ltd.",
+      "tr": "闪电之力有限公司"
+    },
+    "_noloc_manufacturer_Musashi Industrial & Starflight Concern": {
+      "en": "Musashi Industrial & Starflight Concern",
+      "tr": "武藏工业与星航株式会社"
+    },
+    "_noloc_manufacturer_NV-TAC": {
+      "en": "NV-TAC",
+      "tr": "NV装备"
+    },
+    "_noloc_manufacturer_Nav-E7 Gadgets": {
+      "en": "Nav-E7 Gadgets",
+      "tr": "领航E7工具"
+    },
+    "_noloc_manufacturer_Origin Jumpworks": {
+      "en": "Origin Jumpworks",
+      "tr": "起源跃动"
+    },
+    "_noloc_manufacturer_PH Associated Science and Development": {
+      "en": "PH Associated Science and Development",
+      "tr": "PH 相关科学与发展"
+    },
+    "_noloc_manufacturer_Quirinus Tech": {
+      "en": "Quirinus Tech",
+      "tr": "奎里努斯科技"
+    },
+    "_noloc_manufacturer_RAMP Corporation": {
+      "en": "RAMP Corporation",
+      "tr": "RAMP企业"
+    },
+    "_noloc_manufacturer_Roussimoff Rehabilitation Systems": {
+      "en": "Roussimoff Rehabilitation Systems",
+      "tr": "努西莫夫复原系统"
+    },
+    "_noloc_manufacturer_Sakura Sun": {
+      "en": "Sakura Sun",
+      "tr": "樱日集团"
+    },
+    "_noloc_manufacturer_Seal Corporation": {
+      "en": "Seal Corporation",
+      "tr": "密封公司"
+    },
+    "_noloc_manufacturer_Syang Fabrication": {
+      "en": "Syang Fabrication",
+      "tr": "丝扬制造"
+    },
+    "_noloc_manufacturer_Tarsus": {
+      "en": "Tarsus",
+      "tr": "塔苏斯"
+    },
+    "_noloc_manufacturer_Tehachapi": {
+      "en": "Tehachapi",
+      "tr": "特哈查比"
+    },
+    "_noloc_manufacturer_Thermyte Concern": {
+      "en": "Thermyte Concern",
+      "tr": "铝热公司"
+    },
+    "_noloc_manufacturer_Tyler Design & Tech": {
+      "en": "Tyler Design & Tech",
+      "tr": "泰勒设计与技术"
+    },
+    "_noloc_manufacturer_UltiFlex": {
+      "en": "UltiFlex",
+      "tr": "最终曲折"
+    },
+    "_noloc_manufacturer_VOLT": {
+      "en": "VOLT",
+      "tr": "鉴星激光科技"
+    },
+    "_noloc_manufacturer_Virgil": {
+      "en": "Virgil",
+      "tr": "维吉尔有限公司"
+    },
+    "_noloc_manufacturer_Wei-Tek": {
+      "en": "Wei-Tek",
+      "tr": "未科技"
+    },
+    "_noloc_manufacturer_Wen/Cassel Propulsion": {
+      "en": "Wen/Cassel Propulsion",
+      "tr": "温卡塞尔推进"
+    },
+    "_noloc_manufacturer_WillsOp": {
+      "en": "WillsOp",
+      "tr": "威尔士Op"
+    },
+    "_noloc_manufacturer_Yorm": {
+      "en": "Yorm",
+      "tr": "约姆公司"
+    },
+    "_noloc_firemode_Charge": {
+      "en": "Charge",
+      "tr": "蓄能"
+    },
+    "_noloc_firemode_Damage Beam": {
+      "en": "Damage Beam",
+      "tr": "伤害光束"
+    },
+    "_noloc_firemode_Detach": {
+      "en": "Detach",
+      "tr": "分离"
+    },
+    "_noloc_firemode_Rapid": {
+      "en": "Rapid",
+      "tr": "自动"
+    },
+    "_noloc_firemode_Sequence": {
+      "en": "Sequence",
+      "tr": "连发"
+    },
+    "_noloc_firemode_Shotgun": {
+      "en": "Shotgun",
+      "tr": "霰弹"
+    },
+    "_noloc_firemode_Single": {
+      "en": "Single",
+      "tr": "单发"
+    },
+    "_noloc_firemode_sequence": {
+      "en": "sequence",
+      "tr": "连发"
+    },
+    "_noloc_range_Long": {
+      "en": "Long",
+      "tr": "长"
+    },
+    "_noloc_range_Short": {
+      "en": "Short",
+      "tr": "短"
+    },
+    "_noloc_stat_Beam Force": {
+      "en": "Beam Force",
+      "tr": "光束力"
+    },
+    "_noloc_stat_Coolant Rating": {
+      "en": "Coolant Rating",
+      "tr": "冷却效率"
+    },
+    "_noloc_stat_Craft Speed": {
+      "en": "Craft Speed",
+      "tr": "制造速度"
+    },
+    "_noloc_stat_Damage Mitigation": {
+      "en": "Damage Mitigation",
+      "tr": "伤害减免"
+    },
+    "_noloc_stat_Dismantle Efficiency": {
+      "en": "Dismantle Efficiency",
+      "tr": "拆解效率"
+    },
+    "_noloc_stat_Efficiency": {
+      "en": "Efficiency",
+      "tr": "效率"
+    },
+    "_noloc_stat_Full Strength Dist.": {
+      "en": "Full Strength Dist.",
+      "tr": "最大强度距离"
+    },
+    "_noloc_stat_Impact Force": {
+      "en": "Impact Force",
+      "tr": "冲击力"
+    },
+    "_noloc_stat_Integrity": {
+      "en": "Integrity",
+      "tr": "完整性"
+    },
+    "_noloc_stat_Laser Power": {
+      "en": "Laser Power",
+      "tr": "激光功率"
+    },
+    "_noloc_stat_Max Temp": {
+      "en": "Max Temp",
+      "tr": "最高温度"
+    },
+    "_noloc_stat_Max. Assist Distance": {
+      "en": "Max. Assist Distance",
+      "tr": "最大辅助距离"
+    },
+    "_noloc_stat_Max. Distance": {
+      "en": "Max. Distance",
+      "tr": "最大距离"
+    },
+    "_noloc_stat_Max. Shield Strength": {
+      "en": "Max. Shield Strength",
+      "tr": "最大护盾强度"
+    },
+    "_noloc_stat_Max. Volume": {
+      "en": "Max. Volume",
+      "tr": "最大体积"
+    },
+    "_noloc_stat_Min Temp": {
+      "en": "Min Temp",
+      "tr": "最低温度"
+    },
+    "_noloc_stat_Min. Assist Distance": {
+      "en": "Min. Assist Distance",
+      "tr": "最小辅助距离"
+    },
+    "_noloc_stat_Power Pips": {
+      "en": "Power Pips",
+      "tr": "能量点数"
+    },
+    "_noloc_stat_Quantum Fuel Burn": {
+      "en": "Quantum Fuel Burn",
+      "tr": "量子燃料消耗"
+    },
+    "_noloc_stat_Quantum Speed": {
+      "en": "Quantum Speed",
+      "tr": "量子速度"
+    },
+    "_noloc_stat_Radiation Capacity": {
+      "en": "Radiation Capacity",
+      "tr": "辐射容量"
+    },
+    "_noloc_stat_Radiation Dissipation": {
+      "en": "Radiation Dissipation",
+      "tr": "辐射消散"
+    },
+    "_noloc_stat_Radius": {
+      "en": "Radius",
+      "tr": "半径"
+    },
+    "_noloc_stat_Recoil Handling": {
+      "en": "Recoil Handling",
+      "tr": "后坐力操控"
+    },
+    "_noloc_stat_Recoil Kick": {
+      "en": "Recoil Kick",
+      "tr": "后坐力冲击"
+    },
+    "_noloc_stat_Recoil Smoothness": {
+      "en": "Recoil Smoothness",
+      "tr": "后坐力平滑度"
+    },
+    "_noloc_stat_Reload Speed": {
+      "en": "Reload Speed",
+      "tr": "装填速度"
+    },
+    "_noloc_stat_Speed": {
+      "en": "Speed",
+      "tr": "速度"
     },
     "10-Series Greatsword Cannon": {
       "en": "10-Series Greatsword Cannon",
